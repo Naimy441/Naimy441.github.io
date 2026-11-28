@@ -1,6 +1,6 @@
 # Nutriuni menu match report
 
-Data version 2026-11-26T13:06:16+00:00.
+Data version 2026-11-28T13:07:24+00:00.
 
 
 ---
@@ -2730,7 +2730,7 @@ Source: mobile_order; NetNutrition units: Sazon (65 labels). Items with nutritio
 - `Add Egg` → Fried Egg (Egg (57g), 110 kcal) [fuzzy 1.04]
 - `Arepa` → —
 - `Barbacoa` → —
-- `Black Beans` → Black Beans (Arepa Bowl Portion (99g), 30 kcal) [exact 2.04]
+- `Black Beans` → Black Beans (Taco Portion (99g), 30 kcal) [exact 2.04]
 - `Blackened Shrimp` → Blackened Shrimp (Arepa Bowl Portion (139g), 150 kcal) [exact 2.04]
 - `Blueberry` → —
 - `Carnitas` → —
