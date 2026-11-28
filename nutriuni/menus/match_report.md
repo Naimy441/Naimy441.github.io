@@ -1,6 +1,6 @@
 # Nutriuni menu match report
 
-Data version 2026-11-28T13:07:24+00:00.
+Data version 2026-11-28T16:07:17+00:00.
 
 
 ---
@@ -2714,8 +2714,8 @@ Source: mobile_order; NetNutrition units: Sazon (65 labels). Items with nutritio
 - `Arepa Bowl` + components: Latin Arepa Bowl
 
 **Extras & Drinks**
-- `Churros` → **Churros** (1 Churro (36g), 130 kcal) [exact 2.00]
 - ❔ `Churro Donut` unmatched (closest: Churros 0.70)
+- `Churros` → **Churros** (1 Churro (36g), 130 kcal) [exact 2.00]
 - ❔ `Chips & Guacamole` unmatched (closest: Chips 0.73)
 - `Chips & Salsa` → **Chips and Salsa** (Portion (152g), 370 kcal) [exact 2.00]
 - ❔ `Chips & Queso` unmatched (closest: Chips 0.73)
