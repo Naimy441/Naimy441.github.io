@@ -1,10 +1,10 @@
 # Nutriuni menu match report
 
-Data version 2026-11-30T16:07:25+00:00.
+Data version 2026-11-30T22:10:04+00:00.
 
 
 ---
-Totals: 1992/2915 items with nutrition (1907 base labels, 58 composed); 3727/10593 option components matched.
+Totals: 1996/2963 items with nutrition (1910 base labels, 58 composed); 3787/10680 option components matched.
 
 
 ## Bella Union
@@ -67,59 +67,61 @@ Source: mobile_order; NetNutrition units: Bella Union (23 labels). Items with nu
 
 ## Beyu Blue
 
-Source: mobile_order; NetNutrition units: Beyu Blue Coffee (136 labels). Items with nutrition: 22/47 (47%); base labels 22, composed 0; option components matched 61/831.
+Source: mobile_order; NetNutrition units: Beyu Blue Coffee (220 labels). Items with nutrition: 26/47 (55%); base labels 25, composed 0; option components matched 121/831.
 
 
 **Drip coffee**
-- ❔ `Cold Brew` unmatched (closest: NItro Cold Brew 0.89)
+- `Cold Brew` → **Cold Brew** (16 oz (454g), 0 kcal) [exact 2.04]
 - `Coffee` variants: Coffee ⇐ []; Iced Coffee ⇐ ['iced']
 - `Coffee` → **Coffee** (12 oz (340g), 0 kcal) [fuzzy 1.00]
 - `Mexican Coffee` variants: Iced Mexican Coffee ⇐ ['iced']; Mexican Coffee ⇐ []
-- `Mexican Coffee` → **Mexican Coffee** (8 oz (227g), 25 kcal) [fuzzy 1.00]
-- `Au Lait` variants: Au Lait Oat Milk ⇐ ['oat']; Au Lait Whole Milk ⇐ ['whole']; Iced Au Lait Oat Milk ⇐ ['iced', 'oat']; Iced Au Lait Whole Milk ⇐ ['iced', 'whole']
+- `Mexican Coffee` → **Mexican Coffee** (12 oz (136g), 15 kcal) [fuzzy 1.00]
+- `Au Lait` variants: Au Lait 2% Milk ⇐ ['2pct']; Au Lait Oat Milk ⇐ ['oat']; Au Lait Soy Milk ⇐ ['soy']; Iced Au Lait 2% Milk ⇐ ['2pct', 'iced']; Iced Au Lait Oat Milk ⇐ ['iced', 'oat']; Iced Au Lait Soy Milk ⇐ ['iced', 'soy']; Au Lait Whole Milk ⇐ ['whole']; Iced Au Lait Whole Milk ⇐ ['iced', 'whole']
 - `Au Lait` → **Au Lait Whole Milk** (16 oz (454g), 90 kcal) [variant]
 
 **ESPRESSO CLASSICS**
-- `Cappuccino` variants: Cappuccino Oat Milk ⇐ ['oat']; Cappuccino Whole Milk ⇐ ['whole']; Iced Cappuccino Oat Milk ⇐ ['iced', 'oat']; Iced Cappuccino Whole Milk ⇐ ['iced', 'whole']
+- `Cappuccino` variants: Cappuccino 2% Milk ⇐ ['2pct']; Cappuccino Oat Milk ⇐ ['oat']; Cappuccino Soy Milk ⇐ ['soy']; Iced Cappuccino 2% Milk ⇐ ['2pct', 'iced']; Iced Cappuccino Oat Milk ⇐ ['iced', 'oat']; Iced Cappuccino Soy Milk ⇐ ['iced', 'soy']; Cappuccino Whole Milk ⇐ ['whole']; Iced Cappuccino Whole Milk ⇐ ['iced', 'whole']
 - `Cappuccino` → **Cappuccino Whole Milk** (16 oz (454g), 200 kcal) [variant]
-- `Mocha` variants: Iced Mocha Oat Milk ⇐ ['iced', 'oat']; Iced Mocha Whole Milk ⇐ ['iced', 'whole']; Mocha Oat Milk ⇐ ['oat']; Mocha Whole Milk ⇐ ['whole']
+- `Mocha` variants: Iced Mocha 2% Milk ⇐ ['2pct', 'iced']; Iced Mocha Oat Milk ⇐ ['iced', 'oat']; Iced Mocha Soy Milk ⇐ ['iced', 'soy']; Mocha 2% Milk ⇐ ['2pct']; Mocha Oat Milk ⇐ ['oat']; Mocha Soy Milk ⇐ ['soy']; Iced Mocha Whole Milk ⇐ ['iced', 'whole']; Mocha Whole Milk ⇐ ['whole']
 - `Mocha` → **Mocha Whole Milk** (8 oz (227g), 160 kcal) [variant]
 - `FLAT WHITE` variants: Flat White Whole Milk ⇐ ['whole']
 - `FLAT WHITE` → **Flat White Whole Milk** (8 oz (227g), 100 kcal) [variant]
 - `Red Eye` variants: Iced Red Eye ⇐ ['iced']; Red Eye ⇐ []
-- `Red Eye` → **Red Eye** (16 oz (454g), 0 kcal) [exact 2.08]
-- ❔ `ESPRESSO DOUBLE SHOT` unmatched (closest: Espresso 0.62)
-- ❔ `Iced Shaken Espresso` unmatched (closest: Espresso 0.68)
+- `Red Eye` → **Red Eye** (12 oz (340g), 0 kcal) [exact 2.08]
+- ❔ `ESPRESSO DOUBLE SHOT` unmatched (closest: Espresso Shot 0.78)
+- `Iced Shaken Espresso` variants: Iced Shaken Espresso 2% Milk ⇐ ['2pct']; Iced Shaken Espresso Oat Milk ⇐ ['oat']; Iced Shaken Espresso Soy Milk ⇐ ['soy']
+- ❔ `Iced Shaken Espresso` unmatched (closest: Iced Shaken Espresso Oat Milk 0.90)
 - `Americano` variants: Americano ⇐ []; Iced Americano ⇐ ['iced']
-- `Americano` → **Americano** (16 oz (454g), 0 kcal) [exact 2.08]
-- `Latte` variants: Iced Latte Oat Milk ⇐ ['iced', 'oat']; Iced Latte Whole Milk ⇐ ['iced', 'whole']; Latte Oat Milk ⇐ ['oat']; Latte Whole Milk ⇐ ['whole']
+- `Americano` → **Americano** (12 oz (340g), 0 kcal) [exact 2.08]
+- `Latte` variants: Iced Latte Vanilla 2% Milk ⇐ ['2pct', 'iced', 'vanilla']; Iced Latte Vanilla Soy Milk ⇐ ['iced', 'soy', 'vanilla']; Iced Latte Oat Milk ⇐ ['iced', 'oat']; Iced Latte Whole Milk ⇐ ['iced', 'whole']; Latte Oat Milk ⇐ ['oat']; Latte Whole Milk ⇐ ['whole']
 - `Latte` → **Latte Whole Milk** (8 oz (227g), 120 kcal) [variant]
 - `Cortado` variants: Cortado Oat Milk ⇐ ['oat']; Cortado Whole Milk ⇐ ['whole']
 - `Cortado` → **Cortado Whole Milk** (5 oz (142g), 60 kcal) [variant]
 
 **SPECIALTY COFFEES**
-- `Dirty Chai` variants: Dirty Chai Oat Milk ⇐ ['oat']; Dirty Chai Whole Milk ⇐ ['whole']; Iced Dirty Chai Oat Milk ⇐ ['iced', 'oat']; Iced Dirty Chai Whole Milk ⇐ ['iced', 'whole']
+- `Dirty Chai` variants: Dirty Chai 2% Milk ⇐ ['2pct']; Dirty Chai Oat Milk ⇐ ['oat']; Drink Dirty Chai Soy Milk ⇐ ['soy']; Iced Dirty Chai 2% Milk ⇐ ['2pct', 'iced']; Iced Dirty Chai Oat Milk ⇐ ['iced', 'oat']; Iced Dirty Chai Soy Milk ⇐ ['iced', 'soy']; Dirty Chai Whole Milk ⇐ ['whole']; Iced Dirty Chai Whole Milk ⇐ ['iced', 'whole']
 - `Dirty Chai` → **Dirty Chai Whole Milk** (16 oz (454g), 250 kcal) [variant]
-- `Caramello` variants: Caramello Whole Milk ⇐ ['whole']; Iced Caramello Oat Milk ⇐ ['iced', 'oat']; Iced Caramello Whole Milk ⇐ ['iced', 'whole']
+- `Caramello` variants: Drink Caramello 2% Milk ⇐ ['2pct']; Drink Caramello Soy Milk ⇐ ['soy']; Iced Caramello 2% Milk ⇐ ['2pct', 'iced']; Iced Caramello Oat Milk ⇐ ['iced', 'oat']; Iced Caramello Soy Milk ⇐ ['iced', 'soy']; Caramello Whole Milk ⇐ ['whole']; Iced Caramello Whole Milk ⇐ ['iced', 'whole']
 - `Caramello` → **Caramello Whole Milk** (8 oz (227g), 170 kcal) [variant]
-- `Oprah Mocha` variants: Iced Oprah Mocha Oat Milk ⇐ ['iced', 'oat']; Iced Oprah Mocha Whole Milk ⇐ ['iced', 'whole']; Oprah Mocha Oat Milk ⇐ ['oat']; Oprah Mocha Whole Milk ⇐ ['whole']
+- `Oprah Mocha` variants: Iced Oprah Mocha 2% Milk ⇐ ['2pct', 'iced']; Iced Oprah Mocha Oat Milk ⇐ ['iced', 'oat']; Iced Oprah Mocha Soy Milk ⇐ ['iced', 'soy']; Oprah Mocha 2% Milk ⇐ ['2pct']; Oprah Mocha Oat Milk ⇐ ['oat']; Oprah Mocha Soy Milk ⇐ ['soy']; Iced Oprah Mocha Whole Milk ⇐ ['iced', 'whole']; Oprah Mocha Whole Milk ⇐ ['whole']
 - `Oprah Mocha` → **Oprah Mocha Whole Milk** (16 oz (454g), 330 kcal) [variant]
-- `Mexican Latte` variants: Iced Mexican Latte Oat Milk ⇐ ['iced', 'oat']; Iced Mexican Latte Whole Milk ⇐ ['iced', 'whole']; Mexican Latte Oat Milk ⇐ ['oat']; Mexican Latte Whole Milk ⇐ ['whole']
+- `Mexican Latte` variants: Drink Mexican Latte Soy Milk ⇐ ['soy']; Iced Mexican Latte 2% Milk ⇐ ['2pct', 'iced']; Iced Mexican Latte Oat Milk ⇐ ['iced', 'oat']; Iced Mexican Latte Soy Milk ⇐ ['iced', 'soy']; Mexican Latte 2% Milk ⇐ ['2pct']; Mexican Latte Oat Milk ⇐ ['oat']; Iced Mexican Latte Whole Milk ⇐ ['iced', 'whole']; Mexican Latte Whole Milk ⇐ ['whole']
 - `Mexican Latte` → **Mexican Latte Whole Milk** (16 oz (454g), 300 kcal) [variant]
-- `La Vanilla` variants: Iced La Vanilla Oat Milk ⇐ ['iced', 'oat']; Iced La Vanilla Whole Milk ⇐ ['iced', 'whole']; La Vanilla Oat Milk ⇐ ['oat']; La Vanilla Whole Milk ⇐ ['whole']
+- `La Vanilla` variants: La Vanilla 2% Milk ⇐ ['2pct']; La Vanilla Oat Milk ⇐ ['oat']; La Vanilla Soy Milk ⇐ ['soy']; Iced La Vanilla Oat Milk ⇐ ['iced', 'oat']; Iced La Vanilla Whole Milk ⇐ ['iced', 'whole']; La Vanilla Whole Milk ⇐ ['whole']
 - `La Vanilla` → **La Vanilla Whole Milk** (16 oz (454g), 480 kcal) [variant]
-- `Turtle Mocha` variants: Iced Turtle Mocha Oat Milk ⇐ ['iced', 'oat']; Iced Turtle Mocha Whole Milk ⇐ ['iced', 'whole']; Turtle Mocha Oat Milk ⇐ ['oat']; Turtle Mocha Whole Milk ⇐ ['whole']
+- `Turtle Mocha` variants: Iced Turtle Mocha 2% Milk ⇐ ['2pct', 'iced']; Iced Turtle Mocha Oat Milk ⇐ ['iced', 'oat']; Iced Turtle Mocha Soy Milk ⇐ ['iced', 'soy']; Turtle Mocha 2% Milk ⇐ ['2pct']; Turtle Mocha Oat Milk ⇐ ['oat']; Turtle Mocha Soy Milk ⇐ ['soy']; Iced Turtle Mocha Whole Milk ⇐ ['iced', 'whole']; Turtle Mocha Whole Milk ⇐ ['whole']
 - `Turtle Mocha` → **Turtle Mocha Whole Milk** (8 oz (227g), 160 kcal) [variant]
 
 **TEA & NON COFFEE**
-- `Chai Latte` variants: Chai Latte Oat Milk ⇐ ['oat']; Chai Latte Whole Milk ⇐ ['whole']; Iced Chai Latte Oat Milk ⇐ ['iced', 'oat']; Iced Chai Latte Whole Milk ⇐ ['iced', 'whole']
+- `Chai Latte` variants: Chai Latte Oat Milk ⇐ ['oat']; Chai Latte Soy Milk ⇐ ['soy']; Drink Chai Latte 2% Milk ⇐ ['2pct']; Iced Chai Latte 2% Milk ⇐ ['2pct', 'iced']; Iced Chai Latte Oat Milk ⇐ ['iced', 'oat']; Iced Chai Latte Soy Milk ⇐ ['iced', 'soy']; Chai Latte Whole Milk ⇐ ['whole']; Iced Chai Latte Whole Milk ⇐ ['iced', 'whole']
 - `Chai Latte` → **Chai Latte Whole Milk** (12 oz (340g), 210 kcal) [variant]
-- `Hot Chocolate` variants: Hot Chocolate Oat Milk ⇐ ['oat']; Hot Chocolate Whole Milk ⇐ ['whole']
+- `Hot Chocolate` variants: Hot Chocolate 2% Milk ⇐ ['2pct']; Hot Chocolate Oat Milk ⇐ ['oat']; Hot Chocolate Soy Milk ⇐ ['soy']; Hot Chocolate Whole Milk ⇐ ['whole']
 - `Hot Chocolate` → **Hot Chocolate Whole Milk** (8 oz (227g), 190 kcal) [variant]
-- `Matcha Latte` variants: Iced Matcha Latte Oat Milk ⇐ ['iced', 'oat']; Iced Matcha Latte Whole Milk ⇐ ['iced', 'whole']; Matcha Latte Oat Milk ⇐ ['oat']; Matcha Latte Whole Milk ⇐ ['whole']
+- `Matcha Latte` variants: Iced Matcha Latte 2% Milk ⇐ ['2pct', 'iced']; Iced Matcha Latte Oat Milk ⇐ ['iced', 'oat']; Iced Matcha Latte Soy Milk ⇐ ['iced', 'soy']; Matcha Latte 2% Milk ⇐ ['2pct']; Matcha Latte Oat Milk ⇐ ['oat']; Matcha Latte Soy Milk ⇐ ['soy']; Iced Matcha Latte Whole Milk ⇐ ['iced', 'whole']; Matcha Latte Whole Milk ⇐ ['whole']
 - `Matcha Latte` → **Matcha Latte Whole Milk** (12 oz (340g), 250 kcal) [variant]
 - `Smoothie` variants: Mango Smoothie ⇐ ['mango']; Pineapple Smoothie ⇐ ['pineapple']; Strawberry Smoothie ⇐ ['strawberry']
-- `Smoothie` → **Mango Smoothie** (16 oz (454g), 530 kcal) [variant]
+- `Smoothie` → **Mango Smoothie** (16 oz (454g), 510 kcal) [variant]
+- ❔ `Herbal Tea` unmatched (closest: Hot Tea 0.59)
 - `Steamer` variants: Steamer Oat Milk ⇐ ['oat']; Steamer Whole Milk ⇐ ['whole']
 - `Steamer` → **Steamer Whole Milk** (8 oz (227g), 150 kcal) [variant]
 
@@ -127,6 +129,9 @@ Source: mobile_order; NetNutrition units: Beyu Blue Coffee (136 labels). Items w
 - `Bagel Plain` → **Plain Bagel** (Bagel (99g), 260 kcal) [fuzzy 1.08]
 
 **FOOD**
+- ❔ `Egg and Cheese` unmatched (closest: Egg and Cheese Sandwich 0.85)
+- `Bacon Egg and cheese` → **Bacon Egg and Cheese Sandwich** (Sandwich (147g), 420 kcal) [fuzzy 0.89]
+- `Sausage Egg and Cheese` → **Sausage Egg and Cheese Sandwich** (Sandwich (189g), 530 kcal) [fuzzy 0.89]
 
 **SNACKS**
 
@@ -159,11 +164,11 @@ Source: mobile_order; NetNutrition units: Beyu Blue Coffee (136 labels). Items w
 - `Cinnamon Syrup` → Cinnamon Syrup (1/2 Pump Portion (5g), 15 kcal) [exact 2.08]
 - `Classic Oatmeal` → —
 - `Cocoa Powder` → —
-- `Coconut Cold Foam` → —
+- `Coconut Cold Foam` → Cold Foam (Portion (113g), 270 kcal) [exact 2.04]
 - `Coconut Protein Cold Foam` → —
 - `Decaf Espresso` → —
 - `Everything Bagel` → —
-- `Extra Shot Espresso` → —
+- `Extra Shot Espresso` → Espresso Shot (Shot (25g), 0 kcal) [exact 2.08]
 - `Granny Smith Apple` → —
 - `Grapes` → —
 - `Half and Half` → —
@@ -216,7 +221,7 @@ Source: mobile_order; NetNutrition units: Beyu Blue Coffee (136 labels). Items w
 - `Vanilla Cold Foam` → —
 - `Vanilla Protein Cold Foam` → —
 - `Vanilla Syrup` → Vanilla Syrup (1 Pump Portion (10g), 30 kcal) [exact 2.08]
-- `Whipped Cream` → —
+- `Whipped Cream` → Whipped Cream (1.6 oz Portion (45g), 180 kcal) [exact 2.08]
 - `White Chocolate` → —
 
 ## Cafe
@@ -584,8 +589,8 @@ Source: mobile_order; NetNutrition units: The Farmstead, Sprout (107 labels). It
 **Breakfast**
 - `Breakfast Potatoes` → **Breakfast Potatoes** (3.7 oz Portion (105g), 260 kcal) [exact 2.00]
 - `Avocado Toast` → **Avocado Toast** (Sandwich (229g), 410 kcal) [exact 2.08]
-- ❔ `French Toast` unmatched (closest: French Toast Sticks 0.92)
 - `Plain Oatmeal (No toppings)` → **Oatmeal** (7.5 oz Portion (213g), 150 kcal) [manual]
+- ❔ `French Toast` unmatched (closest: French Toast Sticks 0.92)
 - ❔ `Tofu Scramble and Potatoes` unmatched (closest: Tofu Scramble 0.94)
 - `Breakfast burrito` → **Breakfast Burrito** (Burrito (244g), 300 kcal) [exact 2.00]
 - `Oatmeal (3 Toppings)` → **Oatmeal** (7.5 oz Portion (213g), 150 kcal) [exact 2.08]
@@ -617,9 +622,9 @@ Source: mobile_order; NetNutrition units: The Farmstead, Sprout (107 labels). It
 - `Black Bean Burger` → **Black Bean Burger Sandwich** (Sandwich (232g), 440 kcal) [fuzzy 1.00]
 
 **Sprout Entrees**
+- `Plant-Based Chicken Nuggets Meal` → **Plant Based Chicken Nuggets** (3.35 oz Portion (100g), 230 kcal) [manual]
 - `Avocado Toast` → **Avocado Toast** (Sandwich (229g), 410 kcal) [exact 2.00]
 - `Plant-Based Chicken Nuggets` → **Plant Based Chicken Nuggets** (3.35 oz Portion (100g), 230 kcal) [exact 2.08]
-- `Plant-Based Chicken Nuggets Meal` → **Plant Based Chicken Nuggets** (3.35 oz Portion (100g), 230 kcal) [manual]
 - `Chickpea Stew` → **Chickpea Stew** (11.25 oz Portion (319g), 110 kcal) [exact 2.08]
 - `Three Bean Nadura Chili` → **Plant Based Chili with Nadura** (8.64 oz Portion (245g), 170 kcal) [manual]
 
@@ -738,12 +743,12 @@ Source: mobile_order; NetNutrition units: Freeman Café (181 labels). Items with
 - `Freeman Famous Veg Matzo Ball Soup (V)` → **Vegetable Matzo Ball Soup** (14 oz Portion (399g), 110 kcal) [exact 2.00]
 
 **Salads**
-- `Small Garden Salad (V+ GFF)` → **Garden Salad** (3.2 oz Portion (92g), 15 kcal) [exact 2.00]
 - `Fattoush Salad (V+)` → **Fattoush Salad** (10 oz Portion (283g), 400 kcal) [exact 2.00]
 - `Israeli Salad (V+ GFF)` → **Israeli Salad** (10 oz Portion (283g), 40 kcal) [exact 2.00]
 - `Large Garden Salad (V+ GFF)` variants: Large Garden Salad ⇐ []
 - `Large Garden Salad (V+ GFF)` → **Large Garden Salad** (Salad (255g), 45 kcal) [variant]
 - `Quinoa and Roasted Veggies (V+ GFF)` → **Roasted Vegetable Quinoa Salad** (Salad (200g), 530 kcal) [fuzzy 1.03]
+- `Small Garden Salad (V+ GFF)` → **Garden Salad** (3.2 oz Portion (92g), 15 kcal) [exact 2.00]
 - ❔ `Fruit Salad` unmatched (closest: Mixed Fruit Salad 0.84)
 - `Hummus Plate (V+)` → **Hummus Plate** (Plate (299g), 510 kcal) [exact 2.03]
 
@@ -812,11 +817,11 @@ Source: mobile_order; NetNutrition units: Freeman Café (181 labels). Items with
 - `Cafe Americano` → **Café Americano** (Medium (454g), 0 kcal) [fuzzy 1.03]
 - `Cafe Latte` variants: Café Latte Oat Milk ⇐ ['oat', 'small']; Café Latte Soy Milk ⇐ ['medium', 'soy']; Iced Café Latte Oat Milk ⇐ ['iced', 'medium', 'oat']; Iced Café Latte Soy Milk ⇐ ['iced', 'medium', 'soy']
 - ❔ `Cafe Latte` unmatched (closest: Café Latte Oat Milk 0.82)
+- `Hot Tea` → **Hot Tea** (Small (328g), 0 kcal) [exact 2.03]
 - `Cafe Mocha` variants: Café Mocha Oat Milk ⇐ ['medium', 'oat']; Café Mocha Soy Milk ⇐ ['medium', 'soy']; Iced Café Mocha Oat Milk ⇐ ['iced', 'medium', 'oat']; Iced Café Mocha Soy Milk ⇐ ['iced', 'medium', 'soy']
 - ❔ `Cafe Mocha` unmatched (closest: Café Mocha Oat Milk 0.85)
 - `Cappuccino` variants: Cappuccino Oat Milk ⇐ ['medium', 'oat']; Cappuccino Soy Milk ⇐ ['medium', 'soy']
 - ❔ `Cappuccino` unmatched (closest: Cappuccino Oat Milk 0.79)
-- `Hot Tea` → **Hot Tea** (Small (328g), 0 kcal) [exact 2.03]
 
 **Coffee Specials**
 - `Turtle Latte` variants: Iced Turtle Latte Oat Milk ⇐ ['iced', 'medium', 'oat']; Iced Turtle Latte Soy Milk ⇐ ['iced', 'medium', 'soy']; Turtle Latte Oat Milk ⇐ ['oat', 'small']; Turtle Latte Soy Milk ⇐ ['medium', 'soy']
@@ -978,8 +983,8 @@ Source: mobile_order; NetNutrition units: Ginger + Soy (102 labels). Items with 
 - `$5 Meal Deal` composed from its options
 
 **Everyday Plate**
-- `Tteokbokki` → **Tteokbokki** (Portion (564g), 480 kcal) [exact 2.00]
 - `Pad Thai` → **Pad Thai** (18 oz Portion (509g), 1240 kcal) [exact 2.00]
+- `Tteokbokki` → **Tteokbokki** (Portion (564g), 480 kcal) [exact 2.00]
 
 **Make Own Bowl**
 - `Make Your Own Bowl` composed from its options
@@ -991,17 +996,17 @@ Source: mobile_order; NetNutrition units: Ginger + Soy (102 labels). Items with 
 - ❔ `Spicy Miso Ramen` unmatched (closest: Spicy Miso Soup 0.64)
 
 **Small Bites**
-- `Vegetable Spring Rolls` → **Vegetable Spring Roll** (2 Piece Portion (8g), 15 kcal) [exact 2.05]
-- `Soup Dumplings` → **Soup Dumpling** (Dumpling Portion (142g), 200 kcal) [exact 2.05]
-- `Steamed Chicken Dumplings` → **Steamed Chicken Dumpling** (7 Dumpling Portion (151g), 210 kcal) [exact 2.05]
-- `Pork Bun` → **Pork Buns** (Bun (170g), 420 kcal) [exact 2.05]
-- `Fried Chicken Dumplings` → **Fried Chicken Dumplings** (7 Dumpling Portion (158g), 280 kcal) [exact 2.05]
-- `Steamed Vegetable Dumplings` → **Steamed Vegetable Dumpling** (7 Dumpling Portion (125g), 220 kcal) [exact 2.05]
-- `Shrimp Shumai` → **Shrimp Shumai** (5.65 oz Portion (160g), 290 kcal) [exact 2.05]
-- `Bulgogi Spring Rolls` → **Bulgogi Spring Roll** (3 Roll Portion (165g), 550 kcal) [exact 2.05]
-- `Steamed Beef Dumplings` → **Steamed Beef Dumplings** (7 Dumpling Portion (151g), 270 kcal) [exact 2.05]
 - `Fried Beef Dumplings` → **Fried Beef Bulgogi Dumplings** (7 Dumpling Portion (158g), 340 kcal) [manual]
+- `Fried Chicken Dumplings` → **Fried Chicken Dumplings** (7 Dumpling Portion (158g), 280 kcal) [exact 2.05]
 - `Fried Vegetable Dumplings` → **Fried Vegetable Dumpling** (7 Dumpling Portion (125g), 230 kcal) [exact 2.05]
+- `Vegetable Spring Rolls` → **Vegetable Spring Roll** (2 Piece Portion (8g), 15 kcal) [exact 2.05]
+- `Pork Bun` → **Pork Buns** (Bun (170g), 420 kcal) [exact 2.05]
+- `Soup Dumplings` → **Soup Dumpling** (Dumpling Portion (142g), 200 kcal) [exact 2.05]
+- `Steamed Vegetable Dumplings` → **Steamed Vegetable Dumpling** (7 Dumpling Portion (125g), 220 kcal) [exact 2.05]
+- `Steamed Chicken Dumplings` → **Steamed Chicken Dumpling** (7 Dumpling Portion (151g), 210 kcal) [exact 2.05]
+- `Shrimp Shumai` → **Shrimp Shumai** (5.65 oz Portion (160g), 290 kcal) [exact 2.05]
+- `Steamed Beef Dumplings` → **Steamed Beef Dumplings** (7 Dumpling Portion (151g), 270 kcal) [exact 2.05]
+- `Bulgogi Spring Rolls` → **Bulgogi Spring Roll** (3 Roll Portion (165g), 550 kcal) [exact 2.05]
 
 **Drinks**
 
@@ -1736,14 +1741,18 @@ Source: mobile_order; NetNutrition units: J.B.'s Roast & Chops (56 labels). Item
 
 ## McDonald's
 
-Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition: 0/250 (0%); base labels 0, composed 0; option components matched 0/1175.
+Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition: 0/298 (0%); base labels 0, composed 0; option components matched 0/1262.
 
-
-**Breakfast Specials**
 
 **Game Day Deals**
 
+**Signature Crafted**
+
+**Signature Crafted Combo**
+
 **Bundles**
+
+**Breakfast Specials**
 
 **Big Breakfast**
 
@@ -1760,10 +1769,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 **Burritos**
 
 **Breakfast Side**
-
-**Signature Crafted Entree**
-
-**Signature Crafted Combo**
 
 **Meal Deals**
 
@@ -1844,6 +1849,8 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Filet O Fish` → —
 - `Folded` → —
 - `Hash Brown` → —
+- `Home Alone Large Shaker Fries` → —
+- `Home Alone Medium Shaker Fries` → —
 - `Honey` → —
 - `Honey Mustard` → —
 - `Hot Mustard` → —
@@ -1853,9 +1860,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Large Blackberry Passion Fruit Refresher` → —
 - `Large Blue Raspberry Frozen` → —
 - `Large Cappuccino` → —
-- `Large Caramel Apple Pie Frappe` → —
-- `Large Caramel Apple Pie Iced Coffee` → —
-- `Large Caramel Apple Pie Latte` → —
 - `Large Caramel Cappuccino` → —
 - `Large Caramel Frappe` → —
 - `Large Caramel Latte` → —
@@ -1874,7 +1878,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Large Frosted Cranberry Splash w Sprite` → —
 - `Large Fry` → —
 - `Large Hot Tea` → —
-- `Large Iced Caramel Apple Pie Latte` → —
 - `Large Iced Caramel Coffee` → —
 - `Large Iced Caramel Latte` → —
 - `Large Iced Caramel Macchiato` → —
@@ -1917,9 +1920,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Medium Americano` → —
 - `Medium Blue Raspberry Frozen` → —
 - `Medium Cappuccino` → —
-- `Medium Caramel Apple Pie Frappe` → —
-- `Medium Caramel Apple Pie Iced Coffee` → —
-- `Medium Caramel Apple Pie Latte` → —
 - `Medium Caramel Cappuccino` → —
 - `Medium Caramel Frappe` → —
 - `Medium Caramel Latte` → —
@@ -1938,7 +1938,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Medium Frosted Cranberry Splash w Sprite` → —
 - `Medium Fry` → —
 - `Medium Hot Tea` → —
-- `Medium Iced Caramel Apple Pie Latte` → —
 - `Medium Iced Caramel Coffee` → —
 - `Medium Iced Caramel Latte` → —
 - `Medium Iced Caramel Macchiato` → —
@@ -1994,9 +1993,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Small Blackberry Passion Fruit Refresher` → —
 - `Small Blue Raspberry Frozen` → —
 - `Small Cappuccino` → —
-- `Small Caramel Apple Pie Frappe` → —
-- `Small Caramel Apple Pie Iced Coffee` → —
-- `Small Caramel Apple Pie Latte` → —
 - `Small Caramel Cappuccino` → —
 - `Small Caramel Frappe` → —
 - `Small Caramel Latte` → —
@@ -2015,7 +2011,6 @@ Source: mobile_order; NetNutrition units: none (0 labels). Items with nutrition:
 - `Small Frosted Cranberry Splash w Sprite` → —
 - `Small Fry` → —
 - `Small Hot Tea` → —
-- `Small Iced Caramel Apple Pie Latte` → —
 - `Small Iced Caramel Coffee` → —
 - `Small Iced Caramel Latte` → —
 - `Small Iced Caramel Macchiato` → —
@@ -2068,8 +2063,8 @@ Source: mobile_order; NetNutrition units: The Pitchfork (88 labels). Items with 
 
 
 **Biscuits Bagels Pancakes**
-- ❔ `Fried Chicken Biscuit` unmatched (closest: Fried Chicken Breast 0.76)
 - `Lox & Bagel` → **Lox and Bagel** (Sandwich (288g), 580 kcal) [exact 2.00]
+- ❔ `Fried Chicken Biscuit` unmatched (closest: Fried Chicken Breast 0.76)
 - `Plain Bagel` → **Plain Bagel** (Bagel (113g), 300 kcal) [fuzzy 1.00]
 - `Breakfast Biscuit` → **Breakfast Biscuit** (Biscuit (80g), 250 kcal) [exact 2.00]
 - ❔ `Breakfast Biscuit Protein` unmatched (closest: Breakfast Biscuit 0.80)
@@ -2087,19 +2082,19 @@ Source: mobile_order; NetNutrition units: The Pitchfork (88 labels). Items with 
 - `Build Your Own Omelette` composed from its options
 
 **Salads**
-- `Kale Salad` → **Kale Salad** (Salad (323g), 550 kcal) [exact 2.00]
-- `Arugula Salad` → **Arugula Salad** (Salad (396g), 520 kcal) [exact 2.00]
 - `California Club Salad` → **California Club Salad** (Salad (510g), 960 kcal) [exact 2.00]
+- `Arugula Salad` → **Arugula Salad** (Salad (396g), 520 kcal) [exact 2.00]
+- `Kale Salad` → **Kale Salad** (Salad (323g), 550 kcal) [exact 2.00]
 - `E Tu Caesar Salad` → **E Tu Caesar Salad** (Salad (340g), 700 kcal) [exact 2.00]
 
 **Entrees**
 - `Spaghetti and Meatballs` → **Spaghetti and Meatballs** (Portion (709g), 1350 kcal) [exact 2.00]
 - ❔ `Spaghetti No Meatballs` unmatched (closest: Spaghetti and Meatballs 0.80)
-- `Chicken Parmesan` → **Chicken Parmesan Pitchfork** (Portion (652g), 880 kcal) [fuzzy 1.00]
 - ❔ `Flank Steak Frites` unmatched (closest: Steak 0.60)
-- `Veggie Hot Pot` → **Veggie Hot Pot Pitchfork** (Portion (573g), 500 kcal) [fuzzy 1.00]
 - `Veggie Lasagna` → **Veggie Lasagna** (10 oz Portion (283g), 360 kcal) [exact 2.00]
+- `Chicken Parmesan` → **Chicken Parmesan Pitchfork** (Portion (652g), 880 kcal) [fuzzy 1.00]
 - `Salmon Hot Pot` → **Salmon Hot Pot** (Portion (919g), 1380 kcal) [exact 2.00]
+- `Veggie Hot Pot` → **Veggie Hot Pot Pitchfork** (Portion (573g), 500 kcal) [fuzzy 1.00]
 
 **Sandwiches**
 - `Grilled Cheese Sandwich` → **Grilled Cheese Sandwich** (Sandwich (214g), 830 kcal) [exact 2.00]
@@ -2165,8 +2160,8 @@ Source: mobile_order; NetNutrition units: The Pitchfork (88 labels). Items with 
 - `Grilled Chicken Sandwich` → **Grilled Chicken Sandwich** (Sandwich (293g), 490 kcal) [exact 2.00]
 - `Grilled Cheese Sandwich` → **Grilled Cheese Sandwich** (Sandwich (214g), 830 kcal) [exact 2.08]
 - `Falafel Sandwich on Pita` → **Falafel Sandwich on Whole Wheat Pita** (Sandwich (374g), 810 kcal) [manual]
-- `Black Angus Burger` → **Black Angus Burger** (Sandwich (373g), 720 kcal) [exact 2.08]
 - ❔ `Grilled Quesadilla` unmatched (closest: Cheese Quesadilla 0.66)
+- `Black Angus Burger` → **Black Angus Burger** (Sandwich (373g), 720 kcal) [exact 2.08]
 - `Mac and Cheese Bites` → **Mac and Cheese Bites** (15 Piece Portion (340g), 1250 kcal) [exact 2.08]
 - `Vegetable Samosas` → **Vegetable Samosas with Tomato Chutney** (4 Piece Portion (292g), 820 kcal) [manual]
 - `Chicken Tenders` → **Chicken Tenders** (7.8 oz Portion (221g), 600 kcal) [exact 2.08]
@@ -2482,17 +2477,17 @@ Source: mobile_order; NetNutrition units: Saladalia @ The Perk (196 labels). Ite
 - ❔ `Strawberry Fields` unmatched (closest: Strawberry Smoothie 0.73)
 
 **Sandwiches & Wraps**
-- `Greek Scrambler` → **Greek Scrambler** (Burrito (285g), 600 kcal) [exact 2.05]
 - `Buffalo Chicken` → **Buffalo Chicken Pita** (Pita (349g), 630 kcal) [manual]
-- `Southwest Chicken Wrap` → **Southwest Chicken Wrap** (Wrap (416g), 940 kcal) [exact 2.05]
-- `Hummus Veggie Wrap` → **Hummus Veggie Wrap** (Wrap (310g), 490 kcal) [exact 2.05]
 - `Chicken Shawarma` → **Chicken Shawarma** (Portion (377g), 940 kcal) [exact 2.05]
+- `Falafel` → **Falafel on Pita** (Pita (330g), 560 kcal) [manual]
+- `Hummus Veggie Wrap` → **Hummus Veggie Wrap** (Wrap (310g), 490 kcal) [exact 2.05]
+- `Southwest Chicken Wrap` → **Southwest Chicken Wrap** (Wrap (416g), 940 kcal) [exact 2.05]
 - `Chicken Salad Brioche` → **Chicken Salad Brioche** (Sandwich (343g), 760 kcal) [exact 2.05]
-- `Focazza` → **Focazza** (Portion (289g), 880 kcal) [exact 2.05]
+- `Bacon Jam Club Wrap` → **Bacon Jam Wrap** (Wrap (343g), 770 kcal) [manual]
 - `Caprese Focaccia` → **Caprese Focaccia Panini** (Sandwich (322g), 780 kcal) [manual]
 - `Caprese Focaccia Panini` → **Caprese Focaccia Panini** (Sandwich (322g), 780 kcal) [exact 2.05]
-- `Falafel` → **Falafel on Pita** (Pita (330g), 560 kcal) [manual]
-- `Bacon Jam Club Wrap` → **Bacon Jam Wrap** (Wrap (343g), 770 kcal) [manual]
+- `Focazza` → **Focazza** (Portion (289g), 880 kcal) [exact 2.05]
+- `Greek Scrambler` → **Greek Scrambler** (Burrito (285g), 600 kcal) [exact 2.05]
 
 **Salads Snack Boxes & More**
 - `Pesto Penne` → **Penne Pesto Salad** (5 oz Portion (142g), 260 kcal) [fuzzy 1.08]
@@ -2508,14 +2503,14 @@ Source: mobile_order; NetNutrition units: Saladalia @ The Perk (196 labels). Ite
 - `Farm Fresh Eggs` → **Farm Fresh Eggs** (2 Egg Portion (92g), 140 kcal) [exact 2.08]
 
 **Pastries & Desserts**
-- `Croissant` → **Plain Croissant** (Croissant (85g), 310 kcal) [fuzzy 1.03]
-- ❔ `Brownie` unmatched (closest: Cheesecake Brownie 0.80)
-- `Chocolate Croissant` → **Chocolate Croissant** (Croissant (148g), 460 kcal) [exact 2.03]
-- `Cookie` variants: Black and White Cookie ⇐ ['black', 'white']; Chocolate Chip Cookie ⇐ ['chip', 'chocolate']
-- ❔ `Cookie` unmatched (closest: Shortdough Cookie 0.78)
 - ❔ `Coconut Macaroon` unmatched (closest: Gourmet Mac N Cheese 0.65)
 - ❔ `Zaatar Croissant` unmatched (closest: Plain Croissant 0.69)
 - `Cheese Danish` → **Cheese Danish** (Danish (62g), 440 kcal) [exact 2.03]
+- `Cookie` variants: Black and White Cookie ⇐ ['black', 'white']; Chocolate Chip Cookie ⇐ ['chip', 'chocolate']
+- ❔ `Cookie` unmatched (closest: Shortdough Cookie 0.78)
+- ❔ `Brownie` unmatched (closest: Cheesecake Brownie 0.80)
+- `Croissant` → **Plain Croissant** (Croissant (85g), 310 kcal) [fuzzy 1.03]
+- `Chocolate Croissant` → **Chocolate Croissant** (Croissant (148g), 460 kcal) [exact 2.03]
 - `Sweet Bread` variants: Pumpkin Sweet Bread ⇐ ['pumpkin']
 - ❔ `Sweet Bread` unmatched (closest: Pumpkin Sweet Bread 0.88)
 
@@ -2610,47 +2605,47 @@ Source: mobile_order; NetNutrition units: Sanford Deli (205 labels). Items with 
 - ❔ `Smoothie` unmatched (closest: Strawberry Smoothie 0.85)
 
 **Bowls**
-- `Southwest Chicken Bowl` → **Southwest Chicken Bowl** (Bowl (489g), 910 kcal) [exact 2.00]
 - `Salmon Bowl` → **Salmon Bowl** (Bowl (432g), 690 kcal) [exact 2.00]
+- `Southwest Chicken Bowl` → **Southwest Chicken Bowl** (Bowl (489g), 910 kcal) [exact 2.00]
 
 **Hot Sandwiches**
 - ❔ `Breakfast Croissant` unmatched (closest: Plain Croissant 0.66)
+- `Chicken Parmesan` → **Chicken Parmesan Panini** (Sandwich (340g), 740 kcal) [manual]
 - ❔ `Chorizo Breakfast Scrambler` unmatched (closest: Chorizo Scrambler 0.84)
 - `French Beef` → **French Beef Panini** (Sandwich (385g), 790 kcal) [manual]
-- `Chicken Parmesan` → **Chicken Parmesan Panini** (Sandwich (340g), 740 kcal) [manual]
-- `Greek Scrambler` → **Greek Scrambler** (Burrito (285g), 600 kcal) [exact 2.05]
 - ❔ `Crispy Chicken Panini` unmatched (closest: Pita Crisps 0.69)
+- `Greek Scrambler` → **Greek Scrambler** (Burrito (285g), 600 kcal) [exact 2.05]
 
 **Salads and Snack Boxes**
-- `Greek Salad` → **Greek Salad** (Salad (458g), 780 kcal) [exact 2.00]
-- `Mediterranean Bento Box` → **Mediterranean Snack Box** (15 oz Portion (428g), 630 kcal) [manual]
-- `Garbanzo Greek` → **Garbanzo Greek Salad** (5 oz Portion (141g), 170 kcal) [fuzzy 1.08]
-- `Feta Cilantro Bowtie` → **Feta Cilantro Bowtie Salad** (6 oz Portion (169g), 520 kcal) [fuzzy 1.08]
 - `Farm Fresh Eggs` → **Farm Fresh Eggs** (2 Egg Portion (92g), 140 kcal) [exact 2.08]
+- `Feta Cilantro Bowtie` → **Feta Cilantro Bowtie Salad** (6 oz Portion (169g), 520 kcal) [fuzzy 1.08]
 - `Chicken Salad Bento Box` → **Chicken Salad Snack Box** (16 oz Portion (454g), 760 kcal) [manual]
 - `Fresh Fruit` → **Fruit Cup** (8 oz Portion (220g), 90 kcal) [exact 2.08]
-- `Focazza` → **Focazza** (Portion (289g), 880 kcal) [exact 2.00]
+- `Garbanzo Greek` → **Garbanzo Greek Salad** (5 oz Portion (141g), 170 kcal) [fuzzy 1.08]
+- `Greek Salad` → **Greek Salad** (Salad (458g), 780 kcal) [exact 2.00]
+- `Mediterranean Bento Box` → **Mediterranean Snack Box** (15 oz Portion (428g), 630 kcal) [manual]
 - `Granola Parfait` → **Granola Parfait** (Parfait (291g), 430 kcal) [exact 2.08]
+- `Focazza` → **Focazza** (Portion (289g), 880 kcal) [exact 2.00]
 
 **Sandwiches & Wraps**
+- `Chicken Shawarma` → **Chicken Shawarma** (Portion (377g), 940 kcal) [exact 2.05]
+- `Falafel Pita` → **Falafel on Pita** (Pita (330g), 560 kcal) [exact 2.05]
+- `Hummus Veggie Wrap` → **Hummus Veggie Wrap** (Wrap (310g), 490 kcal) [exact 2.05]
+- `Chicken Arugula` → **Chicken Arugula Sandwich** (Sandwich (244g), 740 kcal) [fuzzy 1.05]
 - ❔ `Bacon Jam Club Wrap` unmatched (closest: Bacon Jam Wrap 0.88)
 - `Caprese Focaccia` → **Caprese Focaccia Panini** (Sandwich (322g), 780 kcal) [fuzzy 1.05]
-- `Southwest Chicken Wrap` → **Southwest Chicken Wrap** (Wrap (416g), 940 kcal) [exact 2.05]
-- `Chicken Arugula` → **Chicken Arugula Sandwich** (Sandwich (244g), 740 kcal) [fuzzy 1.05]
-- `Chicken Shawarma` → **Chicken Shawarma** (Portion (377g), 940 kcal) [exact 2.05]
-- `Hummus Veggie Wrap` → **Hummus Veggie Wrap** (Wrap (310g), 490 kcal) [exact 2.05]
 - `Caprese Focaccia Panini` → **Caprese Focaccia Panini** (Sandwich (322g), 780 kcal) [exact 2.05]
-- `Falafel Pita` → **Falafel on Pita** (Pita (330g), 560 kcal) [exact 2.05]
 - `Chicken Salad Croissant` → **Chicken Salad Croissant** (Sandwich (271g), 830 kcal) [exact 2.05]
+- `Southwest Chicken Wrap` → **Southwest Chicken Wrap** (Wrap (416g), 940 kcal) [exact 2.05]
 
 **Pastries & Desserts**
-- ❔ `Coconut Macaroon` unmatched (closest: Gourmet Mac N Cheese 0.65)
 - `Chocolate Croissant` → **Chocolate Croissant** (Croissant (148g), 460 kcal) [exact 2.03]
-- `Croissant` → **Plain Croissant** (Croissant (85g), 310 kcal) [fuzzy 1.03]
-- `Cheese Danish` → **Cheese Danish** (Danish (62g), 440 kcal) [exact 2.03]
-- ❔ `Brownie` unmatched (closest: Cheesecake Brownie 0.79)
-- ❔ `Zaatar Croissant` unmatched (closest: Plain Croissant 0.69)
 - ❔ `Breads` unmatched (closest: Pumpkin Sweet Bread 0.73)
+- `Croissant` → **Plain Croissant** (Croissant (85g), 310 kcal) [fuzzy 1.03]
+- ❔ `Brownie` unmatched (closest: Cheesecake Brownie 0.79)
+- `Cheese Danish` → **Cheese Danish** (Danish (62g), 440 kcal) [exact 2.03]
+- ❔ `Coconut Macaroon` unmatched (closest: Gourmet Mac N Cheese 0.65)
+- ❔ `Zaatar Croissant` unmatched (closest: Plain Croissant 0.69)
 - `Cookie` variants: Black and White Cookie ⇐ ['black', 'white']; Chocolate Chip Cookie ⇐ ['chip', 'chocolate']
 - ❔ `Cookie` unmatched (closest: Shortdough Cookie 0.78)
 
@@ -3297,24 +3292,24 @@ Source: mobile_order; NetNutrition units: Trinity Cafe (285 labels). Items with 
 **Hot Beverages**
 - `Americano` variants: Americano ⇐ ['medium']; Iced Americano ⇐ ['iced', 'medium']; Americano ⇐ ['small']; Americano ⇐ ['large']
 - `Americano` → **Americano** (Small (340g), 0 kcal) [exact 2.02]
-- `Cafe Au Lait` variants: Cafe Au Lait Oat Milk ⇐ ['oat', 'small']; Cafe Au Lait Skim Milk ⇐ ['large', 'skim']; Cafe Au Lait Skim Milk ⇐ ['medium', 'skim']; Cafe Au Lait Soy Milk ⇐ ['large', 'soy']; Cafe Au Lait Soy Milk ⇐ ['medium', 'soy']; Cafe Au Lait Whole Milk ⇐ ['small', 'whole']; Iced Cafe Au Lait Oat Milk ⇐ ['iced', 'medium', 'oat']; Iced Cafe Au Lait Skim Milk ⇐ ['iced', 'medium', 'skim']; Iced Cafe Au Lait Soy Milk ⇐ ['iced', 'medium', 'soy']; Iced Cafe Au Lait Whole Milk ⇐ ['iced', 'medium', 'whole']; Cafe Au Lait Oat Milk ⇐ ['medium', 'oat']; Cafe Au Lait Skim Milk ⇐ ['skim', 'small']; Cafe Au Lait Soy Milk ⇐ ['small', 'soy']; Cafe Au Lait Oat Milk ⇐ ['large', 'oat']; Cafe Au Lait Whole Milk ⇐ ['large', 'whole']; Cafe Au Lait Whole Milk ⇐ ['medium', 'whole']
-- `Cafe Au Lait` → **Cafe Au Lait Whole Milk** (Small (340g), 110 kcal) [variant]
-- `Caramelado` variants: Caramelado Oat Milk ⇐ ['large', 'oat']; Caramelado Skim Milk ⇐ ['medium', 'skim']; Caramelado Skim Milk ⇐ ['skim', 'small']; Caramelado Soy Milk ⇐ ['small', 'soy']; Carmelado Whole Milk ⇐ ['small', 'whole']; Iced Caramelado Skim Milk ⇐ ['iced', 'medium', 'skim']; Iced Caramelado Soy Milk ⇐ ['iced', 'medium', 'soy']; Iced Caramelado Whole Milk ⇐ ['iced', 'medium', 'whole']; Iced Carmelado Oat Milk ⇐ ['iced', 'medium', 'oat']; Caramelado Oat Milk ⇐ ['medium', 'oat']; Caramelado Skim Milk ⇐ ['large', 'skim']; Caramelado Soy Milk ⇐ ['large', 'soy']; Carmelado Whole Milk ⇐ ['medium', 'whole']; Caramelado Soy Milk ⇐ ['medium', 'soy']; Carmelado Whole Milk ⇐ ['large', 'whole']; Caramelado Oat Milk ⇐ ['oat', 'small']
-- `Caramelado` → **Carmelado Whole Milk** (Small (340g), 300 kcal) [variant]
-- `Chai Latte` variants: Chai Tea Latte Oat Milk ⇐ ['large', 'oat', 'tea']; Chai Tea Latte Skim Milk ⇐ ['skim', 'small', 'tea']; Chai Tea Latte Soy Milk ⇐ ['small', 'soy', 'tea']; Chai Tea Latte Whole Milk ⇐ ['small', 'tea', 'whole']; Iced Chai Tea Latte Skim Milk ⇐ ['iced', 'medium', 'skim', 'tea']; Iced Chai Tea Latte Soy Milk ⇐ ['iced', 'medium', 'soy', 'tea']; Iced Chai Tea Latte Whole Milk ⇐ ['iced', 'medium', 'tea', 'whole']; Chai Tea Latte Oat Milk ⇐ ['medium', 'oat', 'tea']; Chai Tea Latte Soy Milk ⇐ ['large', 'soy', 'tea']; Chai Tea Latte Whole Milk ⇐ ['large', 'tea', 'whole']; Chai Tea Latte Skim Milk ⇐ ['large', 'skim', 'tea']; Chai Tea Latte Oat Milk ⇐ ['oat', 'small', 'tea']; Chai Tea Latte Whole Milk ⇐ ['medium', 'tea', 'whole']; Chai Tea Latte Soy Milk ⇐ ['medium', 'soy', 'tea']
-- ❔ `Chai Latte` unmatched (closest: Chai Tea Latte Oat Milk 0.77)
-- `Dirty Chai` variants: Dirty Chai Tea Latte Oat Milk ⇐ ['latte', 'oat', 'small', 'tea']; Dirty Chai Tea Latte Skim Milk ⇐ ['large', 'latte', 'skim', 'tea']; Dirty Chai Tea Latte Skim Milk ⇐ ['latte', 'skim', 'small', 'tea']; Dirty Chai Tea Latte Soy Milk ⇐ ['large', 'latte', 'soy', 'tea']; Dirty Chai Tea Latte Whole Milk ⇐ ['large', 'latte', 'tea', 'whole']; Iced Dirty Chai Tea Latte Oat ⇐ ['iced', 'latte', 'medium', 'oat', 'tea']; Iced Dirty Chai Tea Latte Skim ⇐ ['iced', 'latte', 'medium', 'skim', 'tea']; Iced Dirty Chai Tea Latte Soy ⇐ ['iced', 'latte', 'medium', 'soy', 'tea']; Iced Dirty Chai Tea Latte Whole ⇐ ['iced', 'latte', 'medium', 'tea', 'whole']; Dirty Chai Tea Latte Skim Milk ⇐ ['latte', 'medium', 'skim', 'tea']; Dirty Chai Tea Latte Soy Milk ⇐ ['latte', 'medium', 'soy', 'tea']; Dirty Chai Tea Latte Soy Milk ⇐ ['latte', 'small', 'soy', 'tea']; Dirty Chai Tea Latte Oat Milk ⇐ ['large', 'latte', 'oat', 'tea']; Dirty Chai Tea Latte Whole Milk ⇐ ['latte', 'medium', 'tea', 'whole']; Dirty Chai Tea Latte Oat Milk ⇐ ['latte', 'medium', 'oat', 'tea']
-- ❔ `Dirty Chai` unmatched (closest: Dirty Chai Tea Latte Oat Milk 0.76)
+- `Hot Tea` → **Hot Tea** (Small (328g), 0 kcal) [exact 2.00]
 - `Hot Chocolate` variants: Hot Chocolate Oat Milk ⇐ ['oat', 'small']; Hot Chocolate Skim Milk ⇐ ['large', 'skim']; Hot Chocolate Skim Milk ⇐ ['skim', 'small']; Hot Chocolate Soy Milk ⇐ ['small', 'soy']; Hot Chocolate Whole Milk ⇐ ['large', 'whole']; Hot Chocolate Oat Milk ⇐ ['large', 'oat']; Hot Chocolate Soy Milk ⇐ ['medium', 'soy']; Hot Chocolate Whole Milk ⇐ ['small', 'whole']; Hot Chocolate Oat Milk ⇐ ['medium', 'oat']; Hot Chocolate Soy Milk ⇐ ['large', 'soy']; Hot Chocolate Skim Milk ⇐ ['medium', 'skim']; Hot Chocolate Whole Milk ⇐ ['medium', 'whole']
 - `Hot Chocolate` → **Hot Chocolate Whole Milk** (Large (582g), 560 kcal) [variant]
-- `Hot Tea` → **Hot Tea** (Small (328g), 0 kcal) [exact 2.00]
+- `Cafe Au Lait` variants: Cafe Au Lait Oat Milk ⇐ ['oat', 'small']; Cafe Au Lait Skim Milk ⇐ ['large', 'skim']; Cafe Au Lait Skim Milk ⇐ ['medium', 'skim']; Cafe Au Lait Soy Milk ⇐ ['large', 'soy']; Cafe Au Lait Soy Milk ⇐ ['medium', 'soy']; Cafe Au Lait Whole Milk ⇐ ['small', 'whole']; Iced Cafe Au Lait Oat Milk ⇐ ['iced', 'medium', 'oat']; Iced Cafe Au Lait Skim Milk ⇐ ['iced', 'medium', 'skim']; Iced Cafe Au Lait Soy Milk ⇐ ['iced', 'medium', 'soy']; Iced Cafe Au Lait Whole Milk ⇐ ['iced', 'medium', 'whole']; Cafe Au Lait Oat Milk ⇐ ['medium', 'oat']; Cafe Au Lait Skim Milk ⇐ ['skim', 'small']; Cafe Au Lait Soy Milk ⇐ ['small', 'soy']; Cafe Au Lait Oat Milk ⇐ ['large', 'oat']; Cafe Au Lait Whole Milk ⇐ ['large', 'whole']; Cafe Au Lait Whole Milk ⇐ ['medium', 'whole']
+- `Cafe Au Lait` → **Cafe Au Lait Whole Milk** (Small (340g), 110 kcal) [variant]
+- `Dirty Chai` variants: Dirty Chai Tea Latte Oat Milk ⇐ ['latte', 'oat', 'small', 'tea']; Dirty Chai Tea Latte Skim Milk ⇐ ['large', 'latte', 'skim', 'tea']; Dirty Chai Tea Latte Skim Milk ⇐ ['latte', 'skim', 'small', 'tea']; Dirty Chai Tea Latte Soy Milk ⇐ ['large', 'latte', 'soy', 'tea']; Dirty Chai Tea Latte Whole Milk ⇐ ['large', 'latte', 'tea', 'whole']; Iced Dirty Chai Tea Latte Oat ⇐ ['iced', 'latte', 'medium', 'oat', 'tea']; Iced Dirty Chai Tea Latte Skim ⇐ ['iced', 'latte', 'medium', 'skim', 'tea']; Iced Dirty Chai Tea Latte Soy ⇐ ['iced', 'latte', 'medium', 'soy', 'tea']; Iced Dirty Chai Tea Latte Whole ⇐ ['iced', 'latte', 'medium', 'tea', 'whole']; Dirty Chai Tea Latte Skim Milk ⇐ ['latte', 'medium', 'skim', 'tea']; Dirty Chai Tea Latte Soy Milk ⇐ ['latte', 'medium', 'soy', 'tea']; Dirty Chai Tea Latte Soy Milk ⇐ ['latte', 'small', 'soy', 'tea']; Dirty Chai Tea Latte Oat Milk ⇐ ['large', 'latte', 'oat', 'tea']; Dirty Chai Tea Latte Whole Milk ⇐ ['latte', 'medium', 'tea', 'whole']; Dirty Chai Tea Latte Oat Milk ⇐ ['latte', 'medium', 'oat', 'tea']
+- ❔ `Dirty Chai` unmatched (closest: Dirty Chai Tea Latte Oat Milk 0.76)
+- `Caramelado` variants: Caramelado Oat Milk ⇐ ['large', 'oat']; Caramelado Skim Milk ⇐ ['medium', 'skim']; Caramelado Skim Milk ⇐ ['skim', 'small']; Caramelado Soy Milk ⇐ ['small', 'soy']; Carmelado Whole Milk ⇐ ['small', 'whole']; Iced Caramelado Skim Milk ⇐ ['iced', 'medium', 'skim']; Iced Caramelado Soy Milk ⇐ ['iced', 'medium', 'soy']; Iced Caramelado Whole Milk ⇐ ['iced', 'medium', 'whole']; Iced Carmelado Oat Milk ⇐ ['iced', 'medium', 'oat']; Caramelado Oat Milk ⇐ ['medium', 'oat']; Caramelado Skim Milk ⇐ ['large', 'skim']; Caramelado Soy Milk ⇐ ['large', 'soy']; Carmelado Whole Milk ⇐ ['medium', 'whole']; Caramelado Soy Milk ⇐ ['medium', 'soy']; Carmelado Whole Milk ⇐ ['large', 'whole']; Caramelado Oat Milk ⇐ ['oat', 'small']
+- `Caramelado` → **Carmelado Whole Milk** (Small (340g), 300 kcal) [variant]
+- ❔ `White Choc Mocha` unmatched (closest: White Chocolate Cranberry Cookie 0.63)
 - `Latte` variants: Chai Tea Latte Oat Milk ⇐ ['chai', 'large', 'oat', 'tea']; Chai Tea Latte Skim Milk ⇐ ['chai', 'skim', 'small', 'tea']; Chai Tea Latte Soy Milk ⇐ ['chai', 'small', 'soy', 'tea']; Chai Tea Latte Whole Milk ⇐ ['chai', 'small', 'tea', 'whole']; Iced Chai Tea Latte Skim Milk ⇐ ['chai', 'iced', 'medium', 'skim', 'tea']; Iced Chai Tea Latte Soy Milk ⇐ ['chai', 'iced', 'medium', 'soy', 'tea']; Iced Chai Tea Latte Whole Milk ⇐ ['chai', 'iced', 'medium', 'tea', 'whole']; Iced Latte Oat Milk ⇐ ['iced', 'medium', 'oat']; Iced Latte Skim Milk ⇐ ['iced', 'medium', 'skim']; Iced Latte Whole Milk ⇐ ['iced', 'medium', 'whole']; Latte Oat Milk ⇐ ['medium', 'oat']; Latte Skim Milk ⇐ ['large', 'skim']; Latte Soy Milk ⇐ ['small', 'soy']; Latte Whole Milk ⇐ ['large', 'whole']; Chai Tea Latte Oat Milk ⇐ ['chai', 'medium', 'oat', 'tea']; Chai Tea Latte Soy Milk ⇐ ['chai', 'large', 'soy', 'tea']; Chai Tea Latte Whole Milk ⇐ ['chai', 'large', 'tea', 'whole']; Latte Oat Milk ⇐ ['large', 'oat']; Latte Skim Milk ⇐ ['medium', 'skim']; Latte Soy Milk ⇐ ['medium', 'soy']; Latte Whole Milk ⇐ ['small', 'whole']; Chai Tea Latte Skim Milk ⇐ ['chai', 'large', 'skim', 'tea']; Latte Soy Milk ⇐ ['large', 'soy']; Chai Tea Latte Oat Milk ⇐ ['chai', 'oat', 'small', 'tea']; Chai Tea Latte Whole Milk ⇐ ['chai', 'medium', 'tea', 'whole']; Latte Whole Milk ⇐ ['medium', 'whole']; Latte Oat Milk ⇐ ['oat', 'small']; Chai Tea Latte Soy Milk ⇐ ['chai', 'medium', 'soy', 'tea']; Latte Skim Milk ⇐ ['skim', 'small']
 - `Latte` → **Latte Whole Milk** (Large (598g), 340 kcal) [variant]
 - `Red Eye` variants: Iced Red Eye ⇐ ['iced', 'medium']; Red Eye ⇐ ['small']; Red Eye ⇐ ['large']; Red Eye ⇐ ['medium']
 - `Red Eye` → **Red Eye** (Small (340g), 0 kcal) [exact 2.02]
+- `Chai Latte` variants: Chai Tea Latte Oat Milk ⇐ ['large', 'oat', 'tea']; Chai Tea Latte Skim Milk ⇐ ['skim', 'small', 'tea']; Chai Tea Latte Soy Milk ⇐ ['small', 'soy', 'tea']; Chai Tea Latte Whole Milk ⇐ ['small', 'tea', 'whole']; Iced Chai Tea Latte Skim Milk ⇐ ['iced', 'medium', 'skim', 'tea']; Iced Chai Tea Latte Soy Milk ⇐ ['iced', 'medium', 'soy', 'tea']; Iced Chai Tea Latte Whole Milk ⇐ ['iced', 'medium', 'tea', 'whole']; Chai Tea Latte Oat Milk ⇐ ['medium', 'oat', 'tea']; Chai Tea Latte Soy Milk ⇐ ['large', 'soy', 'tea']; Chai Tea Latte Whole Milk ⇐ ['large', 'tea', 'whole']; Chai Tea Latte Skim Milk ⇐ ['large', 'skim', 'tea']; Chai Tea Latte Oat Milk ⇐ ['oat', 'small', 'tea']; Chai Tea Latte Whole Milk ⇐ ['medium', 'tea', 'whole']; Chai Tea Latte Soy Milk ⇐ ['medium', 'soy', 'tea']
+- ❔ `Chai Latte` unmatched (closest: Chai Tea Latte Oat Milk 0.77)
 - `Steamer` variants: Steamer Oat Milk ⇐ ['medium', 'oat']; Steamer Skim Milk ⇐ ['medium', 'skim']; Steamer Soy Milk ⇐ ['large', 'soy']; Steamer Whole Milk ⇐ ['large', 'whole']; Steamer Soy Milk ⇐ ['medium', 'soy']; Steamer Whole Milk ⇐ ['medium', 'whole']; Steamer Whole Milk ⇐ ['small', 'whole']; Steamer Soy Milk ⇐ ['small', 'soy']; Steamer Oat Milk ⇐ ['oat', 'small']; Steamer Skim Milk ⇐ ['large', 'skim']; Steamer Skim Milk ⇐ ['skim', 'small']; Steamer Oat Milk ⇐ ['large', 'oat']
 - `Steamer` → **Steamer Whole Milk** (Small (340g), 220 kcal) [variant]
-- ❔ `White Choc Mocha` unmatched (closest: White Chocolate Cranberry Cookie 0.63)
 
 **Cold Beverages**
 - ❔ `Gold Peak Sweet Tea` unmatched (closest: Gold Peak Sweetened Tea 0.70)
@@ -3326,24 +3321,24 @@ Source: mobile_order; NetNutrition units: Trinity Cafe (285 labels). Items with 
 - `Egg and Cheese Burrito` → **Egg and Cheese Burrito** (Wrap (329g), 690 kcal) [exact 2.00]
 
 **Pastries**
+- `Cinnamon Rolls` → **Cinnamon Roll** (Roll (267g), 840 kcal) [exact 2.00]
 - `Cream Cheese` → **Cream Cheese** (Pkg (28g), 70 kcal) [exact 2.00]
-- `Croissant` → **Butter Croissant** (Pastry (85g), 310 kcal) [manual]
-- `Muffin` variants: Blueberry Muffin ⇐ ['blueberry']; Orange Blossom Muffin ⇐ ['blossom', 'orange']; Chocolate Chip Muffin ⇐ ['chip', 'chocolate']; Apple Cinnamon Muffin ⇐ ['apple', 'cinnamon']
-- ❔ `Muffin` unmatched (closest: Blueberry Muffin 0.77)
+- `Lemon Loaf` → **Lemon Loaf** (Loaf (130g), 260 kcal) [exact 2.00]
 - `Scones` variants: Blueberry Scone ⇐ ['blueberry']; Apple Cinnamon Scone ⇐ ['apple', 'cinnamon']; Cranberry Orange Scone ⇐ ['cranberry', 'orange']
 - ❔ `Scones` unmatched (closest: Blueberry Scone 0.78)
+- `Triple Chocolate Chip Brownie` → **Triple Chocolate Chip Brownie** (5x8 Cut Serving (190g), 750 kcal) [exact 2.00]
 - ❔ `Rice Krispy Treat` unmatched (closest: Rice Krispie Treat 0.65)
-- `Cinnamon Rolls` → **Cinnamon Roll** (Roll (267g), 840 kcal) [exact 2.00]
 - `Bagel` variants: Cinnamon Bagel ⇐ ['cinnamon']
 - ❔ `Bagel` unmatched (closest: Cinnamon Bagel 0.81)
-- ❔ `Biscotti` unmatched (closest: Biscotti TC 0.80)
-- `Lemon Loaf` → **Lemon Loaf** (Loaf (130g), 260 kcal) [exact 2.00]
 - `Cherry Turnover` → **Cherry Turnover** (Turnover (133g), 390 kcal) [exact 2.00]
-- `Triple Chocolate Chip Brownie` → **Triple Chocolate Chip Brownie** (5x8 Cut Serving (190g), 750 kcal) [exact 2.00]
+- ❔ `Biscotti` unmatched (closest: Biscotti TC 0.80)
+- `Muffin` variants: Blueberry Muffin ⇐ ['blueberry']; Orange Blossom Muffin ⇐ ['blossom', 'orange']; Chocolate Chip Muffin ⇐ ['chip', 'chocolate']; Apple Cinnamon Muffin ⇐ ['apple', 'cinnamon']
+- ❔ `Muffin` unmatched (closest: Blueberry Muffin 0.77)
+- `Croissant` → **Butter Croissant** (Pastry (85g), 310 kcal) [manual]
 
 **Grab & Go**
-- `Chicken Salad 8oz` → **Chicken Salad** (8 oz Container (227g), 540 kcal) [manual]
 - `Boiled Eggs` → **Hard Boiled Eggs** (2 Egg Serving (94g), 150 kcal) [manual]
+- `Chicken Salad 8oz` → **Chicken Salad** (8 oz Container (227g), 540 kcal) [manual]
 - ❔ `Tuna Salad 8oz` unmatched (closest: Tuna Salad 0.75)
 - `Caesar Salad` → **Caesar Salad** (Salad (142g), 210 kcal) [exact 2.00]
 - `Chicken Caesar Salad` → **Chicken Caesar Salad** (Salad (198g), 300 kcal) [exact 2.00]
@@ -3358,9 +3353,9 @@ Source: mobile_order; NetNutrition units: Trinity Cafe (285 labels). Items with 
 - ❔ `Marinara & Mozzarella Cheese Pasta Bake` unmatched (closest: Macaroni and Cheese Pasta Bake 0.62)
 
 **Sandwiches**
-- `Vegan Tuna Sandwich` → **Vegan Tuna Sandwich** (Sandwich (247g), 540 kcal) [exact 2.00]
 - `Chicken Salad Croissant` → **Chicken Salad Croissant** (Sandwich (213g), 670 kcal) [exact 2.02]
 - ❔ `BBQ Turkey Sandwich` unmatched (closest: Turkey and Provolone on White Sandwich 0.56)
+- `Vegan Tuna Sandwich` → **Vegan Tuna Sandwich** (Sandwich (247g), 540 kcal) [exact 2.00]
 - ❔ `Sun Butter and Jelly` unmatched (closest: Butter 0.61)
 - `Ham and Provolone Sandwich on White` → **Ham and Provolone on White Sandwich** (Sandwich (172g), 440 kcal) [exact 2.00]
 - `Turkey and Provolone Sandwich on White` → **Turkey and Provolone on White Sandwich** (Sandwich (170g), 370 kcal) [exact 2.00]
