@@ -116,8 +116,8 @@
       ]
     }
   },
-  "retrieved_at": "2026-11-24 18:56:31",
-  "menu_last_updated": "2026-11-24 18:56:32",
+  "retrieved_at": "2026-11-30 14:39:38",
+  "menu_last_updated": "2026-11-30 14:39:39",
   "sections": [
     {
       "name": "Specials",
@@ -129,61 +129,45 @@
           "price": 5.0,
           "options": [
             {
+              "name": "Whole Fruit Option",
+              "minimum": 1,
+              "maximum": 1,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Apple",
+                  "price": 0.0,
+                  "is_default": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Banana",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Orange",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                }
+              ]
+            },
+            {
               "name": "Meal Deal Option",
               "minimum": 0,
               "maximum": 1,
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Plain Croissant",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Apple Rum Raisin Bread",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cardamom",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Chocolate Croissant",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Chocolate Chip Muffin",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "GFF Blueberry Scone",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin Sweet Bread",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -199,31 +183,31 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Cardamom",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Chocolate Chip Muffin",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Chocolate Chip Scone",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
-                }
-              ]
-            },
-            {
-              "name": "Whole Fruit Option",
-              "minimum": 1,
-              "maximum": 1,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Banana",
-                  "price": 0.0,
-                  "is_default": true,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
                 },
                 {
-                  "name": "Apple",
+                  "name": "Chocolate Croissant",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -231,11 +215,27 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Orange",
+                  "name": "GFF Blueberry Scone",
                   "price": 0.0,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Plain Croissant",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pumpkin Sweet Bread",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -419,16 +419,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Small",
-                  "price": 4.85,
+                  "name": "Large",
+                  "price": 5.35,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large",
-                  "price": 5.35,
+                  "name": "Small",
+                  "price": 4.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -603,19 +603,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2%",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Soy Milk",
                   "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "2%",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -627,7 +627,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Iced",
+                  "name": "Hot",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -635,7 +635,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot",
+                  "name": "Iced",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -733,7 +733,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Iced",
+                  "name": "Hot",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -741,7 +741,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot",
+                  "name": "Iced",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -791,19 +791,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2%",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Soy Milk",
                   "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "2%",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -897,7 +897,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Iced",
+                  "name": "Hot",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -905,7 +905,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot",
+                  "name": "Iced",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1095,16 +1095,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Small",
-                  "price": 4.85,
+                  "name": "Large",
+                  "price": 5.35,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large",
-                  "price": 5.35,
+                  "name": "Small",
+                  "price": 4.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -1143,19 +1143,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2%",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Soy Milk",
                   "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "2%",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -1225,19 +1225,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2%",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Soy Milk",
                   "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "2%",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -1259,16 +1259,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Small",
-                  "price": 5.45,
+                  "name": "Large",
+                  "price": 5.99,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large",
-                  "price": 5.99,
+                  "name": "Small",
+                  "price": 5.45,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -1307,19 +1307,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2%",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Soy Milk",
                   "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "2%",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -1471,16 +1471,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Small",
-                  "price": 5.25,
+                  "name": "Large",
+                  "price": 5.89,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large",
-                  "price": 5.89,
+                  "name": "Small",
+                  "price": 5.25,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -1519,19 +1519,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2%",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Soy Milk",
                   "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "2%",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -1543,7 +1543,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Iced",
+                  "name": "Hot",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1551,7 +1551,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot",
+                  "name": "Iced",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1577,16 +1577,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Small",
-                  "price": 3.25,
+                  "name": "Large",
+                  "price": 4.09,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large",
-                  "price": 4.09,
+                  "name": "Small",
+                  "price": 3.25,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -1785,7 +1785,7 @@
         {
           "name": "Reusable Mug Coffee",
           "description": "",
-          "price": 2.59,
+          "price": 2.79,
           "options": [
             {
               "name": "Reusble Mug Coffee Size",
@@ -1794,16 +1794,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Small",
-                  "price": 2.59,
+                  "name": "Large",
+                  "price": 2.79,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large",
-                  "price": 2.79,
+                  "name": "Small",
+                  "price": 2.59,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -1834,7 +1834,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Matcha",
+                  "name": "Caramel Crush",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -1842,7 +1842,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Crush",
+                  "name": "Chai Fusion",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1850,7 +1850,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chai Fusion",
+                  "name": "Mocha Blast",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1874,7 +1874,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Mocha Blast",
+                  "name": "Matcha",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1900,11 +1900,11 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Vega Shot",
-                  "price": 1.89,
+                  "name": "Jamicame Crazy",
+                  "price": 0.0,
                   "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1924,16 +1924,16 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Jamicame Crazy",
+                  "name": "Strawberry Fields",
                   "price": 0.0,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Strawberry Fields",
-                  "price": 0.0,
+                  "name": "Vega Shot",
+                  "price": 1.89,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -1977,189 +1977,21 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Chicken Parmesan",
+          "name": "Breakfast Croissant",
           "description": "",
-          "price": 10.69,
-          "options": [
-            {
-              "name": "Sandwich Side Option",
-              "minimum": 0,
-              "maximum": 1,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Sea Salt Kettle Chips",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "No Side Option",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Bowtie Pasta",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Fattouch",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Garbanzo",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Tabbouleh",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lentil Rice",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Orzo Pesto",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Penne",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Couscous",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Basil Rotini",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Beet",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Bean",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Green Beans",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Eggplant",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Okra",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Kale",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Hummus",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Roasted Veggie",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SW BLack Bean",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Seasonal",
-                  "price": 2.4,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                }
-              ]
-            }
-          ],
+          "price": 6.95,
+          "options": [],
           "busy_min": 15,
           "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Chorizo Breakfast Scrambler",
+          "description": "",
+          "price": 6.99,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
           "is_hidden": false
         },
         {
@@ -2302,7 +2134,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Kale",
+                  "name": "Hummus",
                   "price": 2.4,
                   "is_default": false,
                   "is_hidden": true,
@@ -2310,7 +2142,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hummus",
+                  "name": "Kale",
                   "price": 2.4,
                   "is_default": false,
                   "is_hidden": true,
@@ -2349,9 +2181,9 @@
           "is_hidden": false
         },
         {
-          "name": "Crispy Chicken Panini",
+          "name": "Chicken Parmesan",
           "description": "",
-          "price": 10.99,
+          "price": 10.69,
           "options": [
             {
               "name": "Sandwich Side Option",
@@ -2360,7 +2192,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Sea Salt Kettle Chips",
+                  "name": "No Side Option",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2368,7 +2200,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "No Side Option",
+                  "name": "Sea Salt Kettle Chips",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2488,7 +2320,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Kale",
+                  "name": "Hummus",
                   "price": 2.4,
                   "is_default": false,
                   "is_hidden": true,
@@ -2496,7 +2328,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hummus",
+                  "name": "Kale",
                   "price": 2.4,
                   "is_default": false,
                   "is_hidden": true,
@@ -2546,7 +2378,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Sea Salt Kettle Chips",
+                  "name": "No Side Option",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2554,7 +2386,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "No Side Option",
+                  "name": "Sea Salt Kettle Chips",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2721,21 +2553,189 @@
           "is_hidden": false
         },
         {
-          "name": "Breakfast Croissant",
+          "name": "Crispy Chicken Panini",
           "description": "",
-          "price": 6.95,
-          "options": [],
+          "price": 10.99,
+          "options": [
+            {
+              "name": "Sandwich Side Option",
+              "minimum": 0,
+              "maximum": 1,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "No Side Option",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Sea Salt Kettle Chips",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Bowtie Pasta",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Fattouch",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Garbanzo",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Tabbouleh",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lentil Rice",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Orzo Pesto",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Penne",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Couscous",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Basil Rotini",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Beet",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Black Bean",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Green Beans",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Eggplant",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Okra",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Hummus",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Kale",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Roasted Veggie",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SW BLack Bean",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Seasonal",
+                  "price": 2.4,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                }
+              ]
+            }
+          ],
           "busy_min": 15,
           "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Chorizo Breakfast Scrambler",
-          "description": "",
-          "price": 6.99,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
           "is_hidden": false
         }
       ]
@@ -2745,63 +2745,9 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Feta Cilantro Bowtie",
-          "description": "",
-          "price": 5.69,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Fresh Fruit",
-          "description": "",
-          "price": 5.35,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Granola Parfait",
-          "description": "",
-          "price": 6.45,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Garbanzo Greek",
-          "description": "",
-          "price": 5.69,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
           "name": "Greek Salad",
           "description": "",
           "price": 10.19,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Mediterranean Bento Box",
-          "description": "",
-          "price": 10.69,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Chicken Salad Bento Box",
-          "description": "",
-          "price": 10.69,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -2817,9 +2763,9 @@
           "is_hidden": false
         },
         {
-          "name": "Farm Fresh Eggs",
+          "name": "Mediterranean Bento Box",
           "description": "",
-          "price": 3.25,
+          "price": 10.69,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -2835,12 +2781,66 @@
           "is_hidden": false
         },
         {
+          "name": "Garbanzo Greek",
+          "description": "",
+          "price": 5.69,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Feta Cilantro Bowtie",
+          "description": "",
+          "price": 5.69,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Farm Fresh Eggs",
+          "description": "",
+          "price": 3.25,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Chicken Salad Bento Box",
+          "description": "",
+          "price": 10.69,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Fresh Fruit",
+          "description": "",
+          "price": 5.35,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Focazza",
           "description": "",
           "price": 5.99,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Granola Parfait",
+          "description": "",
+          "price": 6.45,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
           "is_hidden": false
         }
       ]
@@ -2850,54 +2850,18 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Chicken Shawarma",
+          "name": "Bacon Jam Club Wrap",
           "description": "",
-          "price": 9.75,
+          "price": 8.99,
           "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Falafel Pita",
-          "description": "",
-          "price": 7.49,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
+          "busy_min": 5,
+          "normal_min": 3,
           "is_hidden": false
         },
         {
           "name": "Caprese Focaccia",
           "description": "",
           "price": 9.89,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Caprese Focaccia Panini",
-          "description": "",
-          "price": 9.89,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Chicken Salad Croissant",
-          "description": "",
-          "price": 9.09,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Southwest Chicken Wrap",
-          "description": "",
-          "price": 9.65,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
@@ -2913,12 +2877,30 @@
           "is_hidden": false
         },
         {
-          "name": "Bacon Jam Club Wrap",
+          "name": "Southwest Chicken Wrap",
           "description": "",
-          "price": 8.99,
+          "price": 9.65,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Chicken Arugula",
+          "description": "",
+          "price": 10.59,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Chicken Shawarma",
+          "description": "",
+          "price": 9.75,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
           "is_hidden": false
         },
         {
@@ -2931,12 +2913,30 @@
           "is_hidden": false
         },
         {
-          "name": "Chicken Arugula",
+          "name": "Caprese Focaccia Panini",
           "description": "",
-          "price": 10.59,
+          "price": 9.89,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Falafel Pita",
+          "description": "",
+          "price": 7.49,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Chicken Salad Croissant",
+          "description": "",
+          "price": 9.09,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
           "is_hidden": false
         }
       ]
@@ -2945,6 +2945,87 @@
       "name": "Pastries & Desserts",
       "is_hidden": false,
       "items": [
+        {
+          "name": "Coconut Macaroon",
+          "description": "",
+          "price": 3.69,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Chocolate Croissant",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Croissant",
+          "description": "",
+          "price": 4.09,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Cheese Danish",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Hazelnut Chocolate Candies",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Brownie",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Zaatar Croissant",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Scone",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Manhattan Coffee Crumb Cake",
+          "description": "",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
         {
           "name": "Breads",
           "description": "",
@@ -2957,7 +3038,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Pumpkin",
+                  "name": "Apple rum raisin",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -2965,7 +3046,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Apple rum raisin",
+                  "name": "Pumpkin",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2996,19 +3077,43 @@
           "is_hidden": false
         },
         {
-          "name": "Scone",
+          "name": "Cookie",
           "description": "",
-          "price": 4.29,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Chocolate Croissant",
-          "description": "",
-          "price": 4.29,
-          "options": [],
+          "price": 0.0,
+          "options": [
+            {
+              "name": "Cookie Option",
+              "minimum": 0,
+              "maximum": 1,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Black & White",
+                  "price": 4.29,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Chocolate Chip",
+                  "price": 2.69,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Oatmeal Raisin",
+                  "price": 2.69,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                }
+              ]
+            }
+          ],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
@@ -3025,7 +3130,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Coffee cake",
+                  "name": "Blueberry",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -3033,7 +3138,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Blueberry",
+                  "name": "Coffee cake",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -3043,15 +3148,6 @@
               ]
             }
           ],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Brownie",
-          "description": "",
-          "price": 4.29,
-          "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
@@ -3089,102 +3185,6 @@
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
-        },
-        {
-          "name": "Cookie",
-          "description": "",
-          "price": 0.0,
-          "options": [
-            {
-              "name": "Cookie Option",
-              "minimum": 0,
-              "maximum": 1,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Chocolate Chip",
-                  "price": 2.69,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black & White",
-                  "price": 4.29,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Oatmeal Raisin",
-                  "price": 2.69,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                }
-              ]
-            }
-          ],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Cheese Danish",
-          "description": "",
-          "price": 4.29,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Coconut Macaroon",
-          "description": "",
-          "price": 3.69,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Croissant",
-          "description": "",
-          "price": 4.09,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Hazelnut Chocolate Candies",
-          "description": "",
-          "price": 4.29,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Zaatar Croissant",
-          "description": "",
-          "price": 4.29,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Manhattan Coffee Crumb Cake",
-          "description": "",
-          "price": 4.29,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
         }
       ]
     },
@@ -3202,12 +3202,39 @@
           "is_hidden": false
         },
         {
+          "name": "Olipop",
+          "description": "",
+          "price": 4.49,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
           "name": "Boxed Water",
           "description": "",
           "price": 3.35,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Natalies Juice",
+          "description": "",
+          "price": 3.85,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Spindrift Sparkling Water",
+          "description": "",
+          "price": 2.99,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
           "is_hidden": false
         },
         {
@@ -3222,7 +3249,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Diet Coke",
+                  "name": "Coke",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -3230,7 +3257,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Coke",
+                  "name": "Diet Coke",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -3242,33 +3269,6 @@
           ],
           "busy_min": 15,
           "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Spindrift Sparkling Water",
-          "description": "",
-          "price": 2.99,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Natalies Juice",
-          "description": "",
-          "price": 3.85,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Olipop",
-          "description": "",
-          "price": 4.49,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
           "is_hidden": false
         }
       ]
