@@ -4,10 +4,10 @@
   "location_id": 54,
   "cafeteria_id": 50,
   "icon_image_url": "campuses/icon_location_19_18_127_1701730116543.jpg",
-  "estimated_wait_time_minutes": 17,
-  "currently_open": true,
-  "takeout_open": true,
-  "delivery_open": true,
+  "estimated_wait_time_minutes": 0,
+  "currently_open": false,
+  "takeout_open": false,
+  "delivery_open": false,
   "takeout_hours": {
     "open": "10:30:00",
     "close": "21:00:00"
@@ -116,13 +116,22 @@
       ]
     }
   },
-  "retrieved_at": "2026-11-28 16:34:07",
-  "menu_last_updated": "2026-11-28 16:34:07",
+  "retrieved_at": "2026-11-30 00:49:47",
+  "menu_last_updated": "2026-11-30 00:49:47",
   "sections": [
     {
       "name": "ILForno Specials",
       "is_hidden": false,
       "items": [
+        {
+          "name": "$5 Meal Deal",
+          "description": "1 Slice of Cheese Pizza and 2 breadsticks, w/ side of ranch",
+          "price": 5.0,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 22,
+          "is_hidden": false
+        },
         {
           "name": "Daily Special",
           "description": "",
@@ -372,15 +381,6 @@
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": true
-        },
-        {
-          "name": "$5 Meal Deal",
-          "description": "1 Slice of Cheese Pizza and 2 breadsticks, w/ side of ranch",
-          "price": 5.0,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 22,
-          "is_hidden": false
         }
       ]
     },
@@ -394,18 +394,18 @@
       "is_hidden": true,
       "items": [
         {
-          "name": "ILF - Blackened Shrimp Rigatoni Pasta",
-          "description": "Rigatoni with Pomodoro Sauce Blackened Shrimp Spinach Roasted Red Peppers and Mozzarella Cheese",
-          "price": 14.55,
+          "name": "Caprese Panini",
+          "description": "Caprese Panini with Mixed Fruit and Broccoli Salad",
+          "price": 10.75,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
         },
         {
-          "name": "Caprese Panini",
-          "description": "Caprese Panini with Mixed Fruit and Broccoli Salad",
-          "price": 10.75,
+          "name": "ILF - Blackened Shrimp Rigatoni Pasta",
+          "description": "Rigatoni with Pomodoro Sauce Blackened Shrimp Spinach Roasted Red Peppers and Mozzarella Cheese",
+          "price": 14.55,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -3994,6 +3994,33 @@
       "is_hidden": false,
       "items": [
         {
+          "name": "Buffalo Chicken Pasta",
+          "description": "Seared chicken rigatoni Alfredo sauce hot sauce and green onions.",
+          "price": 12.85,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Nadura Ragu Pasta",
+          "description": "Nadura meat-free mince rigatoni parma rosa sauce garlic butter red peppers and caramelized onions.",
+          "price": 13.55,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Burrata & Meatballs",
+          "description": "A 4 oz. ball of burrata three meatballs red sauce olive oil Parmesan a drizzle of basil pesto and fresh basil.",
+          "price": 14.55,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
           "name": "Blackened Shrimp Scampi",
           "description": "Blackened shrimp + lemon galic olive oil + spaghetti + roasted red pepers + fresh basil + romano",
           "price": 14.55,
@@ -4323,33 +4350,6 @@
           ],
           "busy_min": 15,
           "normal_min": 24,
-          "is_hidden": false
-        },
-        {
-          "name": "Buffalo Chicken Pasta",
-          "description": "Seared chicken rigatoni Alfredo sauce hot sauce and green onions.",
-          "price": 12.85,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Burrata & Meatballs",
-          "description": "A 4 oz. ball of burrata three meatballs red sauce olive oil Parmesan a drizzle of basil pesto and fresh basil.",
-          "price": 14.55,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Nadura Ragu Pasta",
-          "description": "Nadura meat-free mince rigatoni parma rosa sauce garlic butter red peppers and caramelized onions.",
-          "price": 13.55,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
           "is_hidden": false
         },
         {
@@ -5687,18 +5687,18 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "1L Smart Water",
+          "name": "Sports Water",
           "description": "",
-          "price": 4.29,
+          "price": 3.65,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
         },
         {
-          "name": "Sports Water",
+          "name": "1L Smart Water",
           "description": "",
-          "price": 3.65,
+          "price": 4.29,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
