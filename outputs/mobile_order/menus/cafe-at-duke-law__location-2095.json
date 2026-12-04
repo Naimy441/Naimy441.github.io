@@ -4,10 +4,10 @@
   "location_id": 2095,
   "cafeteria_id": 1905,
   "icon_image_url": "campuses/icon_location_19_18_127_1756835590933.jpg",
-  "estimated_wait_time_minutes": 17,
-  "currently_open": true,
-  "takeout_open": true,
-  "delivery_open": true,
+  "estimated_wait_time_minutes": 0,
+  "currently_open": false,
+  "takeout_open": false,
+  "delivery_open": false,
   "takeout_hours": {
     "open": "08:00:00",
     "close": "15:00:00"
@@ -116,8 +116,8 @@
       ]
     }
   },
-  "retrieved_at": "2026-12-03 16:09:05",
-  "menu_last_updated": "2026-12-03 16:09:06",
+  "retrieved_at": "2026-12-04 18:09:26",
+  "menu_last_updated": "2026-12-04 18:09:26",
   "sections": [
     {
       "name": "Coffee",
@@ -126,7 +126,7 @@
         {
           "name": "Drip Coffee",
           "description": "",
-          "price": 3.19,
+          "price": 3.39,
           "options": [
             {
               "name": "Drip Coffee Size",
@@ -135,16 +135,16 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Small 12oz",
-                  "price": 3.19,
+                  "name": "Large 16oz",
+                  "price": 3.39,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large 16oz",
-                  "price": 3.39,
+                  "name": "Small 12oz",
+                  "price": 3.19,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -159,14 +159,6 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Medium Roast",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Dark Roast",
                   "price": 0.0,
                   "is_default": false,
@@ -176,6 +168,14 @@
                 },
                 {
                   "name": "Decaf Coffee",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Medium Roast",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -215,7 +215,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Whole Milk",
+                  "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -239,7 +239,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2% Milk",
+                  "name": "Whole Milk",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -255,8 +255,8 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Pumpkin Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -271,8 +271,8 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Pumpkin Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -287,7 +287,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
+                  "name": "Caramel Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -303,7 +303,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Sauce",
+                  "name": "White Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -311,7 +311,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
+                  "name": "Agave Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -319,47 +319,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -375,39 +335,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Agave Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -423,6 +351,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -431,11 +375,67 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF caramel  Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -456,7 +456,7 @@
         {
           "name": "Iced Coffee",
           "description": "",
-          "price": 4.9,
+          "price": 4.05,
           "options": [
             {
               "name": "Iced Coffee Size",
@@ -521,24 +521,16 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Oat Milk",
-                  "price": 0.85,
+                  "name": "2% Milk",
+                  "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "2% Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Whole Milk",
-                  "price": 0.0,
+                  "name": "Oat Milk",
+                  "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -551,6 +543,14 @@
                   "is_hidden": true,
                   "is_out_of_stock": true,
                   "max_quantity": 0
+                },
+                {
+                  "name": "Whole Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
                 }
               ]
             },
@@ -561,16 +561,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Cinnamon Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Cinnamon Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -593,7 +593,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chocolate Sauce",
+                  "name": "Caramel Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -601,7 +601,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Sauce",
+                  "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -617,38 +617,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Agave Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -657,39 +625,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -705,7 +641,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Raspberry Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -721,7 +657,15 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Vanilla  Syrup",
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -737,11 +681,67 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF caramel  Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -762,7 +762,7 @@
         {
           "name": "Frappe",
           "description": "",
-          "price": 7.24,
+          "price": 6.39,
           "options": [
             {
               "name": "Frappe Options",
@@ -771,7 +771,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Mocha",
+                  "name": "Caramel",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -779,7 +779,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel",
+                  "name": "Mocha",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -803,9 +803,17 @@
               "allow_quantity": false,
               "values": [
                 {
+                  "name": "2% Milk",
+                  "price": 0.0,
+                  "is_default": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Oat Milk",
                   "price": 0.85,
-                  "is_default": true,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -816,14 +824,6 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "2% Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -843,8 +843,8 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Pumpkin Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -859,8 +859,8 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Pumpkin Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -875,7 +875,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chocolate Sauce",
+                  "name": "Caramel Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -883,7 +883,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Sauce",
+                  "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -899,7 +899,31 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Agave Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Black Raspberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -915,63 +939,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Agave Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -987,23 +971,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -1019,11 +1003,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Wild Strawberry Syrup",
-                  "price": 0.0,
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1032,6 +1016,22 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -1044,7 +1044,7 @@
         {
           "name": "Flat White",
           "description": "",
-          "price": 5.54,
+          "price": 4.69,
           "options": [
             {
               "name": "Coffee Temp",
@@ -1077,9 +1077,17 @@
               "allow_quantity": false,
               "values": [
                 {
+                  "name": "2% Milk",
+                  "price": 0.0,
+                  "is_default": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Oat Milk",
                   "price": 0.85,
-                  "is_default": true,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -1090,14 +1098,6 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "2% Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1149,6 +1149,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Caramel Sauce",
+                  "price": 0.59,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
@@ -1165,15 +1173,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Sauce",
-                  "price": 0.59,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Raspberry Syrup",
+                  "name": "Agave Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1181,7 +1181,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon Roll Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1197,39 +1197,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Agave Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Cinnamon  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon Roll Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Hibiscus Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1245,27 +1229,27 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1285,11 +1269,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
+                  "name": "Toasted Marshmallow Syrup",
+                  "price": 0.79,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1298,6 +1282,22 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1318,7 +1318,7 @@
         {
           "name": "Cortado",
           "description": "",
-          "price": 4.04,
+          "price": 3.19,
           "options": [
             {
               "name": "Coffee Temp",
@@ -1327,7 +1327,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Iced Coffee",
+                  "name": "Hot Coffee",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -1335,7 +1335,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot Coffee",
+                  "name": "Iced Coffee",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1351,27 +1351,27 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
+                  "name": "2% Milk",
                   "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Oat Milk",
-                  "price": 0.85,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "2% Milk",
-                  "price": 0.0,
+                  "name": "Oat Milk",
+                  "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1399,7 +1399,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin Syrup",
+                  "name": "Cinnamon Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -1407,7 +1407,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon Syrup",
+                  "name": "Pumpkin Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -1431,7 +1431,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
+                  "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -1439,7 +1439,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chocolate Sauce",
+                  "name": "White Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -1455,15 +1455,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1479,7 +1471,39 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Cinnamon  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon Roll Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1495,31 +1519,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Raspberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -1535,30 +1551,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon Roll Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Vanilla  Syrup",
                   "price": 0.79,
                   "is_default": false,
@@ -1567,11 +1559,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
                   "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1580,6 +1572,14 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -1625,7 +1625,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Iced Coffee",
+                  "name": "Hot Coffee",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -1633,7 +1633,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot Coffee",
+                  "name": "Iced Coffee",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1649,14 +1649,6 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
@@ -1670,6 +1662,14 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1721,6 +1721,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Caramel Sauce",
+                  "price": 0.59,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
@@ -1737,51 +1745,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Sauce",
-                  "price": 0.59,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
+                  "name": "Agave Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1790,6 +1758,14 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1809,14 +1785,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Hibiscus Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -1833,7 +1801,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin  Syrup",
+                  "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1841,15 +1809,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
+                  "name": "Pumpkin  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -1865,6 +1825,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Toasted Marshmallow Syrup",
                   "price": 0.79,
                   "is_default": false,
@@ -1873,11 +1849,35 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Agave Syrup",
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -1947,14 +1947,6 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
@@ -1968,6 +1960,14 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1987,16 +1987,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Cinnamon Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Cinnamon Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2043,30 +2043,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Agave Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -2075,55 +2051,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Black Raspberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -2139,6 +2083,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -2147,7 +2107,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Mocha Syrup",
+                  "name": "Pumpkin  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -2155,7 +2115,31 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -2168,6 +2152,22 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -2188,7 +2188,7 @@
         {
           "name": "Americano",
           "description": "",
-          "price": 3.75,
+          "price": 4.15,
           "options": [
             {
               "name": "Americano Size",
@@ -2197,16 +2197,16 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Small 12oz",
-                  "price": 3.75,
+                  "name": "Large 16oz",
+                  "price": 4.15,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large 16oz",
-                  "price": 4.15,
+                  "name": "Small 12oz",
+                  "price": 3.75,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2245,14 +2245,6 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
@@ -2266,6 +2258,14 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -2325,6 +2325,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Chocolate Sauce",
+                  "price": 0.59,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "White Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
@@ -2333,8 +2341,88 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chocolate Sauce",
-                  "price": 0.59,
+                  "name": "Agave Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Black Raspberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon Roll Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Peppermint Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2349,11 +2437,19 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Agave Syrup",
-                  "price": 0.0,
+                  "name": "Toasted Marshmallow Syrup",
+                  "price": 0.79,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -2373,107 +2469,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Coconut Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Raspberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cinnamon Roll Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -2486,7 +2486,7 @@
         {
           "name": "Red Eye",
           "description": "",
-          "price": 4.15,
+          "price": 5.35,
           "options": [
             {
               "name": "Red Eye Size",
@@ -2495,16 +2495,16 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Small 12oz",
-                  "price": 4.15,
+                  "name": "Large 16oz",
+                  "price": 5.35,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large 16oz",
-                  "price": 5.35,
+                  "name": "Small 12oz",
+                  "price": 4.15,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2543,14 +2543,6 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
@@ -2559,16 +2551,24 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Whole Milk",
-                  "price": 0.0,
+                  "name": "Oat Milk",
+                  "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Oat Milk",
-                  "price": 0.85,
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Whole Milk",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2583,8 +2583,8 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Pumpkin Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2599,8 +2599,8 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Pumpkin Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2623,7 +2623,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
+                  "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -2631,7 +2631,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chocolate Sauce",
+                  "name": "White Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -2647,63 +2647,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -2719,7 +2663,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -2735,6 +2679,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -2743,7 +2703,39 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -2759,19 +2751,27 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Coconut Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Raspberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -2784,7 +2784,7 @@
         {
           "name": "Latte",
           "description": "",
-          "price": 4.79,
+          "price": 5.35,
           "options": [
             {
               "name": "Latte Size",
@@ -2793,16 +2793,16 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Small 12oz",
-                  "price": 4.79,
+                  "name": "Large 16oz",
+                  "price": 5.35,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large 16oz",
-                  "price": 5.35,
+                  "name": "Small 12oz",
+                  "price": 4.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2841,9 +2841,17 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Whole Milk",
+                  "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Oat Milk",
+                  "price": 0.85,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -2857,16 +2865,8 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2% Milk",
+                  "name": "Whole Milk",
                   "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Oat Milk",
-                  "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2889,7 +2889,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin Syrup",
+                  "name": "Cinnamon Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -2897,7 +2897,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon Syrup",
+                  "name": "Pumpkin Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -2921,14 +2921,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
-                  "price": 0.59,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Chocolate Sauce",
                   "price": 0.59,
                   "is_default": false,
@@ -2937,40 +2929,8 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
+                  "name": "White Chocolate Sauce",
+                  "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2985,35 +2945,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -3025,31 +2961,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Raspberry Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3065,11 +2977,99 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -3091,8 +3091,32 @@
         {
           "name": "Espresso Double",
           "description": "",
-          "price": 3.84,
+          "price": 2.99,
           "options": [
+            {
+              "name": "Espresso option",
+              "minimum": 0,
+              "maximum": 50,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Decaf Espresso",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Extra Shot Espresso",
+                  "price": 1.49,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                }
+              ]
+            },
             {
               "name": "Coffee Temp",
               "minimum": 1,
@@ -3118,57 +3142,33 @@
               ]
             },
             {
-              "name": "Espresso option",
-              "minimum": 0,
-              "maximum": 50,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Extra Shot Espresso",
-                  "price": 1.49,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Decaf Espresso",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                }
-              ]
-            },
-            {
               "name": "Milk Option",
               "minimum": 1,
               "maximum": 1,
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
+                  "name": "2% Milk",
                   "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Oat Milk",
-                  "price": 0.85,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "2% Milk",
-                  "price": 0.0,
+                  "name": "Oat Milk",
+                  "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -3188,16 +3188,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Cinnamon Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Cinnamon Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -3220,14 +3220,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
-                  "price": 0.59,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Caramel Sauce",
                   "price": 0.59,
                   "is_default": false,
@@ -3244,7 +3236,15 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin  Syrup",
+                  "name": "White Chocolate Sauce",
+                  "price": 0.59,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Agave Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3252,7 +3252,15 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "SF vanilla Syrup",
+                  "name": "Black Raspberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3260,7 +3268,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Mocha Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3276,63 +3284,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Agave Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3348,7 +3300,39 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Peppermint Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3364,7 +3348,15 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Raspberry Syrup",
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3377,6 +3369,14 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -3389,7 +3389,7 @@
         {
           "name": "Caramel Macchiato",
           "description": "",
-          "price": 5.45,
+          "price": 5.99,
           "options": [
             {
               "name": "Caramel Macchiato Size",
@@ -3398,16 +3398,16 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Small 12oz",
-                  "price": 5.45,
+                  "name": "Large 16oz",
+                  "price": 5.99,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Large 16oz",
-                  "price": 5.99,
+                  "name": "Small 12oz",
+                  "price": 5.45,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -3422,7 +3422,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Iced Coffee",
+                  "name": "Hot Coffee",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -3430,7 +3430,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot Coffee",
+                  "name": "Iced Coffee",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -3454,14 +3454,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Whole Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Oat Milk",
                   "price": 0.85,
                   "is_default": false,
@@ -3475,6 +3467,14 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Whole Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -3494,7 +3494,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin Syrup",
+                  "name": "Cinnamon Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3502,7 +3502,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon Syrup",
+                  "name": "Pumpkin Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3512,6 +3512,14 @@
                 {
                   "name": "Espresso Shot",
                   "price": 1.49,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Sauce",
+                  "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -3534,15 +3542,31 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Sauce",
-                  "price": 0.59,
+                  "name": "Agave Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Black Raspberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Raspberry Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3558,79 +3582,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Agave Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cinnamon  Syrup",
+                  "name": "Hibiscus Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3646,7 +3598,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
+                  "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3662,7 +3614,39 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Vanilla  Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3675,6 +3659,22 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -3720,7 +3720,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Whole Milk",
+                  "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -3744,7 +3744,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "2% Milk",
+                  "name": "Whole Milk",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -3760,16 +3760,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Cinnamon Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Cinnamon Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -3824,7 +3824,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
+                  "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3832,7 +3832,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Lavender  Syrup",
+                  "name": "Caramel Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3840,7 +3840,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Raspberry Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3856,63 +3856,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Toasted Marshmallow Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Wild Strawberry Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -3928,7 +3888,31 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3944,7 +3928,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Syrup",
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Coconut Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -3961,7 +3961,7 @@
         {
           "name": "Chai Latte",
           "description": "",
-          "price": 6.84,
+          "price": 5.99,
           "options": [
             {
               "name": "Chai Latte Size",
@@ -4018,9 +4018,17 @@
               "allow_quantity": false,
               "values": [
                 {
+                  "name": "2% Milk",
+                  "price": 0.0,
+                  "is_default": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Oat Milk",
                   "price": 0.85,
-                  "is_default": true,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -4031,14 +4039,6 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "2% Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -4058,16 +4058,16 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Cinnamon Syrup",
-                  "price": 0.79,
+                  "name": "Decaf Option",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Decaf Option",
-                  "price": 0.0,
+                  "name": "Cinnamon Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -4090,14 +4090,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
-                  "price": 0.59,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Caramel Sauce",
                   "price": 0.59,
                   "is_default": false,
@@ -4114,67 +4106,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
+                  "name": "White Chocolate Sauce",
+                  "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cinnamon Roll Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Peppermint Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Vanilla  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Coconut Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -4186,7 +4122,39 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Black Raspberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Caramel Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Cinnamon  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Cinnamon Roll Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Hibiscus Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -4202,6 +4170,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Peppermint Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Salted Caramel  Syrup",
                   "price": 0.79,
                   "is_default": false,
@@ -4210,7 +4194,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Syrup",
+                  "name": "SF caramel  Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -4218,11 +4202,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -4234,6 +4218,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Vanilla  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Wild Strawberry Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -4242,11 +4242,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Raspberry Syrup",
-                  "price": 0.0,
+                  "name": "Coconut Syrup",
+                  "price": 0.79,
                   "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -4390,14 +4390,6 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Soy Milk",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "2% Milk",
                   "price": 0.0,
                   "is_default": true,
@@ -4406,16 +4398,24 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Whole Milk",
-                  "price": 0.0,
+                  "name": "Oat Milk",
+                  "price": 0.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Oat Milk",
-                  "price": 0.85,
+                  "name": "Soy Milk",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Whole Milk",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -4429,14 +4429,6 @@
               "maximum": 50,
               "allow_quantity": true,
               "values": [
-                {
-                  "name": "Pumpkin Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
                 {
                   "name": "Decaf Option",
                   "price": 0.0,
@@ -4454,16 +4446,16 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Espresso Shot",
-                  "price": 1.49,
+                  "name": "Pumpkin Syrup",
+                  "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "White Chocolate Sauce",
-                  "price": 0.59,
+                  "name": "Espresso Shot",
+                  "price": 1.49,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -4486,19 +4478,11 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Caramel Syrup",
-                  "price": 0.79,
+                  "name": "White Chocolate Sauce",
+                  "price": 0.59,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Hibiscus Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -4510,54 +4494,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cinnamon  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Lavender  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pumpkin  Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "SF vanilla Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Mocha Syrup",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Salted Caramel  Syrup",
-                  "price": 0.79,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Black Raspberry Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -4566,7 +4502,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Toasted Marshmallow Syrup",
+                  "name": "Caramel Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -4574,7 +4510,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Wild Strawberry Syrup",
+                  "name": "Cinnamon  Syrup",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": true,
@@ -4590,6 +4526,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Hibiscus Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Lavender  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Peppermint Syrup",
                   "price": 0.0,
                   "is_default": false,
@@ -4598,7 +4550,39 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Pumpkin  Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Salted Caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "SF caramel  Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "SF vanilla Syrup",
+                  "price": 0.79,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Toasted Marshmallow Syrup",
                   "price": 0.79,
                   "is_default": false,
                   "is_hidden": false,
@@ -4611,6 +4595,22 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Mocha Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Wild Strawberry Syrup",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -4640,7 +4640,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Strawberry Blueberry & Banana",
+                  "name": "Mango Banana & Kale",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -4648,7 +4648,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Mango Banana & Kale",
+                  "name": "Strawberry Blueberry & Banana",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4664,19 +4664,19 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Small 12oz",
-                  "price": 5.39,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Large 16oz",
                   "price": 6.29,
                   "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Small 12oz",
+                  "price": 5.39,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -4698,7 +4698,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "English Breakfast",
+                  "name": "Chamomile",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4714,15 +4714,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Tropical Green",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Chamomile",
+                  "name": "English Breakfast",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4731,6 +4723,14 @@
                 },
                 {
                   "name": "High Chai",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Tropical Green",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4771,7 +4771,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Iced Pumpkin Vanilla Swirl",
+                  "name": "Iced Lemon Pound Cake",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4779,7 +4779,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Iced Lemon Pound Cake",
+                  "name": "Iced Pumpkin Vanilla Swirl",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4792,51 +4792,6 @@
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
-        },
-        {
-          "name": "Donuts",
-          "description": "Glazed Old Fashion Ring",
-          "price": 2.99,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Yogurt Parfait",
-          "description": "Fresh Greek yogurt with fresh cut fruit and granola",
-          "price": 6.39,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Cookies",
-          "description": "Double chocolate chunk",
-          "price": 3.09,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Fruit Cup",
-          "description": "Fresh fruit cup cut everyday",
-          "price": 4.99,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Brownies",
-          "description": "Chocolate Salted Caramel",
-          "price": 4.29,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": true
         },
         {
           "name": "Muffins",
@@ -4858,7 +4813,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Lemon Cranberry",
+                  "name": "Double Chocolate",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4866,7 +4821,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Double Chocolate",
+                  "name": "Lemon Cranberry",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -4881,9 +4836,54 @@
           "is_hidden": false
         },
         {
+          "name": "Brownies",
+          "description": "Chocolate Salted Caramel",
+          "price": 4.29,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": true
+        },
+        {
           "name": "Coffee Cake",
           "description": "Cinnamon coffee cake",
           "price": 3.99,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Cookies",
+          "description": "Double chocolate chunk",
+          "price": 3.09,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Donuts",
+          "description": "Glazed Old Fashion Ring",
+          "price": 2.99,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Fruit Cup",
+          "description": "Fresh fruit cup cut everyday",
+          "price": 4.99,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Yogurt Parfait",
+          "description": "Fresh Greek yogurt with fresh cut fruit and granola",
+          "price": 6.39,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -4923,8 +4923,17 @@
           "is_hidden": false
         },
         {
-          "name": "Fresh Fruit (VG)",
-          "description": "Filled fresh with a bright mix of seasonal fresh-cut fruit.",
+          "name": "Italian Pasta Citation (V)",
+          "description": "Filled fresh with rotini cucumber roasted red pepper sun-roasted tomato feta and herbs in lemon-champagne vinaigrette.",
+          "price": 5.99,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "Roasted Corn & Black Bean Record (VG)",
+          "description": "Filled fresh with roasted corn black beans roasted red pepper pickled onion and cilantro in a bright citrus-herb dressing.",
           "price": 5.99,
           "options": [],
           "busy_min": 5,
@@ -4941,17 +4950,8 @@
           "is_hidden": false
         },
         {
-          "name": "Italian Pasta Citation (V)",
-          "description": "Filled fresh with rotini cucumber roasted red pepper sun-roasted tomato feta and herbs in lemon-champagne vinaigrette.",
-          "price": 5.99,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "Roasted Corn & Black Bean Record (VG)",
-          "description": "Filled fresh with roasted corn black beans roasted red pepper pickled onion and cilantro in a bright citrus-herb dressing.",
+          "name": "Fresh Fruit (VG)",
+          "description": "Filled fresh with a bright mix of seasonal fresh-cut fruit.",
           "price": 5.99,
           "options": [],
           "busy_min": 5,
@@ -4983,24 +4983,6 @@
           "is_hidden": false
         },
         {
-          "name": "The Egg Salad Brief (V)",
-          "description": "Filled fresh with dill-chive egg salad with Dijon lemon red onion and leaf lettuce on multigrain bread. Includes Kettle Chips",
-          "price": 11.5,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
-          "name": "The Pro Bono Garden Wrap (VG)",
-          "description": "Filled fresh with garlic-herb hummus cucumber carrots roasted red pepper pickled onion spinach and herbs in a spinach-herb wrap. Includes Kettle Chips",
-          "price": 11.5,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
           "name": "The Appellate Turkey",
           "description": "Filled fresh with roasted turkey herbed aioli arugula and sun-roasted tomatoes on artisan schiacciata. Includes Kettle Chips",
           "price": 11.5,
@@ -5019,8 +5001,26 @@
           "is_hidden": false
         },
         {
+          "name": "The Egg Salad Brief (V)",
+          "description": "Filled fresh with dill-chive egg salad with Dijon lemon red onion and leaf lettuce on multigrain bread. Includes Kettle Chips",
+          "price": 11.5,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
           "name": "The Lavender Brief",
           "description": "Filled fresh with honey-lavender chicken salad and crisp leaf lettuce on a butter croissant. Includes Kettle Chips",
+          "price": 11.5,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
+          "name": "The Pro Bono Garden Wrap (VG)",
+          "description": "Filled fresh with garlic-herb hummus cucumber carrots roasted red pepper pickled onion spinach and herbs in a spinach-herb wrap. Includes Kettle Chips",
           "price": 11.5,
           "options": [],
           "busy_min": 5,
@@ -5067,8 +5067,8 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Precedent Grain Bowl (VG)",
-          "description": "Filled fresh with farro roasted seasonal squash caramelized onion and baby spinach with lemon-tahini dressing.",
+          "name": "Gardens Green Verdict (VG)",
+          "description": "Filled fresh with mixed garden greens cucumber shaved fennel and pickled radish with lemon-champagne vinaigrette.",
           "price": 11.5,
           "options": [],
           "busy_min": 5,
@@ -5085,8 +5085,8 @@
           "is_hidden": false
         },
         {
-          "name": "Roasted Beet & Arugula Appeal (V)",
-          "description": "Filled fresh with roasted beets arugula mixed greens feta pickled red onion and sunflower seeds with balsamic vinaigrette.",
+          "name": "Precedent Grain Bowl (VG)",
+          "description": "Filled fresh with farro roasted seasonal squash caramelized onion and baby spinach with lemon-tahini dressing.",
           "price": 11.5,
           "options": [],
           "busy_min": 5,
@@ -5094,8 +5094,8 @@
           "is_hidden": false
         },
         {
-          "name": "Gardens Green Verdict (VG)",
-          "description": "Filled fresh with mixed garden greens cucumber shaved fennel and pickled radish with lemon-champagne vinaigrette.",
+          "name": "Roasted Beet & Arugula Appeal (V)",
+          "description": "Filled fresh with roasted beets arugula mixed greens feta pickled red onion and sunflower seeds with balsamic vinaigrette.",
           "price": 11.5,
           "options": [],
           "busy_min": 5,
@@ -5127,8 +5127,8 @@
           "is_hidden": false
         },
         {
-          "name": "Sunflower Tuna Case Box",
-          "description": "Filled fresh with sunflower tuna salad with cucumber carrots fresh fruit and multigrain crackers.",
+          "name": "Power Brief Bento Box",
+          "description": "Filled fresh with grilled garden-herb chicken chilled farro roasted corn-black bean salad and lemon-tahini dip.",
           "price": 7.99,
           "options": [],
           "busy_min": 5,
@@ -5145,8 +5145,8 @@
           "is_hidden": false
         },
         {
-          "name": "Power Brief Bento Box",
-          "description": "Filled fresh with grilled garden-herb chicken chilled farro roasted corn-black bean salad and lemon-tahini dip.",
+          "name": "Sunflower Tuna Case Box",
+          "description": "Filled fresh with sunflower tuna salad with cucumber carrots fresh fruit and multigrain crackers.",
           "price": 7.99,
           "options": [],
           "busy_min": 5,
@@ -5160,18 +5160,18 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "The Golden Verdict & Fries (V)",
-          "description": "Made to order with cheddar provolone and Havarti on griddled sourdough served with crisp fries.",
-          "price": 10.49,
+          "name": "Hot Honey Chicken Tenders & Fries",
+          "description": "Crisp chickpea-flour chicken tenders with hot honey sweet Thai chili sauce and fries.",
+          "price": 11.3,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
           "is_hidden": false
         },
         {
-          "name": "Hot Honey Chicken Tenders & Fries",
-          "description": "Crisp chickpea-flour chicken tenders with hot honey sweet Thai chili sauce and fries.",
-          "price": 11.3,
+          "name": "The Golden Verdict & Fries (V)",
+          "description": "Made to order with cheddar provolone and Havarti on griddled sourdough served with crisp fries.",
+          "price": 10.49,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
@@ -5184,24 +5184,6 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Milk Chocolate",
-          "description": "",
-          "price": 2.59,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Orange Fanta",
-          "description": "",
-          "price": 2.49,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
           "name": "Lemonade",
           "description": "",
           "price": 3.29,
@@ -5213,7 +5195,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Strawberry Watermelon",
+                  "name": "Lavender",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -5229,7 +5211,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Lavender",
+                  "name": "Strawberry Watermelon",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -5239,6 +5221,33 @@
               ]
             }
           ],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Kombucha",
+          "description": "",
+          "price": 5.39,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Milk 2%",
+          "description": "",
+          "price": 2.59,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Milk Chocolate",
+          "description": "",
+          "price": 2.59,
+          "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
@@ -5262,18 +5271,9 @@
           "is_hidden": false
         },
         {
-          "name": "Kombucha",
+          "name": "Orange Fanta",
           "description": "",
-          "price": 5.39,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Milk 2%",
-          "description": "",
-          "price": 2.59,
+          "price": 2.49,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
