@@ -4,10 +4,10 @@
   "location_id": 170,
   "cafeteria_id": 142,
   "icon_image_url": "campuses/icon_restaurant_19_18_129_1585676052860.jpg",
-  "estimated_wait_time_minutes": 13,
-  "currently_open": true,
-  "takeout_open": true,
-  "delivery_open": true,
+  "estimated_wait_time_minutes": 0,
+  "currently_open": false,
+  "takeout_open": false,
+  "delivery_open": false,
   "takeout_hours": {
     "open": "11:00:00",
     "close": "21:00:00"
@@ -116,8 +116,8 @@
       ]
     }
   },
-  "retrieved_at": "2026-12-08 19:28:23",
-  "menu_last_updated": "2026-12-08 19:28:24",
+  "retrieved_at": "2026-12-09 00:56:25",
+  "menu_last_updated": "2026-12-09 00:56:25",
   "sections": [
     {
       "name": "Specials",
@@ -1287,6 +1287,33 @@
           "is_hidden": false
         },
         {
+          "name": "Extra Vegetables",
+          "description": "",
+          "price": 1.09,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": true
+        },
+        {
+          "name": "Extra Protein",
+          "description": "",
+          "price": 3.25,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": true
+        },
+        {
+          "name": "Extra Sauce",
+          "description": "",
+          "price": 0.55,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": true
+        },
+        {
           "name": "Pad Thai",
           "description": "Thai stir-fried rice noodles with eggs vegetables and chicken in a tamarind-based sauce",
           "price": 12.75,
@@ -1533,36 +1560,9 @@
           "is_hidden": true
         },
         {
-          "name": "Extra Vegetables",
-          "description": "",
-          "price": 1.09,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": true
-        },
-        {
-          "name": "Extra Protein",
-          "description": "",
-          "price": 3.25,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": true
-        },
-        {
           "name": "Side Rice",
           "description": "",
           "price": 2.49,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": true
-        },
-        {
-          "name": "Extra Sauce",
-          "description": "",
-          "price": 0.55,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -2659,18 +2659,18 @@
           "is_hidden": false
         },
         {
-          "name": "Steamed Beef Dumplings",
-          "description": "Seven steamed beef dumplings with chili garlic oil soy and ponzu.",
-          "price": 7.99,
+          "name": "Bulgogi Spring Rolls",
+          "description": "Three pieces of fried bulgogi spring rolls served with our signature sweet chili sauce.",
+          "price": 8.99,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
           "is_hidden": false
         },
         {
-          "name": "Bulgogi Spring Rolls",
-          "description": "Three pieces of fried bulgogi spring rolls served with our signature sweet chili sauce.",
-          "price": 8.99,
+          "name": "Steamed Beef Dumplings",
+          "description": "Seven steamed beef dumplings with chili garlic oil soy and ponzu.",
+          "price": 7.99,
           "options": [],
           "busy_min": 5,
           "normal_min": 3,
@@ -2683,26 +2683,27 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "ITO EN Tea",
+          "name": "S PELLEGRINO SPARKING WATER",
           "description": "",
-          "price": 3.75,
+          "price": 2.35,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Izze",
+          "description": "",
+          "price": 2.35,
           "options": [
             {
-              "name": "ITO En Tea Option",
+              "name": "Izze Choice",
               "minimum": 1,
               "maximum": 1,
-              "allow_quantity": false,
+              "allow_quantity": true,
               "values": [
                 {
-                  "name": "Green Tea",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Jasmin Tea",
+                  "name": "Apple",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -2710,7 +2711,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Milk Tea",
+                  "name": "Blackberry",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2718,7 +2719,23 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Oolong Tea",
+                  "name": "Clementine",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Grapefruit",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Mango",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2728,6 +2745,15 @@
               ]
             }
           ],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Aqua Panna Water",
+          "description": "",
+          "price": 2.79,
+          "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
@@ -2799,18 +2825,26 @@
           "is_hidden": true
         },
         {
-          "name": "Izze",
+          "name": "ITO EN Tea",
           "description": "",
-          "price": 2.35,
+          "price": 3.75,
           "options": [
             {
-              "name": "Izze Choice",
+              "name": "ITO En Tea Option",
               "minimum": 1,
               "maximum": 1,
-              "allow_quantity": true,
+              "allow_quantity": false,
               "values": [
                 {
-                  "name": "Apple",
+                  "name": "Green Tea",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Jasmin Tea",
                   "price": 0.0,
                   "is_default": true,
                   "is_hidden": false,
@@ -2818,7 +2852,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Blackberry",
+                  "name": "Milk Tea",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2826,23 +2860,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Clementine",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Grapefruit",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Mango",
+                  "name": "Oolong Tea",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2902,24 +2920,6 @@
               ]
             }
           ],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "S PELLEGRINO SPARKING WATER",
-          "description": "",
-          "price": 2.35,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Aqua Panna Water",
-          "description": "",
-          "price": 2.79,
-          "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
