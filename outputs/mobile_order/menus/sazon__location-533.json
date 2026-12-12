@@ -4,10 +4,10 @@
   "location_id": 533,
   "cafeteria_id": 475,
   "icon_image_url": "campuses/icon_location_19_18_127_1701729943321.jpg",
-  "estimated_wait_time_minutes": 0,
-  "currently_open": false,
-  "takeout_open": false,
-  "delivery_open": false,
+  "estimated_wait_time_minutes": 12,
+  "currently_open": true,
+  "takeout_open": true,
+  "delivery_open": true,
   "takeout_hours": {
     "open": "10:30:00",
     "close": "20:00:00"
@@ -116,8 +116,8 @@
       ]
     }
   },
-  "retrieved_at": "2026-12-12 00:11:13",
-  "menu_last_updated": "2026-12-12 00:11:14",
+  "retrieved_at": "2026-12-12 15:31:19",
+  "menu_last_updated": "2026-12-12 15:31:20",
   "sections": [
     {
       "name": "SAZ - Game Day Specials Online",
@@ -239,6 +239,30 @@
           "price": 12.85,
           "options": [
             {
+              "name": "Taco Tortilla Option",
+              "minimum": 0,
+              "maximum": 1,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Corn tortilla",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Flour tortilla",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                }
+              ]
+            },
+            {
               "name": "Base Options",
               "minimum": 0,
               "maximum": 1,
@@ -274,30 +298,6 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
-                  "max_quantity": 0
-                }
-              ]
-            },
-            {
-              "name": "Taco Tortilla Option",
-              "minimum": 0,
-              "maximum": 1,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Corn tortilla",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Flour tortilla",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
                   "max_quantity": 0
                 }
               ]
@@ -2216,15 +2216,6 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Churros",
-          "description": "10' Churro",
-          "price": 3.19,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
-          "is_hidden": false
-        },
-        {
           "name": "Churro Donut",
           "description": "",
           "price": 3.55,
@@ -2249,6 +2240,15 @@
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Churros",
+          "description": "10' Churro",
+          "price": 3.19,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
           "is_hidden": false
         },
         {
@@ -2451,6 +2451,15 @@
           "is_hidden": false
         },
         {
+          "name": "Coleslaw",
+          "description": "",
+          "price": 2.69,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Extra Side Sauce",
           "description": "",
           "price": 1.35,
@@ -2526,15 +2535,6 @@
           "name": "Egg",
           "description": "",
           "price": 1.05,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Coleslaw",
-          "description": "",
-          "price": 2.69,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
