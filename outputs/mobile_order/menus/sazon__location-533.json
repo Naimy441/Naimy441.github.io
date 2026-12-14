@@ -4,10 +4,10 @@
   "location_id": 533,
   "cafeteria_id": 475,
   "icon_image_url": "campuses/icon_location_19_18_127_1701729943321.jpg",
-  "estimated_wait_time_minutes": 0,
-  "currently_open": false,
-  "takeout_open": false,
-  "delivery_open": false,
+  "estimated_wait_time_minutes": 12,
+  "currently_open": true,
+  "takeout_open": true,
+  "delivery_open": true,
   "takeout_hours": {
     "open": "10:30:00",
     "close": "20:00:00"
@@ -116,8 +116,8 @@
       ]
     }
   },
-  "retrieved_at": "2026-12-13 23:48:28",
-  "menu_last_updated": "2026-12-13 23:48:29",
+  "retrieved_at": "2026-12-14 15:44:56",
+  "menu_last_updated": "2026-12-14 15:44:57",
   "sections": [
     {
       "name": "SAZ - Game Day Specials Online",
@@ -164,7 +164,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Chips and Pico de gallo",
+                  "name": "Plantains",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -180,7 +180,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Plantains",
+                  "name": "Chips and Pico de gallo",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -201,6 +201,15 @@
       "is_hidden": true,
       "items": [
         {
+          "name": "Vegan Arepa Bowl",
+          "description": "Romaine Brown Rice Black Beans Mushrooms Arepa Peppers and Onions Guacamole Pico de Gallo Roasted Corn Salsa Habanero Coleslaw",
+          "price": 10.59,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Chicken Burrito",
           "description": "Monterey Jack Cheese Pulled Chicken Shredded Romaine Pico de Gallo Roasted Corn Salsa with a side of Chips and Salsa",
           "price": 11.65,
@@ -217,15 +226,6 @@
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
-        },
-        {
-          "name": "Vegan Arepa Bowl",
-          "description": "Romaine Brown Rice Black Beans Mushrooms Arepa Peppers and Onions Guacamole Pico de Gallo Roasted Corn Salsa Habanero Coleslaw",
-          "price": 10.59,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
         }
       ]
     },
@@ -236,7 +236,7 @@
         {
           "name": "2 Tacos",
           "description": "2 Tacos with choice of protein and toppings",
-          "price": 12.85,
+          "price": 13.55,
           "options": [
             {
               "name": "Base Options",
@@ -285,7 +285,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Corn tortilla",
+                  "name": "Flour tortilla",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -293,7 +293,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Flour tortilla",
+                  "name": "Corn tortilla",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -327,7 +327,7 @@
                 {
                   "name": "Hot Honey Chicken",
                   "price": 12.85,
-                  "is_default": true,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -335,7 +335,7 @@
                 {
                   "name": "Nadura Chorizo",
                   "price": 13.55,
-                  "is_default": false,
+                  "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -357,6 +357,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Cheese-No Protein",
+                  "price": 9.89,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Grilled Chicken",
                   "price": 12.85,
                   "is_default": false,
@@ -367,14 +375,6 @@
                 {
                   "name": "Portobello",
                   "price": 11.99,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cheese-No Protein",
-                  "price": 9.89,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
@@ -461,14 +461,6 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Fajita Peppers and Onion",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Fried Egg",
                   "price": 1.05,
                   "is_default": false,
@@ -493,6 +485,22 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Pickled onions",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Fajita Peppers and Onion",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Super Food Lettuce",
                   "price": 0.0,
                   "is_default": false,
@@ -502,14 +510,6 @@
                 },
                 {
                   "name": "Fresh jalapenos",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pickled onions",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -589,7 +589,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Monterrey Jack Cheese",
+                  "name": "No Cheese",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -597,7 +597,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "No Cheese",
+                  "name": "Monterrey Jack Cheese",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -750,7 +750,7 @@
         {
           "name": "Arepa Bowl",
           "description": "Latin bowl customized with your choice of toppings",
-          "price": 12.85,
+          "price": 13.55,
           "options": [
             {
               "name": "Cheese Option",
@@ -841,7 +841,7 @@
                 {
                   "name": "Hot Honey Chicken",
                   "price": 12.85,
-                  "is_default": true,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -849,7 +849,7 @@
                 {
                   "name": "Nadura Chorizo",
                   "price": 13.55,
-                  "is_default": false,
+                  "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -865,14 +865,6 @@
                 {
                   "name": "Chili Lime Mahi Mahi",
                   "price": 15.29,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Grilled Chicken",
-                  "price": 12.85,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -895,7 +887,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Carnitas",
+                  "name": "Grilled Chicken",
                   "price": 12.85,
                   "is_default": false,
                   "is_hidden": false,
@@ -908,6 +900,14 @@
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Carnitas",
+                  "price": 12.85,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
@@ -1023,22 +1023,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pinto Beans",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Super Food Lettuce",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Fresh jalapenos",
                   "price": 0.0,
                   "is_default": false,
@@ -1047,7 +1031,23 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Pinto Beans",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Pickled onions",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Super Food Lettuce",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1119,7 +1119,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Habanero",
+                  "name": "Chipotle Crema",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1127,7 +1127,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Chipotle Crema",
+                  "name": "Habanero",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1183,18 +1183,18 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "No Extra Protein",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Extra Shrimp Protein",
                   "price": 5.35,
                   "is_default": false,
                   "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "No Extra Protein",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
@@ -1256,7 +1256,7 @@
         {
           "name": "Burrito",
           "description": "Burrito with Chips and Salsa",
-          "price": 12.85,
+          "price": 13.55,
           "options": [
             {
               "name": "Cheese Option",
@@ -1265,59 +1265,19 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Monterrey Jack Cheese",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "No Cheese",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
-                }
-              ]
-            },
-            {
-              "name": "Base Options",
-              "minimum": 0,
-              "maximum": 1,
-              "allow_quantity": true,
-              "values": [
+                },
                 {
-                  "name": "Shredded Romain",
+                  "name": "Monterrey Jack Cheese",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Brown Rice",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "White Cilantro Rice",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Black Beans",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
                   "max_quantity": 0
                 }
               ]
@@ -1347,7 +1307,7 @@
                 {
                   "name": "Hot Honey Chicken",
                   "price": 12.85,
-                  "is_default": true,
+                  "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -1355,7 +1315,7 @@
                 {
                   "name": "Nadura Chorizo",
                   "price": 13.55,
-                  "is_default": false,
+                  "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -1377,6 +1337,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Cheese-No Protein",
+                  "price": 9.89,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Grilled Chicken",
                   "price": 12.85,
                   "is_default": false,
@@ -1387,14 +1355,6 @@
                 {
                   "name": "Portobello",
                   "price": 11.99,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Cheese-No Protein",
-                  "price": 9.89,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
@@ -1475,11 +1435,75 @@
               ]
             },
             {
+              "name": "Base Options",
+              "minimum": 0,
+              "maximum": 1,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Shredded Romain",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Brown Rice",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "White Cilantro Rice",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Black Beans",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                }
+              ]
+            },
+            {
               "name": "Toppings",
               "minimum": 0,
               "maximum": 50,
               "allow_quantity": false,
               "values": [
+                {
+                  "name": "Super Food Lettuce",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Pickled onions",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Black Beans",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
                 {
                   "name": "Fajita Peppers and Onion",
                   "price": 0.0,
@@ -1497,30 +1521,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Beans",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Pinto Beans",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Super Food Lettuce",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Fresh jalapenos",
                   "price": 0.0,
                   "is_default": false,
@@ -1529,7 +1529,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pickled onions",
+                  "name": "Pinto Beans",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1705,7 +1705,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Add Chips and Pico de Gallo",
+                  "name": "Add Chips w Fire Roasted Salsa",
                   "price": 3.19,
                   "is_default": false,
                   "is_hidden": false,
@@ -1713,7 +1713,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Add Chips w Fire Roasted Salsa",
+                  "name": "Add Chips and Pico de Gallo",
                   "price": 3.19,
                   "is_default": false,
                   "is_hidden": false,
@@ -1746,7 +1746,7 @@
         {
           "name": "Quesadilla",
           "description": "Grilled flour tortillas with cheese and your choice of topping",
-          "price": 12.85,
+          "price": 13.55,
           "options": [
             {
               "name": "Base Options",
@@ -1803,6 +1803,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Hot Honey Chicken",
+                  "price": 12.85,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Tofrizo",
                   "price": 11.99,
                   "is_default": false,
@@ -1811,17 +1819,9 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Hot Honey Chicken",
-                  "price": 12.85,
-                  "is_default": true,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Nadura Chorizo",
                   "price": 13.55,
-                  "is_default": false,
+                  "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -1843,6 +1843,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Cheese-No Protein",
+                  "price": 9.89,
+                  "is_default": false,
+                  "is_hidden": true,
+                  "is_out_of_stock": true,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Grilled Chicken",
                   "price": 12.85,
                   "is_default": false,
@@ -1859,8 +1867,8 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Cheese-No Protein",
-                  "price": 9.89,
+                  "name": "Shredded Chicken",
+                  "price": 11.49,
                   "is_default": false,
                   "is_hidden": true,
                   "is_out_of_stock": true,
@@ -1872,14 +1880,6 @@
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Shredded Chicken",
-                  "price": 11.49,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": true,
                   "max_quantity": 0
                 },
                 {
@@ -1947,7 +1947,7 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Fajita Peppers and Onion",
+                  "name": "Black Beans",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1955,15 +1955,15 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Fried Egg",
-                  "price": 1.05,
+                  "name": "Pickled onions",
+                  "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
                 {
-                  "name": "Black Beans",
+                  "name": "Fajita Peppers and Onion",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1979,14 +1979,6 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Super Food Lettuce",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Fresh jalapenos",
                   "price": 0.0,
                   "is_default": false,
@@ -1995,8 +1987,16 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pickled onions",
+                  "name": "Super Food Lettuce",
                   "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Fried Egg",
+                  "price": 1.05,
                   "is_default": false,
                   "is_hidden": false,
                   "is_out_of_stock": false,
@@ -2139,18 +2139,18 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "No Extra Protein",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": true,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Extra Shrimp Protein",
                   "price": 5.35,
                   "is_default": false,
                   "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "No Extra Protein",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": true,
                   "is_out_of_stock": false,
                   "max_quantity": 0
                 },
@@ -2225,6 +2225,15 @@
           "is_hidden": false
         },
         {
+          "name": "Churros",
+          "description": "10' Churro",
+          "price": 3.19,
+          "options": [],
+          "busy_min": 5,
+          "normal_min": 3,
+          "is_hidden": false
+        },
+        {
           "name": "1L Smart Water",
           "description": "Family Taco Bar - Pick Two meats. Toppings include lettuce beans cheese rice pico. Choice of 2 sauces. Choice of  Flour or corn tortillas.  Chips with choice of  queso or guac. Dessert cookies-+brownies-churros",
           "price": 4.29,
@@ -2240,15 +2249,6 @@
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Churros",
-          "description": "10' Churro",
-          "price": 3.19,
-          "options": [],
-          "busy_min": 5,
-          "normal_min": 3,
           "is_hidden": false
         },
         {
@@ -2272,7 +2272,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Fire Roasted Salsa",
+                  "name": "Pico de Gallo",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2280,7 +2280,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Pico de Gallo",
+                  "name": "Fire Roasted Salsa",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2342,7 +2342,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Blueberry",
+                  "name": "Passion Fruit",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2350,7 +2350,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Passion Fruit",
+                  "name": "Blueberry",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -2433,36 +2433,9 @@
       "is_hidden": true,
       "items": [
         {
-          "name": "Black Beans",
-          "description": "",
-          "price": 2.69,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
           "name": "Brown Rice",
           "description": "",
           "price": 2.69,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Coleslaw",
-          "description": "",
-          "price": 2.69,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Extra Side Sauce",
-          "description": "",
-          "price": 1.35,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -2478,6 +2451,42 @@
           "is_hidden": false
         },
         {
+          "name": "Queso",
+          "description": "",
+          "price": 1.95,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Black Beans",
+          "description": "",
+          "price": 2.69,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Tostones",
+          "description": "",
+          "price": 2.69,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Mixed Fruit Cup",
+          "description": "Shrimp single taco",
+          "price": 4.59,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Single Taco",
           "description": "",
           "price": 4.39,
@@ -2487,7 +2496,16 @@
           "is_hidden": false
         },
         {
-          "name": "Tostones",
+          "name": "Extra Side Sauce",
+          "description": "",
+          "price": 1.35,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Maduros",
           "description": "",
           "price": 2.69,
           "options": [],
@@ -2505,16 +2523,7 @@
           "is_hidden": false
         },
         {
-          "name": "Egg",
-          "description": "",
-          "price": 1.05,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Maduros",
+          "name": "Coleslaw",
           "description": "",
           "price": 2.69,
           "options": [],
@@ -2523,18 +2532,9 @@
           "is_hidden": false
         },
         {
-          "name": "Queso",
+          "name": "Egg",
           "description": "",
-          "price": 1.95,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Mixed Fruit Cup",
-          "description": "Shrimp single taco",
-          "price": 4.59,
+          "price": 1.05,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,

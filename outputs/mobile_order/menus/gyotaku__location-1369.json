@@ -116,8 +116,8 @@
       ]
     }
   },
-  "retrieved_at": "2026-12-04 16:16:59",
-  "menu_last_updated": "2026-12-04 16:17:00",
+  "retrieved_at": "2026-12-14 15:31:38",
+  "menu_last_updated": "2026-12-14 15:31:39",
   "sections": [
     {
       "name": "Specials",
@@ -143,7 +143,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "California Handroll + Edamame",
+                  "name": "Veggie Handroll + Edamame",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -159,7 +159,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Veggie Handroll + Edamame",
+                  "name": "California Handroll + Edamame",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -191,15 +191,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Eel Sashimi(2pcs)",
-                  "price": 5.59,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 99
-                },
-                {
-                  "name": "Salmon Sashimi(2pcs)",
+                  "name": "Tuna Sashimi(2pcs)",
                   "price": 5.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -215,7 +207,15 @@
                   "max_quantity": 99
                 },
                 {
-                  "name": "Tuna Sashimi(2pcs)",
+                  "name": "Eel Sashimi(2pcs)",
+                  "price": 5.59,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 99
+                },
+                {
+                  "name": "Salmon Sashimi(2pcs)",
                   "price": 5.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -239,7 +239,7 @@
               "allow_quantity": true,
               "values": [
                 {
-                  "name": "Eel Nigiri (2pcs)",
+                  "name": "Salmon Nigiri (2pcs)",
                   "price": 5.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -247,7 +247,7 @@
                   "max_quantity": 99
                 },
                 {
-                  "name": "Salmon Nigiri (2pcs)",
+                  "name": "Yellowtail Nigiri (2pcs)",
                   "price": 5.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -263,7 +263,7 @@
                   "max_quantity": 99
                 },
                 {
-                  "name": "Tuna Nigiri (2pcs)",
+                  "name": "Eel Nigiri (2pcs)",
                   "price": 5.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -271,7 +271,7 @@
                   "max_quantity": 99
                 },
                 {
-                  "name": "Yellowtail Nigiri (2pcs)",
+                  "name": "Tuna Nigiri (2pcs)",
                   "price": 5.59,
                   "is_default": false,
                   "is_hidden": false,
@@ -431,6 +431,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Yuzu miso",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "No Sauce",
                   "price": 0.0,
                   "is_default": false,
@@ -440,14 +448,6 @@
                 },
                 {
                   "name": "Spicy Mayo",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Yuzu miso",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -519,17 +519,17 @@
           "is_hidden": false
         },
         {
-          "name": "MISO SOUP",
-          "description": "",
-          "price": 2.35,
+          "name": "Salmon Tower",
+          "description": "Salmon Tower: Layers of fresh salmon sushi rice avocado crab salad and cucumber topped with white sauce spicy mayo and eel sauce and garnished with Masago scallions cilantro and sesame seeds served with crispy chips",
+          "price": 14.45,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
         },
         {
-          "name": "Salmon Tower",
-          "description": "Salmon Tower: Layers of fresh salmon sushi rice avocado crab salad and cucumber topped with white sauce spicy mayo and eel sauce and garnished with Masago scallions cilantro and sesame seeds served with crispy chips",
+          "name": "Tuna Tower",
+          "description": "Tuna Tower: Layers of fresh tuna sushi rice avocado crab salad and cucumber topped with white sauce spicy mayo and eel sauce and garnished with tobiko scallions cilantro and sesame seeds served with crispy chips.",
           "price": 14.45,
           "options": [],
           "busy_min": 15,
@@ -546,9 +546,9 @@
           "is_hidden": false
         },
         {
-          "name": "Tuna Tower",
-          "description": "Tuna Tower: Layers of fresh tuna sushi rice avocado crab salad and cucumber topped with white sauce spicy mayo and eel sauce and garnished with tobiko scallions cilantro and sesame seeds served with crispy chips.",
-          "price": 14.45,
+          "name": "MISO SOUP",
+          "description": "",
+          "price": 2.35,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -561,9 +561,27 @@
       "is_hidden": true,
       "items": [
         {
-          "name": "California Roll Grab and Go",
-          "description": "In: crab salad - avocado - and cucumber Out: sesame seed",
-          "price": 8.45,
+          "name": "SPICY TUNA Grab and Go",
+          "description": "In: spicy tuna and cucumber  Out: sesame seed and spicy mayo",
+          "price": 9.95,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Shrimp Tempura Grab and Go",
+          "description": "In: shrimp tempura crab salad cucumber and avocado  Out: spicy mayo eel-sauce and crispy onion",
+          "price": 11.79,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Blossom Grab and Go",
+          "description": "In: spicy tuna crab salad and cucumber  Out: seared salmon crispy onion white sauce and eel sauce",
+          "price": 11.79,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -579,17 +597,17 @@
           "is_hidden": false
         },
         {
-          "name": "Salmon Avocado Grab and Go",
-          "description": "In: salmon and avocado Out: sesame seed",
-          "price": 9.95,
+          "name": "White Tiger Grab and Go",
+          "description": "In: shrimp tempura and spicy tuna  Out: crab salad spicy mayo and eel sauce",
+          "price": 11.05,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
         },
         {
-          "name": "SPICY TUNA Grab and Go",
-          "description": "In: spicy tuna and cucumber  Out: sesame seed and spicy mayo",
+          "name": "Salmon Avocado Grab and Go",
+          "description": "In: salmon and avocado Out: sesame seed",
           "price": 9.95,
           "options": [],
           "busy_min": 15,
@@ -606,24 +624,6 @@
           "is_hidden": false
         },
         {
-          "name": "White Tiger Grab and Go",
-          "description": "In: shrimp tempura and spicy tuna  Out: crab salad spicy mayo and eel sauce",
-          "price": 11.05,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Blossom Grab and Go",
-          "description": "In: spicy tuna crab salad and cucumber  Out: seared salmon crispy onion white sauce and eel sauce",
-          "price": 11.79,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
           "name": "Red Dragon Grab and Go",
           "description": "In: spicy tuna and cucumber  Out: tuna avocado eel sauce spicy mayo and crispy onion",
           "price": 11.79,
@@ -633,9 +633,9 @@
           "is_hidden": false
         },
         {
-          "name": "Shrimp Tempura Grab and Go",
-          "description": "In: shrimp tempura crab salad cucumber and avocado  Out: spicy mayo eel-sauce and crispy onion",
-          "price": 11.79,
+          "name": "California Roll Grab and Go",
+          "description": "In: crab salad - avocado - and cucumber Out: sesame seed",
+          "price": 8.45,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -740,7 +740,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Carrot  - IN",
+                  "name": "Lettuce - IN",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -748,7 +748,7 @@
                   "max_quantity": 0
                 },
                 {
-                  "name": "Lettuce - IN",
+                  "name": "Carrot  - IN",
                   "price": 0.0,
                   "is_default": false,
                   "is_hidden": false,
@@ -1043,9 +1043,27 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Atlantic",
-          "description": "salmon, avocado, cucumber, lettuce, slaw, masago, crunch, and spicy mayo",
+          "name": "Southern",
+          "description": "shrimp tempura, avocado, cucumber, lettuce, slaw, masago, crab salad, crunch, eel sauce, and spicy mayo",
           "price": 12.85,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Extra Proteins Proteins per piece",
+          "description": "",
+          "price": 1.95,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Extra Vegetables",
+          "description": "",
+          "price": 1.39,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -1070,36 +1088,18 @@
           "is_hidden": true
         },
         {
+          "name": "Atlantic",
+          "description": "salmon, avocado, cucumber, lettuce, slaw, masago, crunch, and spicy mayo",
+          "price": 12.85,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Arctic",
           "description": "spicy tuna, crab salad, cucumber, lettuce, avocado, masago, and sriracha",
           "price": 12.85,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Southern",
-          "description": "shrimp tempura, avocado, cucumber, lettuce, slaw, masago, crab salad, crunch, eel sauce, and spicy mayo",
-          "price": 12.85,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Extra Vegetables",
-          "description": "",
-          "price": 1.39,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Extra Proteins Proteins per piece",
-          "description": "",
-          "price": 1.95,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -1121,18 +1121,18 @@
           "is_hidden": false
         },
         {
-          "name": "California Roll Combo",
-          "description": "",
-          "price": 9.95,
+          "name": "Coco Roll",
+          "description": "In: spicy tuna and cucumber  Out: crab salad - seaweed salad - and white sauce",
+          "price": 11.05,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
         },
         {
-          "name": "Coco Roll",
-          "description": "In: spicy tuna and cucumber  Out: crab salad - seaweed salad - and white sauce",
-          "price": 11.05,
+          "name": "Red Dragon",
+          "description": "In: spicy tuna and cucumber  Out: tuna avocado eel sauce spicy mayo and crispy onion",
+          "price": 11.79,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -1157,9 +1157,18 @@
           "is_hidden": false
         },
         {
-          "name": "Nigiri Combo",
-          "description": "2 pcs tuna  2pcs salmon  and 2 pcs yellowtail nigiri",
-          "price": 12.89,
+          "name": "Spicy Tuna",
+          "description": "In: spicy tuna and cucumber  Out: sesame seed and spicy mayo",
+          "price": 9.95,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Dancing Eel",
+          "description": "In: crab salad cucumber and avocado  Out: eel and eel sauce",
+          "price": 12.85,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -1169,15 +1178,6 @@
           "name": "White Tiger Roll",
           "description": "In: shrimp tempura and spicy tuna  Out: crab salad spicy mayo and eel sauce",
           "price": 11.05,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "California Roll",
-          "description": "In: crab salad - avocado - and cucumber Out: sesame seed",
-          "price": 8.45,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -1202,6 +1202,42 @@
           "is_hidden": false
         },
         {
+          "name": "Extra Proteins per piece",
+          "description": "",
+          "price": 1.95,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "California Roll",
+          "description": "In: crab salad - avocado - and cucumber Out: sesame seed",
+          "price": 8.45,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Nigiri Combo",
+          "description": "2 pcs tuna  2pcs salmon  and 2 pcs yellowtail nigiri",
+          "price": 12.89,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "California Roll Combo",
+          "description": "",
+          "price": 9.95,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Salmon Crunch Roll",
           "description": "In: salmon - avocado - and cream cheese  Out: crunch and eel sauce",
           "price": 9.95,
@@ -1211,44 +1247,8 @@
           "is_hidden": false
         },
         {
-          "name": "Spicy Tuna",
-          "description": "In: spicy tuna and cucumber  Out: sesame seed and spicy mayo",
-          "price": 9.95,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Dancing Eel",
-          "description": "In: crab salad cucumber and avocado  Out: eel and eel sauce",
-          "price": 12.85,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
           "name": "Rainbow",
           "description": "In: crab salad cucumber and avocado Out: tuna salmon and yellowtail",
-          "price": 11.79,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Red Dragon",
-          "description": "In: spicy tuna and cucumber  Out: tuna avocado eel sauce spicy mayo and crispy onion",
-          "price": 11.79,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Shrimp Tempura",
-          "description": "In: shrimp tempura crab salad cucumber and avocado  Out: spicy mayo eel-sauce and crispy onion",
           "price": 11.79,
           "options": [],
           "busy_min": 15,
@@ -1265,9 +1265,9 @@
           "is_hidden": false
         },
         {
-          "name": "Extra Proteins per piece",
-          "description": "",
-          "price": 1.95,
+          "name": "Shrimp Tempura",
+          "description": "In: shrimp tempura crab salad cucumber and avocado  Out: spicy mayo eel-sauce and crispy onion",
+          "price": 11.79,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
@@ -1281,32 +1281,6 @@
       "items": [
         {
           "name": "Lychee Tea",
-          "description": "",
-          "price": 5.35,
-          "options": [
-            {
-              "name": "Bubble Tea Add On",
-              "minimum": 0,
-              "maximum": 50,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Extra Tapioca",
-                  "price": 1.29,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                }
-              ]
-            }
-          ],
-          "busy_min": 7,
-          "normal_min": 5,
-          "is_hidden": false
-        },
-        {
-          "name": "Mango Tea",
           "description": "",
           "price": 5.35,
           "options": [
@@ -1358,6 +1332,32 @@
           "is_hidden": false
         },
         {
+          "name": "Taro Tea",
+          "description": "",
+          "price": 5.35,
+          "options": [
+            {
+              "name": "Bubble Tea Add On",
+              "minimum": 0,
+              "maximum": 50,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Extra Tapioca",
+                  "price": 1.29,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                }
+              ]
+            }
+          ],
+          "busy_min": 7,
+          "normal_min": 5,
+          "is_hidden": false
+        },
+        {
           "name": "Milk Tea",
           "description": "",
           "price": 5.35,
@@ -1384,7 +1384,7 @@
           "is_hidden": false
         },
         {
-          "name": "Taro Tea",
+          "name": "Mango Tea",
           "description": "",
           "price": 5.35,
           "options": [
@@ -1416,8 +1416,8 @@
       "is_hidden": false,
       "items": [
         {
-          "name": "Shrimp Tempura Yubu Sushi",
-          "description": "seasoned fried tofu, fried shrimp, crispy onion, green onion, masago, ginger, and eel sauce",
+          "name": "Spicy Tuna Yubu Sushi",
+          "description": "seasoned fried tofu, spicy tuna, crispy onion, and spicy mayo",
           "price": 11.25,
           "options": [],
           "busy_min": 15,
@@ -1426,15 +1426,6 @@
         },
         {
           "name": "Amago Yubu Sushi",
-          "description": "",
-          "price": 11.25,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Avocado Yubu Sushi",
           "description": "",
           "price": 11.25,
           "options": [],
@@ -1452,6 +1443,15 @@
           "is_hidden": false
         },
         {
+          "name": "Shrimp Tempura Yubu Sushi",
+          "description": "seasoned fried tofu, fried shrimp, crispy onion, green onion, masago, ginger, and eel sauce",
+          "price": 11.25,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
           "name": "Seaweed Salad Yubu Sushi",
           "description": "seasoned fried tofu and seaweed salad",
           "price": 11.25,
@@ -1461,8 +1461,8 @@
           "is_hidden": false
         },
         {
-          "name": "Spicy Tuna Yubu Sushi",
-          "description": "seasoned fried tofu, spicy tuna, crispy onion, and spicy mayo",
+          "name": "Avocado Yubu Sushi",
+          "description": "",
           "price": 11.25,
           "options": [],
           "busy_min": 15,
@@ -1487,25 +1487,17 @@
               "allow_quantity": false,
               "values": [
                 {
-                  "name": "Green Tea",
-                  "price": 0.0,
-                  "is_default": true,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Jasmin Tea",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
                   "name": "Milk Tea",
                   "price": 0.0,
                   "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Green Tea",
+                  "price": 0.0,
+                  "is_default": true,
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
@@ -1517,10 +1509,94 @@
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
+                },
+                {
+                  "name": "Jasmin Tea",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
                 }
               ]
             }
           ],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Izze",
+          "description": "",
+          "price": 2.35,
+          "options": [
+            {
+              "name": "Izze Choice",
+              "minimum": 1,
+              "maximum": 1,
+              "allow_quantity": true,
+              "values": [
+                {
+                  "name": "Clementine",
+                  "price": 0.0,
+                  "is_default": true,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Apple",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Blackberry",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Mango",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
+                  "name": "Grapefruit",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                }
+              ]
+            }
+          ],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Aqua Panna Water",
+          "description": "",
+          "price": 2.79,
+          "options": [],
+          "busy_min": 15,
+          "normal_min": 10,
+          "is_hidden": false
+        },
+        {
+          "name": "Milk Tea Boba Cold",
+          "description": "",
+          "price": 5.35,
+          "options": [],
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": false
@@ -1545,6 +1621,14 @@
                   "max_quantity": 0
                 },
                 {
+                  "name": "Strawberry Dragon Fruit",
+                  "price": 0.0,
+                  "is_default": false,
+                  "is_hidden": false,
+                  "is_out_of_stock": false,
+                  "max_quantity": 0
+                },
+                {
                   "name": "Mango Peach",
                   "price": 0.0,
                   "is_default": false,
@@ -1559,14 +1643,6 @@
                   "is_hidden": false,
                   "is_out_of_stock": false,
                   "max_quantity": 0
-                },
-                {
-                  "name": "Strawberry Dragon Fruit",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
                 }
               ]
             }
@@ -1574,82 +1650,6 @@
           "busy_min": 15,
           "normal_min": 10,
           "is_hidden": true
-        },
-        {
-          "name": "Milk Tea Boba Cold",
-          "description": "",
-          "price": 5.35,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Izze",
-          "description": "",
-          "price": 2.35,
-          "options": [
-            {
-              "name": "Izze Choice",
-              "minimum": 1,
-              "maximum": 1,
-              "allow_quantity": true,
-              "values": [
-                {
-                  "name": "Apple",
-                  "price": 0.0,
-                  "is_default": true,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Blackberry",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Clementine",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Grapefruit",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                },
-                {
-                  "name": "Mango",
-                  "price": 0.0,
-                  "is_default": false,
-                  "is_hidden": false,
-                  "is_out_of_stock": false,
-                  "max_quantity": 0
-                }
-              ]
-            }
-          ],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
-        },
-        {
-          "name": "Taro Boba Cold",
-          "description": "",
-          "price": 5.35,
-          "options": [],
-          "busy_min": 15,
-          "normal_min": 10,
-          "is_hidden": false
         },
         {
           "name": "S PELLEGRINO SPRK WATER",
@@ -1661,9 +1661,9 @@
           "is_hidden": false
         },
         {
-          "name": "Aqua Panna Water",
+          "name": "Taro Boba Cold",
           "description": "",
-          "price": 2.79,
+          "price": 5.35,
           "options": [],
           "busy_min": 15,
           "normal_min": 10,
