@@ -1,6 +1,6 @@
 # Nutriuni menu match report
 
-Data version 2026-12-15T13:06:51+00:00.
+Data version 2026-12-15T16:06:35+00:00.
 
 
 ---
@@ -256,13 +256,13 @@ Source: mobile_order; NetNutrition units: Cafe (235 labels). Items with nutritio
 - ❔ `Vietnamese Coffee` unmatched (closest: Vietnamese Iced Coffee Oat Milk 0.82)
 
 **Smoothies & Fresh Juices**
-- `Strawberry Smoothie` → **Strawberry Smoothie** (Large (567g), 370 kcal) [exact 2.08]
-- `Mango Smoothie` → **Mango Smoothie** (Large (567g), 510 kcal) [exact 2.08]
 - `Apple` → **Apple** (1.9 oz Portion (54g), 30 kcal) [exact 2.00]
 - `Carrot` → **Carrot Juice** (12 oz (340g), 40 kcal) [fuzzy 1.08]
+- `Green Monster` → **Green Monster** (12 oz (340g), 140 kcal) [exact 2.08]
 - `Healthy Boost` → **Healthy Boost** (12 oz (340g), 140 kcal) [exact 2.08]
 - `Orange` → **Orange Juice** (12 oz (340g), 150 kcal) [fuzzy 1.08]
-- `Green Monster` → **Green Monster** (12 oz (340g), 140 kcal) [exact 2.08]
+- `Strawberry Smoothie` → **Strawberry Smoothie** (Large (567g), 370 kcal) [exact 2.08]
+- `Mango Smoothie` → **Mango Smoothie** (Large (567g), 510 kcal) [exact 2.08]
 
 **Crepes**
 - ❔ `Nadura Plant Based Chicken Pesto Crepe` unmatched (closest: Chicken Pesto Crepe 0.65)
@@ -273,29 +273,29 @@ Source: mobile_order; NetNutrition units: Cafe (235 labels). Items with nutritio
 - ❔ `Shakshuka Crepe` unmatched (closest: Plain Crepe 0.64)
 
 **Hot Sandwiches**
+- `Egg n Cheese Croissant` → **Egg and Cheese Croissant** (Sandwich (138g), 430 kcal) [manual]
 - `French Beef` → **French Beef Panini** (Sandwich (385g), 790 kcal) [manual]
+- `Greek Scrambler` → **Greek Scrambler** (Burrito (272g), 630 kcal) [exact 2.00]
 - `Chicken Parmesan` → **Chicken Parmesan Panini** (Sandwich (340g), 740 kcal) [manual]
 - `Egg Bites` variants: Bacon Swiss and Arugula Egg Bite ⇐ ['arugula', 'bacon', 'swiss']
 - ❔ `Egg Bites` unmatched (closest: Spinach Feta Roasted Red Pepper Egg Bite 0.73)
 - `Chicken Pesto` → **Chicken Pesto Panini** (Sandwich (324g), 810 kcal) [manual]
-- `Egg n Cheese Croissant` → **Egg and Cheese Croissant** (Sandwich (138g), 430 kcal) [manual]
-- `Greek Scrambler` → **Greek Scrambler** (Burrito (272g), 630 kcal) [exact 2.00]
 - `Crispy Chicken & Pimento Cheese` → **Fried Chicken Pimiento Cheese Panini** (Sandwich (330g), 680 kcal) [manual]
 - `Bacon Egg and Cheese Croissant` → **Bacon Egg and Cheese Croissant** (Sandwich (257g), 840 kcal) [exact 2.00]
 
 **Pastries & Desserts**
-- `Cookie` variants: Black and White Cookie ⇐ ['black', 'white']; Chocolate Chip Cookie ⇐ ['chip', 'chocolate']; Shortdough Cookie ⇐ ['shortdough']
-- ❔ `Cookie` unmatched (closest: Shortdough Cookie 0.78)
-- `Quiche Lorraine Slice` → **Quiche Lorraine** (Slice (237g), 670 kcal) [manual]
-- `Sweet Bread` variants: Pumpkin Sweet Bread ⇐ ['pumpkin']
-- ❔ `Sweet Bread` unmatched (closest: Pumpkin Sweet Bread 0.88)
-- ❔ `Chocolate Chip Scone` unmatched (closest: Chocolate Chip Cookie 0.62)
-- ❔ `Cupcake` unmatched (closest: Frosted Chocolate Cupcake 0.75)
 - `Broccoli Quiche Slice` → **Broccoli Quiche** (Slice (271g), 690 kcal) [manual]
 - `Pumpkin Sweet Bread` → **Pumpkin Sweet Bread** (Slice (154g), 520 kcal) [exact 2.03]
+- `Quiche Lorraine Slice` → **Quiche Lorraine** (Slice (237g), 670 kcal) [manual]
 - ❔ `Chocolate Covered Strawberry (EACH)` unmatched (closest: Strawberry 0.62)
-- ❔ `Coconut Macaroon (GF)` unmatched (closest: Gourmet Mac N Cheese 0.65)
 - ❔ `Banana Bread` unmatched (closest: Banana 0.71)
+- ❔ `Coconut Macaroon (GF)` unmatched (closest: Gourmet Mac N Cheese 0.65)
+- ❔ `Chocolate Chip Scone` unmatched (closest: Chocolate Chip Cookie 0.62)
+- ❔ `Cupcake` unmatched (closest: Frosted Chocolate Cupcake 0.75)
+- `Sweet Bread` variants: Pumpkin Sweet Bread ⇐ ['pumpkin']
+- ❔ `Sweet Bread` unmatched (closest: Pumpkin Sweet Bread 0.88)
+- `Cookie` variants: Black and White Cookie ⇐ ['black', 'white']; Chocolate Chip Cookie ⇐ ['chip', 'chocolate']; Shortdough Cookie ⇐ ['shortdough']
+- ❔ `Cookie` unmatched (closest: Shortdough Cookie 0.78)
 
 **Gelato Bar**
 - `Affogato` → **Affogato** (Portion (215g), 330 kcal) [exact 2.00]
@@ -1469,8 +1469,8 @@ Source: mobile_order; NetNutrition units: Il Forno (189 labels). Items with nutr
 - `$5 Meal Deal` + components: Cheese Pizza Slice, Breadstick, Breadstick
 
 **Pizza**
-- `Italiano Pizza` → **Personal Italiano Pizza** (Pizza (493g), 1200 kcal) [manual]
 - `Nadura Supreme Pizza` → **Nadura Supreme Personal Pizza** (Pizza (674g), 1330 kcal) [manual]
+- `Italiano Pizza` → **Personal Italiano Pizza** (Pizza (493g), 1200 kcal) [manual]
 - `1 Slice Cheese` → **Cheese Pizza Slice** (Slice (225g), 760 kcal) [manual]
 - `2 Slices Cheese` → **Cheese Pizza Slice** (Slice (225g), 760 kcal) [manual]
 - ❔ `1 Slice Meat` unmatched (closest: Cheese Pizza Slice 0.59)
@@ -1500,9 +1500,9 @@ Source: mobile_order; NetNutrition units: Il Forno (189 labels). Items with nutr
 - `Quattro` → **Quattro Pizza** (Pizza (435g), 1320 kcal) [fuzzy 1.03]
 
 **Chef Pasta**
-- `Blackened Shrimp Scampi` → **Blackened Shrimp Scampi** (7.6 oz Portion (484g), 1050 kcal) [exact 2.04]
 - `Buffalo Chicken Pasta` → **Buffalo Chicken Pasta** (Container (492g), 980 kcal) [exact 2.00]
 - `Burrata & Meatballs` → **Burrata with Meatballs** (12 oz Portion (441g), 950 kcal) [exact 2.04]
+- `Blackened Shrimp Scampi` → **Blackened Shrimp Scampi** (7.6 oz Portion (484g), 1050 kcal) [exact 2.04]
 - `Custom Pasta` composed from its options
 - `Chicken Alfredo` → **Chicken Alfredo Pasta** (Container (654g), 1130 kcal) [fuzzy 1.04]
 - `Garden Pesto` → **Garden Pesto Pasta** (Container (481g), 630 kcal) [fuzzy 1.04]
@@ -2727,7 +2727,7 @@ Source: mobile_order; NetNutrition units: Sazon (65 labels). Items with nutritio
 - `Add Egg` → Fried Egg (Egg (57g), 110 kcal) [fuzzy 1.04]
 - `Arepa` → —
 - `Barbacoa` → —
-- `Black Beans` → Black Beans (Taco Portion (99g), 30 kcal) [exact 2.04]
+- `Black Beans` → Black Beans (Arepa Bowl Portion (99g), 30 kcal) [exact 2.04]
 - `Blackened Shrimp` → Blackened Shrimp (Arepa Bowl Portion (139g), 150 kcal) [exact 2.04]
 - `Blueberry` → —
 - `Carnitas` → —
