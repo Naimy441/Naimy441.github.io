@@ -1,10 +1,10 @@
 # Nutriuni menu match report
 
-Data version 2026-12-15T22:06:36+00:00.
+Data version 2026-12-16T13:06:50+00:00.
 
 
 ---
-Totals: 2001/2971 items with nutrition (1914 base labels, 58 composed); 3787/10680 option components matched.
+Totals: 2001/2971 items with nutrition (1915 base labels, 58 composed); 3787/10680 option components matched.
 
 
 ## Bella Union
@@ -997,6 +997,7 @@ Source: mobile_order; NetNutrition units: Ginger + Soy (102 labels). Items with 
 
 **Small Bites**
 - `Fried Beef Dumplings` → **Fried Beef Bulgogi Dumplings** (7 Dumpling Portion (158g), 340 kcal) [manual]
+- `Fried Chicken Dumplings` → **Fried Chicken Dumplings** (7 Dumpling Portion (158g), 280 kcal) [exact 2.05]
 - `Fried Vegetable Dumplings` → **Fried Vegetable Dumpling** (7 Dumpling Portion (125g), 230 kcal) [exact 2.05]
 - `Vegetable Spring Rolls` → **Vegetable Spring Roll** (2 Piece Portion (8g), 15 kcal) [exact 2.05]
 - `Pork Bun` → **Pork Buns** (Bun (170g), 420 kcal) [exact 2.05]
@@ -1006,7 +1007,6 @@ Source: mobile_order; NetNutrition units: Ginger + Soy (102 labels). Items with 
 - `Shrimp Shumai` → **Shrimp Shumai** (5.65 oz Portion (160g), 290 kcal) [exact 2.05]
 - `Steamed Beef Dumplings` → **Steamed Beef Dumplings** (7 Dumpling Portion (151g), 270 kcal) [exact 2.05]
 - `Bulgogi Spring Rolls` → **Bulgogi Spring Roll** (3 Roll Portion (165g), 550 kcal) [exact 2.05]
-- `Fried Chicken Dumplings` → **Fried Chicken Dumplings** (7 Dumpling Portion (158g), 280 kcal) [exact 2.05]
 
 **Drinks**
 
@@ -3127,7 +3127,7 @@ Source: mobile_order; NetNutrition units: The Devils Krafthouse (128 labels). It
 
 ## The Skillet
 
-Source: mobile_order; NetNutrition units: The Skillet (107 labels). Items with nutrition: 37/75 (49%); base labels 35, composed 1; option components matched 220/462.
+Source: mobile_order; NetNutrition units: The Skillet (107 labels). Items with nutrition: 37/75 (49%); base labels 36, composed 1; option components matched 220/462.
 
 
 **Specials**
@@ -3137,9 +3137,9 @@ Source: mobile_order; NetNutrition units: The Skillet (107 labels). Items with n
 - `Sauteed Catfish Combo` → **Sauteed Catfish** (4.5 oz Portion (120g), 130 kcal) [manual]
 
 **Lunch Handhelds**
-- `Pulled Pork Sandwich` → **Pulled Pork Sandwich** (Sandwich (184g), 500 kcal) [exact 2.00]
-- `BLT` → **BLT Sandwich** (Sandwich (325g), 860 kcal) [manual]
 - `Shrimp Po Boy` → **Shrimp Po' Boy** (Sandwich (313g), 810 kcal) [exact 2.00]
+- `BLT` → **BLT Sandwich** (Sandwich (325g), 860 kcal) [manual]
+- `Pulled Pork Sandwich` → **Pulled Pork Sandwich** (Sandwich (184g), 500 kcal) [exact 2.00]
 - ❔ `Smoked Beef Brisket Sandwich` unmatched (closest: Smoked Beef Brisket 0.88)
 - ❔ `Fried Chicken Sandwich` unmatched (closest: Fried Chicken Breast 0.80)
 
@@ -3152,9 +3152,9 @@ Source: mobile_order; NetNutrition units: The Skillet (107 labels). Items with n
 - ❔ `Catfish Platter` unmatched (closest: Sauteed Catfish 0.71)
 - `Smoked Beef Brisket(5oz)` → **Smoked Beef Brisket** (5 oz Portion (141g), 290 kcal) [exact 2.00]
 - `2 PC Fried Chicken` variants: Fried Chicken Breast ⇐ ['breast']; Fried Chicken ⇐ []
-- `2 PC Fried Chicken` → **Fried Chicken Breast** (5.3 oz Portion (148g), 480 kcal) [variant]
+- `2 PC Fried Chicken` → **Fried Chicken** (Breast and Wing Portion (175g), 650 kcal) [variant]
 - `3 PC Fried Chicken` variants: Fried Chicken Breast ⇐ ['breast']; Fried Chicken ⇐ []
-- `3 PC Fried Chicken` → **Fried Chicken Breast** (5.3 oz Portion (148g), 480 kcal) [variant]
+- `3 PC Fried Chicken` → **Fried Chicken** (Breast and Wing Portion (175g), 650 kcal) [variant]
 - `Shrimp and Grits` → **Shrimp and Grits** (9.5 oz Portion (270g), 560 kcal) [exact 2.00]
 
 **Lunch Sides**
@@ -3184,26 +3184,26 @@ Source: mobile_order; NetNutrition units: The Skillet (107 labels). Items with n
 - ❔ `Biscuit Egg Cheese with Protein` unmatched (closest: Biscuit 0.64)
 
 **Breakfast Sides**
+- `Bacon` → **Bacon** (3 Slice Portion (28g), 45 kcal) [exact 2.08]
 - ❔ `2 Eggs` unmatched (closest: Cooked Eggs 0.84)
-- ❔ `3 Eggs` unmatched (closest: Cooked Eggs 0.84)
-- `Cinnamon Oatmeal` → **Cinnamon Oatmeal** (6 oz Portion (170g), 150 kcal) [exact 2.08]
-- `Turkey Sausage` → **Turkey Sausage** (4 oz Portion (113g), 210 kcal) [exact 2.08]
 - ❔ `Southern Grits` unmatched (closest: Plain Grits 0.75)
 - `Country Ham` → **Country Ham** (2 Slice Portion (71g), 220 kcal) [exact 2.08]
-- `Pork Sausage` variants: Pork Sausage Patty ⇐ ['patty']
-- ❔ `Pork Sausage` unmatched (closest: Pork Sausage Patty 0.92)
-- `Plain Grits` → **Plain Grits** (4 oz Portion (113g), 70 kcal) [fuzzy 1.08]
-- `Bacon` → **Bacon** (3 Slice Portion (28g), 45 kcal) [exact 2.08]
-- `Tater Tots` → **Tater Tots** (4 oz Portion (113g), 290 kcal) [exact 2.08]
 - `Mixed Fruit` → **Mixed Fruit** (3 oz Portion (102g), 35 kcal) [exact 2.08]
+- ❔ `3 Eggs` unmatched (closest: Cooked Eggs 0.84)
+- `Tater Tots` → **Tater Tots** (4 oz Portion (113g), 290 kcal) [exact 2.08]
+- `Turkey Sausage` → **Turkey Sausage** (4 oz Portion (113g), 210 kcal) [exact 2.08]
 - `Vanilla Greek Yogurt Cup` → **Greek Vanilla Yogurt** (5 oz Portion (142g), 100 kcal) [exact 2.08]
+- `Plain Grits` → **Plain Grits** (4 oz Portion (113g), 70 kcal) [fuzzy 1.08]
+- `Pork Sausage` variants: Pork Sausage Patty ⇐ ['patty']
+- `Pork Sausage` → **Pork Sausage Patty** (4 oz Portion (113g), 370 kcal) [variant]
+- `Cinnamon Oatmeal` → **Cinnamon Oatmeal** (6 oz Portion (170g), 150 kcal) [exact 2.08]
 
 **Beverages**
 - ❔ `Fair Life Strawberry Milk` unmatched (closest: Strawberries 0.57)
 
 **Desserts**
-- `Banana Pudding` → **Banana Pudding** (Portion (302g), 630 kcal) [exact 2.08]
 - `Apple Cobbler` → **Apple Cobbler** (6 oz Portion (170g), 290 kcal) [exact 2.08]
+- `Banana Pudding` → **Banana Pudding** (Portion (302g), 630 kcal) [exact 2.08]
 
 **Option values**
 
