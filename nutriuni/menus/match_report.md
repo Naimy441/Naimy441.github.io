@@ -1,6 +1,6 @@
 # Nutriuni menu match report
 
-Data version 2026-12-17T22:06:32+00:00.
+Data version 2026-12-18T13:06:13+00:00.
 
 
 ---
@@ -3327,11 +3327,11 @@ Source: mobile_order; NetNutrition units: Trinity Cafe (319 labels). Items with 
 - `Bagel` variants: Cinnamon Bagel ⇐ ['cinnamon']
 - ❔ `Bagel` unmatched (closest: Cinnamon Bagel 0.81)
 - `Croissant` → **Butter Croissant** (Pastry (85g), 310 kcal) [manual]
-- `Muffin` variants: Blueberry Muffin ⇐ ['blueberry']; Orange Blossom Muffin ⇐ ['blossom', 'orange']; Chocolate Chip Muffin ⇐ ['chip', 'chocolate']; Apple Cinnamon Muffin ⇐ ['apple', 'cinnamon']
+- `Muffin` variants: Apple Cinnamon Muffin ⇐ ['apple', 'cinnamon']; Blueberry Muffin ⇐ ['blueberry']; Orange Blossom Muffin ⇐ ['blossom', 'orange']; Chocolate Chip Muffin ⇐ ['chip', 'chocolate']
 - ❔ `Muffin` unmatched (closest: Blueberry Muffin 0.77)
-- `Scones` variants: Blueberry Scone ⇐ ['blueberry']; Apple Cinnamon Scone ⇐ ['apple', 'cinnamon']; Cranberry Orange Scone ⇐ ['cranberry', 'orange']
+- `Scones` variants: Cranberry Orange Scone ⇐ ['cranberry', 'orange']; Blueberry Scone ⇐ ['blueberry']; Apple Cinnamon Scone ⇐ ['apple', 'cinnamon']
 - ❔ `Scones` unmatched (closest: Blueberry Scone 0.78)
-- `Triple Chocolate Chip Brownie` → **Triple Chocolate Chip Brownie** (8x10 Cut Serving (93g), 370 kcal) [exact 2.00]
+- `Triple Chocolate Chip Brownie` → **Triple Chocolate Chip Brownie** (5x8 Cut Serving (190g), 750 kcal) [exact 2.00]
 - `Cream Cheese` → **Cream Cheese** (Pkg (28g), 70 kcal) [exact 2.00]
 - `Cinnamon Rolls` → **Cinnamon Roll** (Roll (267g), 840 kcal) [exact 2.00]
 - ❔ `Rice Krispy Treat` unmatched (closest: Rice Krispie Treat 0.65)
