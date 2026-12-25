@@ -22,7 +22,7 @@ export function NutritionLabel({ info }: { info: NutritionInfo }) {
 
   return (
     <div className="space-y-4">
-      <div className="rounded-xl border-2 border-foreground/80 p-4 font-sans">
+      <div className="rounded-2xl border-2 border-ink p-4 font-sans">
         <p className="text-xl font-extrabold leading-none tracking-tight">
           Nutrition Facts
         </p>
@@ -103,11 +103,11 @@ export function NutritionLabel({ info }: { info: NutritionInfo }) {
       </div>
 
       {info.ingredients && (
-        <div className="rounded-xl border bg-muted/40">
+        <div className="rounded-2xl bg-muted">
           <button
             type="button"
             onClick={() => setShowIngredients((v) => !v)}
-            className="flex w-full items-center justify-between px-4 py-3 text-sm font-semibold"
+            className="flex min-h-12 w-full items-center justify-between px-4 py-3 text-[15px] font-medium"
           >
             Ingredients
             <ChevronDown

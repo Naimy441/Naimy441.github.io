@@ -33,7 +33,7 @@ export function ItemDetail({ open, onOpenChange, info, itemName, restaurant }: P
   const body = info ? (
     <NutritionLabel info={info} />
   ) : (
-    <p className="rounded-xl bg-muted px-4 py-6 text-center text-sm text-muted-foreground">
+    <p className="rounded-2xl bg-muted px-4 py-6 text-center text-[15px] text-quiet">
       Nutrition facts aren&apos;t on file for this item yet. It&apos;s still on
       today&apos;s halal menu.
     </p>
@@ -43,15 +43,14 @@ export function ItemDetail({ open, onOpenChange, info, itemName, restaurant }: P
     return (
       <Dialog open={open} onOpenChange={onOpenChange}>
         <DialogContent
-          overlayClassName="bg-transparent backdrop-blur-none"
-          className="max-h-[85vh] max-w-md gap-0 overflow-hidden p-0 shadow-2xl border bg-background"
+          className="max-h-[85vh] max-w-md gap-0 overflow-hidden rounded-[28px] bg-surface p-0"
         >
-          <DialogHeader className="border-b px-6 py-4 text-left">
-            <DialogTitle className="text-lg">{itemName}</DialogTitle>
-            <DialogDescription>{restaurant} · Halal certified</DialogDescription>
+          <DialogHeader className="border-b border-line px-7 py-5 text-left">
+            <DialogTitle className="text-[22px] font-medium tracking-[-0.025em]">{itemName}</DialogTitle>
+            <DialogDescription className="text-[14px]">{restaurant} · Halal</DialogDescription>
           </DialogHeader>
           <ScrollArea className="max-h-[calc(85vh-5.5rem)]">
-            <div className="p-6">{body}</div>
+            <div className="p-7">{body}</div>
           </ScrollArea>
         </DialogContent>
       </Dialog>
@@ -61,14 +60,13 @@ export function ItemDetail({ open, onOpenChange, info, itemName, restaurant }: P
   return (
     <Drawer open={open} onOpenChange={onOpenChange}>
       <DrawerContent
-        overlayClassName="bg-transparent backdrop-blur-none"
-        className="max-h-[92dvh] shadow-2xl border-t bg-background"
+        className="max-h-[92dvh] bg-surface"
       >
-        <DrawerHeader className="border-b pb-3 text-left">
-          <DrawerTitle className="text-lg">{itemName}</DrawerTitle>
-          <DrawerDescription>{restaurant} · Halal certified</DrawerDescription>
+        <DrawerHeader className="border-b border-line pb-4 text-left">
+          <DrawerTitle className="text-[22px] font-medium tracking-[-0.025em]">{itemName}</DrawerTitle>
+          <DrawerDescription className="text-[14px]">{restaurant} · Halal</DrawerDescription>
         </DrawerHeader>
-        <div className="overflow-y-auto p-4 pb-8">{body}</div>
+        <div className="overflow-y-auto p-4 pb-[max(2rem,env(safe-area-inset-bottom))]">{body}</div>
       </DrawerContent>
     </Drawer>
   );

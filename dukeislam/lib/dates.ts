@@ -103,3 +103,15 @@ export function formatDateKey(key: string): string {
 export function dateKeyOf(year: number, month: number, day: number): string {
   return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
+
+/** { weekday: "Fri", month: "Dec", day: "26" } in Duke's timezone. */
+export function etDateParts(iso: string): { weekday: string; month: string; day: string } {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: TZ,
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+  }).formatToParts(new Date(iso));
+  const get = (type: string) => parts.find((p) => p.type === type)?.value ?? "";
+  return { weekday: get("weekday"), month: get("month"), day: get("day") };
+}

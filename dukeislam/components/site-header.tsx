@@ -2,65 +2,49 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { motion } from "motion/react";
 import { cn } from "@/lib/utils";
-import { navLinks } from "./nav-links";
+import { BrandLink } from "./brand";
+import { NextPrayerChip } from "./next-prayer-chip";
+import { isNavActive, navLinks } from "./nav-links";
+import type { PrayerEntry } from "@/lib/prayer-entries";
 
-export function SiteHeader() {
+export function SiteHeader({ prayers }: { prayers: PrayerEntry[] | null }) {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border/50 bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="group flex items-center gap-2.5">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground transition-transform duration-300 group-hover:rotate-45">
-            <StarMark className="size-4.5" />
-          </span>
-          <span className="text-[15px] font-semibold tracking-tight">
-            Duke<span className="font-display italic text-primary">Islam</span>
-          </span>
-        </Link>
+    <header className="pointer-events-none sticky top-0 z-40 w-full pt-[max(10px,env(safe-area-inset-top))]">
+      {/* Fades content out under the floating pills so text never collides with them. */}
+      <div className="absolute inset-0 bg-background" />
+      <div className="absolute inset-x-0 top-full h-4 bg-gradient-to-b from-background to-transparent" />
+      <div className="relative mx-auto flex h-[calc(var(--header-h)-10px)] max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
+        <BrandLink className="glass pointer-events-auto h-11 pl-1 pr-4" />
 
-        <nav className="hidden items-center gap-0.5 md:flex">
+        <nav aria-label="Main" className="glass pointer-events-auto hidden h-11 items-center gap-0.5 rounded-full p-1 md:flex">
           {navLinks.map((link) => {
-            const active =
-              link.href === "/"
-                ? pathname === "/"
-                : link.href === "/food"
-                ? pathname === "/food"
-                : pathname.startsWith(link.href);
+            const active = isNavActive(link.href, pathname);
             return (
               <Link
                 key={link.href}
                 href={link.href}
+                aria-current={active ? "page" : undefined}
                 className={cn(
-                  "relative rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
-                  active
-                    ? "text-primary-foreground"
-                    : "text-muted-foreground hover:text-foreground"
+                  "flex h-9 items-center rounded-full px-4 text-[14px] font-medium transition-colors duration-200",
+                  active ? "bg-ink text-ground" : "text-quiet hover:text-ink"
                 )}
               >
-                {active && (
-                  <motion.span
-                    layoutId="header-pill"
-                    className="absolute inset-0 rounded-full bg-primary"
-                    transition={{ type: "spring", stiffness: 400, damping: 32 }}
-                  />
-                )}
-                <span className="relative">{link.label}</span>
+                {link.label}
               </Link>
             );
           })}
         </nav>
+
+        {/* Home already leads with prayer times, so the chip would only repeat them. */}
+        {prayers && pathname !== "/" ? (
+          <NextPrayerChip prayers={prayers} className="pointer-events-auto" />
+        ) : (
+          <span className="hidden w-[140px] md:block" />
+        )}
       </div>
     </header>
-  );
-}
-
-export function StarMark({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden>
-      <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z" />
-    </svg>
   );
 }

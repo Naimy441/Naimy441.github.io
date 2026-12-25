@@ -1,26 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { Host_Grotesk, Noto_Naskh_Arabic } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { BottomNav } from "@/components/bottom-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { getTodayPrayers } from "@/lib/prayer";
+import { buildPrayerEntries } from "@/lib/prayer-entries";
 import "./globals.css";
 
-const geistSans = Geist({
+const latin = Host_Grotesk({
   variable: "--font-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const instrumentSerif = Instrument_Serif({
-  variable: "--font-instrument-serif",
+// Only used for the small Arabic prayer names, so it never blocks first paint.
+const naskh = Noto_Naskh_Arabic({
+  variable: "--font-naskh",
+  subsets: ["arabic"],
   weight: "400",
-  style: ["normal", "italic"],
-  subsets: ["latin"],
+  display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -130,20 +130,27 @@ const jsonLd = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#012169",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f4f5f7" },
+    { media: "(prefers-color-scheme: dark)", color: "#08080f" },
+  ],
+  viewportFit: "cover",
   width: "device-width",
   initialScale: 1,
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const today = await getTodayPrayers();
+  const prayers = today ? buildPrayerEntries(today) : null;
+
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} h-full antialiased`}
+      className={`${latin.variable} ${naskh.variable} h-full antialiased`}
     >
       <head>
         <script
@@ -153,8 +160,11 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-dvh flex-col">
         <TooltipProvider>
-          <SiteHeader />
-          <main className="flex-1">{children}</main>
+          <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-3 focus:text-ground">
+            Skip to content
+          </a>
+          <SiteHeader prayers={prayers} />
+          <main id="main" className="flex-1">{children}</main>
           <SiteFooter />
           <BottomNav />
         </TooltipProvider>

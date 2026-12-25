@@ -1,23 +1,19 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
 import {
+  ArrowUpRight,
   CalendarDays,
   CalendarX2,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
-  ExternalLink,
   MapPin,
   Search,
   X,
 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { DateLeaf, eventAnchor } from "@/components/event-row";
 import { cn } from "@/lib/utils";
 import {
   dateKeyOf,
@@ -30,7 +26,6 @@ import {
 } from "@/lib/dates";
 import type { MuslimEvent } from "@/lib/types";
 import type { EventsPayload } from "@/lib/events";
-import { Stagger, StaggerItem } from "@/components/motion-primitives";
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 
@@ -57,63 +52,66 @@ export function EventsView({ payload }: Props) {
 
   if (events.length === 0) {
     return (
-      <Card className="py-16 text-center">
-        <CardContent className="space-y-2">
-          <CalendarX2 className="mx-auto size-8 text-muted-foreground" />
-          <p className="font-medium">No events right now</p>
-          <p className="text-sm text-muted-foreground">
-            New posts from DukeGroups will show up here.
-          </p>
-        </CardContent>
-      </Card>
+      <div className="panel px-6 py-16 text-center">
+        <CalendarX2 className="mx-auto size-7 text-quiet" aria-hidden />
+        <p className="mt-4 text-[20px] font-medium tracking-[-0.02em]">No events right now</p>
+        <p className="mt-2 text-[15px] text-quiet">New posts from DukeGroups will show up here.</p>
+      </div>
     );
   }
 
   return (
-    <div className="space-y-4">
-      <div className="relative">
-        <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
-        <Input
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search events…"
-          className="h-11 rounded-full bg-card pl-10 pr-10 text-[15px] shadow-none"
-          aria-label="Search events"
-        />
-        {query && (
-          <button
-            type="button"
-            onClick={() => setQuery("")}
-            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground hover:bg-muted hover:text-foreground"
-            aria-label="Clear search"
-          >
-            <X className="size-4" />
-          </button>
-        )}
+    <Tabs defaultValue="list" className="gap-0">
+      <div className="pb-3">
+        <div className="flex flex-col gap-2.5 sm:flex-row">
+          <div className="relative flex-1">
+            <Search className="pointer-events-none absolute left-4 top-1/2 size-[18px] -translate-y-1/2 text-quiet" aria-hidden />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search events"
+              className="glass h-12 w-full rounded-full pl-11 pr-12 text-[16px] outline-none placeholder:text-quiet focus-visible:shadow-[var(--shadow-float),0_0_0_2px_var(--ink)] [&::-webkit-search-cancel-button]:hidden"
+              aria-label="Search events"
+              enterKeyHint="search"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery("")}
+                className="absolute right-1.5 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full text-quiet hover:bg-muted hover:text-ink"
+                aria-label="Clear search"
+              >
+                <X className="size-4" />
+              </button>
+            )}
+          </div>
+          <TabsList className="glass h-12! w-full shrink-0 rounded-full bg-transparent p-1 sm:w-auto">
+            <TabsTrigger
+              value="list"
+              className="h-10! flex-1 gap-2 rounded-full px-5 text-[14px] font-medium text-quiet data-active:bg-ink! data-active:text-ground! data-active:shadow-none dark:data-active:border-transparent"
+            >
+              Upcoming
+              {filteredUpcoming.length > 0 && <span className="tabular-nums opacity-60">{filteredUpcoming.length}</span>}
+            </TabsTrigger>
+            <TabsTrigger
+              value="calendar"
+              className="h-10! flex-1 rounded-full px-5 text-[14px] font-medium text-quiet data-active:bg-ink! data-active:text-ground! data-active:shadow-none dark:data-active:border-transparent"
+            >
+              Calendar
+            </TabsTrigger>
+          </TabsList>
+        </div>
       </div>
 
-      <Tabs defaultValue="list">
-        <TabsList className="mb-1 h-10 w-full sm:w-auto">
-          <TabsTrigger value="list" className="px-4">
-            Upcoming
-            {filteredUpcoming.length > 0 && (
-              <span className="text-[11px] opacity-60">{filteredUpcoming.length}</span>
-            )}
-          </TabsTrigger>
-          <TabsTrigger value="calendar" className="px-4">
-            Calendar
-          </TabsTrigger>
-        </TabsList>
+      <TabsContent value="list" className="mt-2">
+        <UpcomingList upcoming={filteredUpcoming} past={filteredPast} searching={!!q} asOf={asOf} />
+      </TabsContent>
 
-        <TabsContent value="list">
-          <UpcomingList upcoming={filteredUpcoming} past={filteredPast} searching={!!q} />
-        </TabsContent>
-
-        <TabsContent value="calendar">
-          <MonthCalendar events={filteredEvents} now={asOf} />
-        </TabsContent>
-      </Tabs>
-    </div>
+      <TabsContent value="calendar" className="mt-2">
+        <MonthCalendar events={filteredEvents} now={asOf} />
+      </TabsContent>
+    </Tabs>
   );
 }
 
@@ -121,10 +119,12 @@ function UpcomingList({
   upcoming,
   past,
   searching,
+  asOf,
 }: {
   upcoming: MuslimEvent[];
   past: MuslimEvent[];
   searching: boolean;
+  asOf: number;
 }) {
   const [showPast, setShowPast] = useState(false);
 
@@ -138,131 +138,131 @@ function UpcomingList({
   }, [upcoming]);
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-4 md:space-y-6">
       {grouped.length === 0 && (
-        <Card className="py-12 text-center">
-          <CardContent className="space-y-1.5">
-            <CalendarDays className="mx-auto size-7 text-muted-foreground" />
-            <p className="font-medium">
-              {searching ? "Nothing matched" : "Nothing scheduled right now"}
-            </p>
-            <p className="text-sm text-muted-foreground">
-              {searching
-                ? "Try a different search."
-                : "New events land here when groups post them."}
-            </p>
-          </CardContent>
-        </Card>
+        <div className="panel px-6 py-12 text-center">
+          <CalendarDays className="mx-auto size-7 text-quiet" aria-hidden />
+          <p className="mt-4 text-[18px] font-medium tracking-[-0.02em]">
+            {searching ? "Nothing matched" : "Nothing scheduled right now"}
+          </p>
+          <p className="mt-1.5 text-[15px] text-quiet">
+            {searching ? "Try a different search." : "New events land here when groups post them."}
+          </p>
+        </div>
       )}
 
       {grouped.map(([key, dayEvents]) => (
-        <section key={key}>
-          <h2 className="mb-3 flex items-baseline gap-2 text-sm font-semibold uppercase tracking-wider text-muted-foreground">
-            {etDayHeading(dayEvents[0].start)}
-            <span className="text-xs font-normal normal-case tracking-normal">
-              {etYear(dayEvents[0].start)}
-            </span>
-          </h2>
-          <Stagger className="space-y-3" staggerDelay={0.05}>
+        <section key={key} aria-label={etDayHeading(dayEvents[0].start)} className="panel overflow-hidden">
+          <div className="flex items-center gap-4 border-b border-line px-5 py-3 sm:px-6">
+            <DateLeaf iso={dayEvents[0].start} className="w-12 py-1.5" />
+            <div className="min-w-0 flex-1">
+              <h2 className="text-[17px] font-medium tracking-[-0.02em]">{etDayHeading(dayEvents[0].start)}</h2>
+              <p className="text-[13px] text-quiet tabular-nums">
+                {dayEvents.length} {dayEvents.length === 1 ? "event" : "events"}
+                {etYear(dayEvents[0].start) !== etYear(new Date(asOf).toISOString()) ? ` · ${etYear(dayEvents[0].start)}` : ""}
+              </p>
+            </div>
+          </div>
+          <ul className="divide-y divide-line">
             {dayEvents.map((e) => (
-              <StaggerItem key={e.id}>
+              <li key={e.id}>
                 <EventCard event={e} />
-              </StaggerItem>
+              </li>
             ))}
-          </Stagger>
+          </ul>
         </section>
       ))}
 
       {past.length > 0 && (
-        <div className="border-t pt-6">
+        <div className="pt-2">
           <button
             type="button"
             onClick={() => setShowPast((v) => !v)}
-            className="flex items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+            aria-expanded={showPast}
+            className="pill pill-soft text-[14px] text-quiet"
           >
             <ChevronDown
-              className={cn("size-4 transition-transform", showPast && "rotate-180")}
+              className={cn("size-4 transition-transform duration-300 ease-out-soft", showPast && "rotate-180")}
+              aria-hidden
             />
-            {showPast ? "Hide" : "Show"} {past.length} past event{past.length === 1 ? "" : "s"}
+            {showPast ? "Hide" : "Show"} {past.length} past {past.length === 1 ? "event" : "events"}
           </button>
-          <AnimatePresence initial={false}>
-            {showPast && (
-              <motion.div
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: "auto", opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                transition={{ duration: 0.3 }}
-                className="overflow-hidden"
-              >
-                <div className="space-y-3 pt-4 opacity-70">
-                  {past.map((e) => (
-                    <EventCard key={e.id} event={e} muted />
-                  ))}
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
+          {showPast && (
+            <ul className="panel rise mt-4 divide-y divide-line overflow-hidden opacity-80">
+              {past.map((e) => (
+                <li key={e.id}>
+                  <EventCard event={e} muted showDate />
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       )}
     </div>
   );
 }
 
-function EventCard({ event, muted = false }: { event: MuslimEvent; muted?: boolean }) {
+function EventCard({
+  event,
+  muted = false,
+  showDate = false,
+}: {
+  event: MuslimEvent;
+  muted?: boolean;
+  showDate?: boolean;
+}) {
   const [expanded, setExpanded] = useState(false);
   const hasLongDescription = event.description.length > 180;
 
   return (
-    <Card className="gap-3 overflow-hidden py-4 transition-shadow hover:shadow-md">
-      <CardContent className="space-y-2.5 px-4 sm:px-5">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-          <Badge variant="secondary" className="rounded-full font-semibold tabular-nums">
-            {etTime(event.start)} – {etTime(event.end)}
-          </Badge>
-          {event.location && (
-            <span className="flex min-w-0 items-center gap-1 text-xs text-muted-foreground">
-              <MapPin className="size-3.5 shrink-0" />
-              <span className="truncate">{event.location}</span>
-            </span>
+    <article id={eventAnchor(event.id)} className="scroll-mt-40 px-5 py-5 target:bg-brand-soft sm:px-6">
+      <p className="text-[14px] font-medium text-brand tabular-nums">
+        {showDate ? `${etDayHeading(event.start)} · ` : ""}
+        {etTime(event.start)} – {etTime(event.end)}
+      </p>
+      <h3 className="mt-1 text-[18px] font-medium leading-snug tracking-[-0.02em]">{event.title}</h3>
+      {event.location && (
+        <p className="mt-1.5 flex items-start gap-1.5 text-[14px] text-quiet">
+          <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden />
+          <span>{event.location}</span>
+        </p>
+      )}
+
+      {event.description && (
+        <div className="mt-3">
+          <p
+            className={cn(
+              "max-w-[68ch] whitespace-pre-line text-[15px] leading-relaxed text-quiet",
+              !expanded && hasLongDescription && "line-clamp-3"
+            )}
+          >
+            {event.description}
+          </p>
+          {hasLongDescription && (
+            <button
+              type="button"
+              onClick={() => setExpanded((v) => !v)}
+              aria-expanded={expanded}
+              className="mt-1 min-h-9 text-[14px] font-medium text-brand"
+            >
+              {expanded ? "Show less" : "Read more"}
+            </button>
           )}
         </div>
+      )}
 
-        <h3 className="text-[15px] font-semibold leading-snug tracking-tight sm:text-base">
-          {event.title}
-        </h3>
-
-        {event.description && (
-          <div>
-            <p
-              className={cn(
-                "whitespace-pre-line text-sm leading-relaxed text-muted-foreground",
-                !expanded && hasLongDescription && "line-clamp-3"
-              )}
-            >
-              {event.description}
-            </p>
-            {hasLongDescription && (
-              <button
-                type="button"
-                onClick={() => setExpanded((v) => !v)}
-                className="mt-1 text-xs font-medium text-primary hover:underline"
-              >
-                {expanded ? "Show less" : "Read more"}
-              </button>
-            )}
-          </div>
-        )}
-
-        {event.rsvpUrl && !muted && (
-          <Button asChild size="sm" className="rounded-full">
-            <a href={event.rsvpUrl} target="_blank" rel="noopener noreferrer">
-              RSVP
-              <ExternalLink className="size-3.5" />
-            </a>
-          </Button>
-        )}
-      </CardContent>
-    </Card>
+      {event.rsvpUrl && !muted && (
+        <a
+          href={event.rsvpUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="pill pill-ink mt-4 text-[14px]"
+        >
+          RSVP
+          <ArrowUpRight className="size-4" aria-hidden />
+        </a>
+      )}
+    </article>
   );
 }
 
@@ -289,12 +289,10 @@ function MonthCalendar({ events, now }: { events: MuslimEvent[]; now: number }) 
     const next = events.find((e) => new Date(e.end).getTime() >= now);
     return next ? etDateKey(next.start) : null;
   });
-  const [direction, setDirection] = useState(0);
 
   const cells = monthGrid(year, month);
 
   const navigate = (delta: number) => {
-    setDirection(delta);
     setSelectedDay(null);
     let m = month + delta;
     let y = year;
@@ -313,124 +311,94 @@ function MonthCalendar({ events, now }: { events: MuslimEvent[]; now: number }) 
   const selectedEvents = selectedDay ? eventsByDay.get(selectedDay) ?? [] : [];
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,26rem)_1fr] lg:items-start">
-      <Card className="py-4">
-        <CardContent className="px-4">
-          <div className="mb-3 flex items-center justify-between">
-            <p className="text-sm font-semibold">{monthLabel(year, month)}</p>
-            <div className="flex gap-1">
-              <Button
-                variant="ghost"
-                size="icon"
-                className="size-8"
-                onClick={() => navigate(-1)}
-                aria-label="Previous month"
-              >
-                <ChevronLeft className="size-4" />
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="size-8"
-                onClick={() => navigate(1)}
-                aria-label="Next month"
-              >
-                <ChevronRight className="size-4" />
-              </Button>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-7 text-center text-[11px] font-medium text-muted-foreground">
-            {WEEKDAYS.map((d) => (
-              <span key={d} className="py-1">
-                {d}
-              </span>
-            ))}
-          </div>
-
-          <AnimatePresence mode="popLayout" initial={false}>
-            <motion.div
-              key={`${year}-${month}`}
-              initial={{ opacity: 0, x: direction * 24 }}
-              animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: direction * -24 }}
-              transition={{ duration: 0.22 }}
-              className="grid grid-cols-7 gap-y-1"
+    <div className="grid grid-cols-1 gap-4 md:gap-6 lg:grid-cols-[minmax(0,26rem)_1fr] lg:items-start">
+      <div className="panel p-4 sm:p-5">
+        <div className="mb-3 flex items-center justify-between">
+          <p className="pl-1 text-[17px] font-medium tracking-[-0.02em]">{monthLabel(year, month)}</p>
+          <div className="flex gap-1">
+            <button
+              type="button"
+              className="flex size-10 items-center justify-center rounded-full text-quiet hover:bg-muted hover:text-ink"
+              onClick={() => navigate(-1)}
+              aria-label="Previous month"
             >
-              {cells.map((day, i) => {
-                if (day === null) return <span key={`empty-${i}`} />;
-                const key = dateKeyOf(year, month, day);
-                const dayEvents = eventsByDay.get(key);
-                const isToday = key === todayKey;
-                const isSelected = key === selectedDay;
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    disabled={!dayEvents}
-                    onClick={() => setSelectedDay(isSelected ? null : key)}
-                    className={cn(
-                      "relative mx-auto flex size-9 flex-col items-center justify-center rounded-full text-sm tabular-nums transition-colors",
-                      dayEvents && "font-semibold hover:bg-accent",
-                      isSelected && "bg-primary text-primary-foreground hover:bg-primary",
-                      !dayEvents && "text-muted-foreground/60",
-                      isToday && !isSelected && "ring-1 ring-primary/50"
-                    )}
-                  >
-                    {day}
-                    {dayEvents && (
-                      <span className="absolute bottom-1 flex gap-0.5">
-                        {dayEvents.slice(0, 3).map((_, j) => (
-                          <span
-                            key={j}
-                            className={cn(
-                              "size-1 rounded-full",
-                              isSelected ? "bg-primary-foreground" : "bg-primary"
-                            )}
-                          />
-                        ))}
-                      </span>
-                    )}
-                  </button>
-                );
-              })}
-            </motion.div>
-          </AnimatePresence>
-        </CardContent>
-      </Card>
+              <ChevronLeft className="size-5" />
+            </button>
+            <button
+              type="button"
+              className="flex size-10 items-center justify-center rounded-full text-quiet hover:bg-muted hover:text-ink"
+              onClick={() => navigate(1)}
+              aria-label="Next month"
+            >
+              <ChevronRight className="size-5" />
+            </button>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-7 text-center text-[12px] font-medium text-quiet">
+          {WEEKDAYS.map((d) => (
+            <span key={d} className="py-1.5">
+              {d}
+            </span>
+          ))}
+        </div>
+
+        <div key={`${year}-${month}`} className="rise grid grid-cols-7 gap-y-1">
+          {cells.map((day, i) => {
+            if (day === null) return <span key={`empty-${i}`} />;
+            const key = dateKeyOf(year, month, day);
+            const dayEvents = eventsByDay.get(key);
+            const isToday = key === todayKey;
+            const isSelected = key === selectedDay;
+            return (
+              <button
+                key={key}
+                type="button"
+                disabled={!dayEvents}
+                onClick={() => setSelectedDay(isSelected ? null : key)}
+                aria-pressed={isSelected}
+                aria-label={`${monthLabel(year, month).split(" ")[0]} ${day}${dayEvents ? `, ${dayEvents.length} ${dayEvents.length === 1 ? "event" : "events"}` : ""}`}
+                className={cn(
+                  "relative mx-auto flex size-11 flex-col items-center justify-center rounded-full text-[15px] tabular-nums transition-colors",
+                  dayEvents && "font-medium hover:bg-muted",
+                  isSelected && "bg-ink text-ground hover:bg-ink",
+                  !dayEvents && "text-quiet/60",
+                  isToday && !isSelected && "ring-1 ring-inset ring-ink/40"
+                )}
+              >
+                {day}
+                {dayEvents && (
+                  <span className="absolute bottom-1.5 flex gap-0.5">
+                    {dayEvents.slice(0, 3).map((_, j) => (
+                      <span key={j} className={cn("size-1 rounded-full", isSelected ? "bg-ground" : "bg-brand")} />
+                    ))}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
 
       <div className="min-h-40">
-        <AnimatePresence mode="wait">
-          {selectedDay ? (
-            <motion.div
-              key={selectedDay}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ duration: 0.2 }}
-              className="space-y-3"
-            >
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">
-                {selectedEvents[0]
-                  ? etDayHeading(selectedEvents[0].start)
-                  : selectedDay}
-              </h2>
+        {selectedDay ? (
+          <div key={selectedDay} className="panel rise overflow-hidden">
+            <h2 className="border-b border-line px-5 py-4 text-[17px] font-medium tracking-[-0.02em] sm:px-6">
+              {selectedEvents[0] ? etDayHeading(selectedEvents[0].start) : selectedDay}
+            </h2>
+            <ul className="divide-y divide-line">
               {selectedEvents.map((e) => (
-                <EventCard key={e.id} event={e} />
+                <li key={e.id}>
+                  <EventCard event={e} />
+                </li>
               ))}
-            </motion.div>
-          ) : (
-            <motion.div
-              key="hint"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              className="flex h-full min-h-40 items-center justify-center rounded-xl border border-dashed text-sm text-muted-foreground"
-            >
-              Select a highlighted day to see its events
-            </motion.div>
-          )}
-        </AnimatePresence>
+            </ul>
+          </div>
+        ) : (
+          <div className="flex h-full min-h-40 items-center justify-center rounded-[28px] border border-dashed border-line px-6 text-center text-[15px] text-quiet">
+            Pick a highlighted day to see its events
+          </div>
+        )}
       </div>
     </div>
   );

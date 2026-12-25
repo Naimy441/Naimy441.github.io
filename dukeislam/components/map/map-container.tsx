@@ -383,12 +383,12 @@ export function MapContainer({ venues, nutrition }: Props) {
       const vIds = parseVenueIds(props.venueIds);
       const venueCount = vIds.length;
       const halalTag = props.hasHalal
-        ? '<span class="inline-flex items-center rounded bg-emerald-600 px-1 py-0.2 text-[9px] font-bold text-white uppercase tracking-wider">HALAL</span>'
+        ? '<span class="inline-flex items-center rounded-full bg-[#1f9d63] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>'
         : "";
 
       const html = `
         <div class="px-2.5 py-1.5 text-xs">
-          <div class="flex items-center gap-1.5 font-bold text-foreground">
+          <div class="flex items-center gap-1.5 font-medium text-foreground">
             <span>${props.shortName || props.name}</span>
             ${halalTag}
           </div>
@@ -509,13 +509,11 @@ export function MapContainer({ venues, nutrition }: Props) {
         el.className = "cursor-pointer select-none";
 
         el.innerHTML = `
-          <div class="flex items-center gap-1.5 rounded-full border-2 ${
-            cluster.isFocus
-              ? "border-[#c82d30] bg-[#001A57] text-white shadow-xl"
-              : "border-primary/40 bg-[#1D3557] text-white shadow-md"
-          } px-3 py-1.5 text-xs font-semibold hover:border-white transition-colors duration-150">
+          <div class="flex items-center gap-2 rounded-full bg-[#0e1016] py-1.5 pl-3.5 pr-1.5 text-[13px] font-medium tracking-[-0.01em] text-white shadow-[0_0_0_1px_#ffffff26,0_8px_24px_-8px_#0e101699] ${
+            cluster.isFocus ? "ring-2 ring-[#5ba0fe]" : ""
+          }">
             <span>${cluster.name}</span>
-            <span class="rounded bg-emerald-600 px-1.5 py-0.2 text-[10px] font-bold text-white uppercase tracking-wider">
+            <span class="rounded-full bg-[#1f9d63] px-2 py-0.5 text-[11px] font-medium text-white">
               ${cluster.halalCount > 0 ? `${cluster.halalCount} Halal` : `${cluster.totalCount} Spots`}
             </span>
           </div>
@@ -553,18 +551,16 @@ export function MapContainer({ venues, nutrition }: Props) {
         : `<span class="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-white/15">${getVenueIconSvg(venue)}</span>`;
 
       const badgeStyle = isHalal
-        ? "border-emerald-600/80 bg-[#001A57] text-white shadow-md hover:border-emerald-400 hover:shadow-lg"
-        : "border-border/80 bg-[#1D3557] text-white shadow-sm hover:border-white";
+        ? "bg-[#0e1016] text-white shadow-[0_0_0_1px_#ffffff26,0_8px_20px_-8px_#0e101699]"
+        : "bg-[#3a3d4a] text-white shadow-[0_0_0_1px_#ffffff1f,0_6px_16px_-8px_#0e101680]";
 
       el.innerHTML = `
-        <div class="flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition-colors duration-150 ${badgeStyle}">
+        <div class="flex items-center gap-1.5 rounded-full py-1 pl-1 pr-2 text-[12px] font-medium tracking-[-0.01em] ${badgeStyle}">
           ${iconHtml}
           <span class="max-w-[130px] truncate leading-tight">${venue.name}</span>
           ${
             isHalal
-              ? `<span class="shrink-0 rounded bg-emerald-600 px-1 py-0.2 font-mono text-[9px] font-bold tracking-wider text-white uppercase">
-                  HALAL
-                 </span>`
+              ? `<span class="shrink-0 rounded-full bg-[#1f9d63] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>`
               : ""
           }
         </div>
@@ -746,28 +742,29 @@ export function MapContainer({ venues, nutrition }: Props) {
   }, [orientationMode]);
 
   return (
-    <div className="relative h-[calc(100dvh-3.5rem)] w-full overflow-hidden bg-[#EAE8E3]">
+    <div className="relative h-[calc(100dvh-var(--header-h))] w-full overflow-hidden bg-[#EAE8E3]">
       {/* Map Container Element */}
       <div ref={mapContainerRef} className="h-full w-full outline-hidden" />
 
       {/* Top Floating Controls & Filter Bar (Clean, unblurred, minimal) */}
-      <div className="pointer-events-none absolute inset-x-0 top-3 z-20 flex flex-col items-center gap-2 px-3 sm:px-6">
+      <div className="pointer-events-none absolute inset-x-0 top-2 z-20 flex flex-col items-center gap-2 px-3 sm:px-6">
         {/* Search & Main Switchers Card */}
-        <div className="pointer-events-auto flex w-full max-w-2xl flex-col gap-2 rounded-2xl border border-border/70 bg-background/95 p-2 shadow-lg sm:flex-row sm:items-center sm:gap-3 sm:p-2.5">
+        <div className="glass pointer-events-auto flex w-full max-w-2xl flex-col gap-1.5 rounded-[26px] p-1.5 sm:flex-row sm:items-center sm:gap-2 sm:rounded-full">
           {/* Search Box */}
           <div className="relative flex-1">
-            <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+            <Search className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-quiet" aria-hidden />
             <Input
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search halal dishes, spots, or buildings…"
-              className="h-9.5 rounded-xl bg-card pl-9 pr-8 text-xs sm:text-sm shadow-none border-border/70"
+              placeholder="Search dishes, spots or buildings"
+              aria-label="Search the dining map"
+              className="h-11 rounded-full border-0 bg-surface pl-10 pr-10 text-[16px] shadow-[inset_0_0_0_1px_var(--line)] md:text-[15px]"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery("")}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground hover:bg-muted"
+                className="absolute right-1 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full text-quiet hover:bg-muted"
                 aria-label="Clear search"
               >
                 <X className="size-3.5" />
@@ -776,21 +773,21 @@ export function MapContainer({ venues, nutrition }: Props) {
           </div>
 
           {/* Campus Quick Switcher Pills */}
-          <div className="flex shrink-0 items-center justify-between gap-1 border-t border-border/40 pt-1.5 sm:border-t-0 sm:pt-0">
-            <div className="flex items-center gap-1 rounded-xl bg-muted/60 p-1">
+          <div className="flex shrink-0 items-center justify-between gap-1">
+            <div className="grid w-full grid-cols-3 items-center gap-0.5 sm:flex sm:w-auto">
               {(["West", "East", "All"] as const).map((campus) => (
                 <button
                   key={campus}
                   type="button"
                   onClick={() => handleCampusSwitch(campus)}
                   className={cn(
-                    "rounded-lg px-2.5 py-1 text-xs font-semibold transition-all active:scale-95",
+                    "h-10 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
                     selectedCampus === campus
-                      ? "bg-primary text-primary-foreground shadow-xs"
-                      : "text-muted-foreground hover:text-foreground"
+                      ? "bg-ink text-ground"
+                      : "text-quiet hover:text-ink"
                   )}
                 >
-                  {campus === "All" ? "All Campus" : `${campus} Campus`}
+                  {campus === "All" ? "All" : campus}
                 </button>
               ))}
             </div>
@@ -803,10 +800,10 @@ export function MapContainer({ venues, nutrition }: Props) {
             type="button"
             onClick={() => setHalalOnly((v) => !v)}
             className={cn(
-              "flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold shadow-xs transition-all active:scale-95",
+              "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               halalOnly
-                ? "border-emerald-600 bg-emerald-600 text-white"
-                : "border-border/80 bg-background/95 text-muted-foreground hover:border-foreground/30 hover:text-foreground"
+                ? "bg-open text-white dark:text-[#08080f]"
+                : "glass text-quiet hover:text-ink"
             )}
           >
             <ShieldCheck className="size-3.5" />
@@ -814,7 +811,7 @@ export function MapContainer({ venues, nutrition }: Props) {
             <span
               className={cn(
                 "rounded-full px-1.5 py-0.2 text-[10px] font-bold",
-                halalOnly ? "bg-emerald-700 text-white" : "bg-muted text-muted-foreground"
+                halalOnly ? "bg-black/20 text-inherit" : "bg-muted text-quiet"
               )}
             >
               {halalCount}
@@ -825,23 +822,23 @@ export function MapContainer({ venues, nutrition }: Props) {
             type="button"
             onClick={() => setOpenOnly((v) => !v)}
             className={cn(
-              "flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold shadow-xs transition-all active:scale-95",
+              "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               openOnly
-                ? "border-primary bg-primary text-primary-foreground"
-                : "border-border/80 bg-background/95 text-muted-foreground hover:border-foreground/30 hover:text-foreground"
+                ? "bg-ink text-ground"
+                : "glass text-quiet hover:text-ink"
             )}
           >
             <span
               className={cn(
                 "size-1.5 rounded-full",
-                openOnly ? "bg-white" : "bg-emerald-500"
+                openOnly ? "bg-open" : "bg-open"
               )}
             />
             <span>Open Now</span>
             <span
               className={cn(
                 "rounded-full px-1.5 py-0.2 text-[10px] font-bold",
-                openOnly ? "bg-primary-foreground/20 text-white" : "bg-muted text-muted-foreground"
+                openOnly ? "bg-ground/20 text-inherit" : "bg-muted text-quiet"
               )}
             >
               {openCount}
@@ -861,9 +858,9 @@ export function MapContainer({ venues, nutrition }: Props) {
                 duration: 800,
               });
             }}
-            className="flex shrink-0 items-center gap-1 rounded-full border border-border/80 bg-background/95 px-3 py-1.5 text-xs font-medium text-foreground shadow-xs hover:bg-accent active:scale-95"
+            className="glass flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium text-ink active:scale-95"
           >
-            <MapPin className="size-3 text-[#001A57] dark:text-blue-400" />
+            <MapPin className="size-3.5 text-brand" />
             <span>Brodhead Center Stalls</span>
           </button>
 
@@ -872,14 +869,14 @@ export function MapContainer({ venues, nutrition }: Props) {
             type="button"
             onClick={() => handleSetOrientation("aligned")}
             className={cn(
-              "flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium shadow-xs transition-all active:scale-95",
+              "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               orientationMode === "aligned"
-                ? "border-[#001A57] bg-[#001A57] text-white shadow-sm font-semibold"
-                : "border-border/80 bg-background/95 text-foreground hover:bg-accent"
+                ? "bg-ink text-ground"
+                : "glass text-ink"
             )}
             title="Align map to campus grid: text and buildings are horizontal to your view"
           >
-            <Compass className={cn("size-3.5 transition-transform duration-300", orientationMode === "aligned" ? "text-amber-300 rotate-45" : "text-primary")} />
+            <Compass className={cn("size-3.5 transition-transform duration-300", orientationMode === "aligned" ? "rotate-45" : "text-brand")} />
             <span>{orientationMode === "aligned" ? "Campus: Level" : "Align Campus"}</span>
           </button>
 
@@ -888,19 +885,19 @@ export function MapContainer({ venues, nutrition }: Props) {
             type="button"
             onClick={() => handleSetOrientation("chapel-north")}
             className={cn(
-              "flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium shadow-xs transition-all active:scale-95",
+              "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               orientationMode === "chapel-north"
-                ? "border-[#001A57] bg-[#001A57] text-white shadow-sm font-semibold"
-                : "border-border/80 bg-background/95 text-foreground hover:bg-accent"
+                ? "bg-ink text-ground"
+                : "glass text-ink"
             )}
             title="Orient map with Duke Chapel entrance at the top (North) looking down Abele Quad"
           >
-            <Navigation className={cn("size-3.5 transition-transform duration-300", orientationMode === "chapel-north" ? "-rotate-90 text-amber-300" : "text-primary")} />
+            <Navigation className={cn("size-3.5 transition-transform duration-300", orientationMode === "chapel-north" ? "-rotate-90" : "text-brand")} />
             <span>{orientationMode === "chapel-north" ? "Chapel: North" : "Chapel North"}</span>
           </button>
 
           {/* Results count pill */}
-          <span className="ml-auto shrink-0 text-[11px] font-medium text-muted-foreground bg-background/85 px-2.5 py-1 rounded-full border border-border/50">
+          <span className="glass ml-auto flex h-10 shrink-0 items-center rounded-full px-3.5 text-[12px] font-medium text-quiet tabular-nums">
             {filteredVenues.length} {filteredVenues.length === 1 ? "spot" : "spots"} found
           </span>
         </div>
@@ -908,15 +905,15 @@ export function MapContainer({ venues, nutrition }: Props) {
 
       {/* Location Status Toast Message */}
       {locationToast && (
-        <div className="pointer-events-none absolute bottom-20 inset-x-0 z-30 flex justify-center px-4 animate-in fade-in slide-in-from-bottom-2 duration-300">
-          <div className="pointer-events-auto rounded-xl border border-primary/20 bg-background/95 px-4 py-2 text-xs font-medium shadow-lg text-foreground">
+        <div className="pointer-events-none absolute bottom-[calc(var(--nav-h)+24px)] inset-x-0 z-30 flex justify-center px-4 animate-in fade-in slide-in-from-bottom-2 duration-300">
+          <div className="glass pointer-events-auto rounded-full px-4 py-2.5 text-[13px] font-medium text-ink">
             {locationToast}
           </div>
         </div>
       )}
 
       {/* Floating Map Actions (Bottom-Right) */}
-      <div className="pointer-events-none absolute bottom-6 right-4 z-20 flex flex-col gap-2">
+      <div className="pointer-events-none absolute bottom-[calc(var(--nav-h)+16px)] right-3 z-20 flex flex-col gap-2 md:bottom-6 md:right-4">
         {/* Locate Me Button */}
         <Button
           type="button"
@@ -924,10 +921,10 @@ export function MapContainer({ venues, nutrition }: Props) {
           variant="secondary"
           onClick={handleLocateMe}
           disabled={locating}
-          className="pointer-events-auto size-11 rounded-2xl border border-border/70 bg-background/95 shadow-lg hover:bg-accent active:scale-95"
+          className="glass pointer-events-auto size-11 rounded-full border-0 hover:bg-glass active:scale-95"
           aria-label="Locate me on campus"
         >
-          <Crosshair className={cn("size-5 text-primary", locating && "animate-spin")} />
+          <Crosshair className={cn("size-5 text-brand", locating && "animate-spin")} />
         </Button>
 
         {/* Cycle Campus Alignment (Aligned -> Chapel North -> Standard) */}
@@ -945,10 +942,10 @@ export function MapContainer({ venues, nutrition }: Props) {
             }
           }}
           className={cn(
-            "pointer-events-auto size-11 rounded-2xl border shadow-lg active:scale-95 transition-all",
+            "pointer-events-auto size-11 rounded-full border-0 active:scale-95 transition-all",
             orientationMode !== "standard"
-              ? "border-[#001A57] bg-[#001A57] text-white hover:bg-[#001A57]/90"
-              : "border-border/70 bg-background/95 text-foreground hover:bg-accent"
+              ? "bg-ink text-ground hover:bg-ink/90"
+              : "glass text-ink hover:bg-glass"
           )}
           aria-label="Toggle Campus Orientation"
           title={
@@ -963,10 +960,10 @@ export function MapContainer({ venues, nutrition }: Props) {
             className={cn(
               "size-5 transition-transform duration-300",
               orientationMode === "aligned"
-                ? "rotate-45 text-amber-300"
+                ? "rotate-45"
                 : orientationMode === "chapel-north"
-                ? "-rotate-90 text-amber-300"
-                : "text-primary"
+                ? "-rotate-90"
+                : "text-brand"
             )}
           />
         </Button>
@@ -985,27 +982,27 @@ export function MapContainer({ venues, nutrition }: Props) {
               duration: 800,
             });
           }}
-          className="pointer-events-auto size-11 rounded-2xl border border-border/70 bg-background/95 shadow-lg hover:bg-accent active:scale-95"
+          className="glass pointer-events-auto size-11 rounded-full border-0 hover:bg-glass active:scale-95"
           aria-label="Recenter campus"
         >
-          <Compass className="size-5 text-foreground" />
+          <Compass className="size-5 text-ink" />
         </Button>
 
         {/* Zoom Controls */}
-        <div className="pointer-events-auto flex flex-col overflow-hidden rounded-2xl border border-border/70 bg-background/95 shadow-lg">
+        <div className="glass pointer-events-auto flex flex-col overflow-hidden rounded-full">
           <button
             type="button"
             onClick={() => mapRef.current?.zoomIn()}
-            className="flex size-11 items-center justify-center text-foreground hover:bg-accent active:bg-muted"
+            className="flex size-11 items-center justify-center text-ink active:bg-muted"
             aria-label="Zoom in"
           >
             <ZoomIn className="size-4.5" />
           </button>
-          <div className="h-px bg-border/60" />
+          <div className="mx-auto h-px w-6 bg-line" />
           <button
             type="button"
             onClick={() => mapRef.current?.zoomOut()}
-            className="flex size-11 items-center justify-center text-foreground hover:bg-accent active:bg-muted"
+            className="flex size-11 items-center justify-center text-ink active:bg-muted"
             aria-label="Zoom out"
           >
             <ZoomOut className="size-4.5" />
@@ -1014,18 +1011,18 @@ export function MapContainer({ venues, nutrition }: Props) {
       </div>
 
       {/* Floating Legend Pill (Bottom-Left) */}
-      <div className="pointer-events-none absolute bottom-6 left-4 z-20 hidden sm:flex items-center gap-2 rounded-xl border border-border/60 bg-background/90 px-3 py-1.5 text-[11px] font-medium shadow-md text-foreground">
+      <div className="glass pointer-events-none absolute bottom-6 left-4 z-20 hidden md:flex items-center gap-2.5 rounded-full px-4 py-2 text-[12px] font-medium text-ink">
         <span className="flex items-center gap-1">
-          <span className="rounded bg-emerald-600 px-1 py-0.2 font-mono text-[9px] font-bold text-white uppercase">HALAL</span>
-          <span>Verified Options</span>
+          <span className="rounded-full bg-[#1f9d63] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>
+          <span>Verified options</span>
         </span>
-        <span className="text-border">|</span>
+        <span className="text-line">|</span>
         <span className="flex items-center gap-1.5">
           <span className="size-2.5 rounded-sm bg-[#001A57] border border-[#c82d30]"></span>
           <span>Brodhead Center</span>
         </span>
-        <span className="text-border">|</span>
-        <span className="text-muted-foreground">Tap building or pin for menu</span>
+        <span className="text-line">|</span>
+        <span className="text-quiet">Tap a building or pin for its menu</span>
       </div>
 
       {/* Bottom Sheet / Drawer for Selected Venue */}

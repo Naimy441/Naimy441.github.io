@@ -3,40 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <title>Islam @ Duke</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#08080f" media="(prefers-color-scheme: dark)">
   <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      height: 100%;
+    :root {
+      --ink: #0e1016; --quiet: #565a65; --ground: #f4f5f7; --surface: #ffffff; --line: #dde0e6;
+      color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #f3f3f8; --quiet: #a3a6b6; --ground: #08080f; --surface: #12131c; --line: #262838; }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100dvh;
       display: flex;
-      align-items: center;
-      justify-content: center;
       flex-direction: column;
-      font-family: sans-serif;
-      background-color: #f9f9f9;
+      justify-content: center;
+      padding: max(32px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
+      background: var(--ground);
+      color: var(--ink);
+      font: 400 17px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
+    main { width: 100%; max-width: 520px; margin: 0 auto; }
+    h1 { margin: 0; font-size: clamp(48px, 13vw, 76px); font-weight: 500; letter-spacing: -0.045em; line-height: 1; }
+    p { margin: 16px 0 36px; color: var(--quiet); }
+    .rule { height: 3px; width: 72px; margin-bottom: 28px; border-radius: 3px; background: linear-gradient(90deg, #005466, #0d2e85, #5c2485, #bd2b5c); }
+    nav { display: grid; gap: 10px; }
     button {
-      padding: 12px 24px;
-      margin: 10px;
-      font-size: 16px;
-      border: none;
-      border-radius: 6px;
-      background-color: #00539B; /* Duke Blue */
-      color: white;
-      cursor: pointer;
-      transition: background-color 0.3s ease;
+      display: flex; align-items: center; justify-content: space-between;
+      width: 100%; min-height: 60px; padding: 0 24px;
+      border: 0; border-radius: 999px; cursor: pointer;
+      font: 500 17px/1 inherit; font-family: inherit; letter-spacing: -0.01em;
+      transition: transform .35s cubic-bezier(.2, 1.6, .4, 1);
     }
-    button:hover {
-      background-color: #003f7d;
-    }
+    button:active { transform: scale(.97); transition-duration: .1s; }
+    @media (hover: hover) { button:hover { transform: scale(1.02); } }
+    .ink { background: var(--ink); color: var(--ground); }
+    .soft { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+    button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    footer { margin-top: 36px; font-size: 14px; color: var(--quiet); }
+    footer a { color: inherit; }
+    @media (prefers-reduced-motion: reduce) { button { transition: none; } }
   </style>
 </head>
 <body>
-
-  <h1>Islam @ Duke</h1>
-  <button onclick="redirectToPDF('outputs/halal_menus.pdf')">View Halal Menus</button>
-  <button onclick="redirectToPDF('outputs/muslim_calendar.pdf')">View Muslim Events</button>
+  <main>
+    <div class="rule" aria-hidden="true"></div>
+    <h1>Islam @ Duke</h1>
+    <p>Today's halal menus and Muslim Life events, as PDFs.</p>
+    <nav aria-label="Downloads">
+      <button class="ink" onclick="redirectToPDF('outputs/halal_menus.pdf')">View Halal Menus <span aria-hidden="true">→</span></button>
+      <button class="soft" onclick="redirectToPDF('outputs/muslim_calendar.pdf')">View Muslim Events <span aria-hidden="true">→</span></button>
+    </nav>
+    <footer>Live menus, prayer times and a dining map are at <a href="https://dukeislam.org">dukeislam.org</a>.</footer>
+  </main>
 
   <script>
     function redirectToPDF(filename) {
@@ -44,6 +67,5 @@
       window.location.href = `${filename}?v=${timestamp}`;
     }
   </script>
-
 </body>
 </html>

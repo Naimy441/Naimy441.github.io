@@ -20,11 +20,11 @@ export default async function EventsPage() {
   const payload = await getEventsPayload();
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-10">
+    <div className="mx-auto max-w-6xl px-4 sm:px-6">
       <PageHeader
-        title="What's"
-        accent="happening"
-        description="Muslim Life events from CML, MSA, and other campus groups."
+        eyebrow="Live from DukeGroups"
+        title="Events"
+        description="Muslim Life events from CML, MSA and other campus groups."
       />
       <EventsView payload={payload} />
     </div>

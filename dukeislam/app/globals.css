@@ -3,14 +3,28 @@
 @import "shadcn/tailwind.css";
 @import "maplibre-gl/dist/maplibre-gl.css";
 
-@custom-variant dark (&:is(.dark *));
+/* Follows the device: light by day, dark at night. */
+@custom-variant dark (@media (prefers-color-scheme: dark));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-heading: var(--font-sans);
+  --font-arabic: var(--font-naskh);
+  --color-ink: var(--ink);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-quiet: var(--quiet);
+  --color-ground: var(--ground);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-glass: var(--glass);
+  --color-open: var(--open);
+  --color-open-soft: var(--open-soft);
+  --ease-out-soft: cubic-bezier(.2, .9, .2, 1);
+  --ease-spring: cubic-bezier(.2, 1.6, .4, 1);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -49,95 +63,189 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/*
+ * One paper, two lights. Every colour below is mixed from a small set of
+ * inks, the way the qardhasan site mixes day and night from one number.
+ */
 :root {
-  /* Duke Blue (#012169) primary with a cool, airy neutral palette */
-  --background: oklch(0.988 0.003 264);
-  --foreground: oklch(0.2 0.03 264);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2 0.03 264);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2 0.03 264);
-  --primary: oklch(0.3 0.13 264);
-  --primary-foreground: oklch(0.985 0.005 264);
-  --secondary: oklch(0.955 0.012 264);
-  --secondary-foreground: oklch(0.3 0.13 264);
-  --muted: oklch(0.955 0.008 264);
-  --muted-foreground: oklch(0.5 0.03 264);
-  --accent: oklch(0.94 0.02 264);
-  --accent-foreground: oklch(0.3 0.13 264);
+  --ink: #0e1016;
+  --quiet: #565a65;
+  --ground: #f4f5f7;
+  --surface: #ffffff;
+  --line: #dde0e6;
+  --glass: #ffffffd9;
+  --brand: #0b2d8f;
+  --brand-soft: #e6ebfa;
+  --open: #0c7a4b;
+  --open-soft: #e3f4ea;
+  --signature: linear-gradient(90deg, #005466, #0d2e85, #5c2485, #bd2b5c);
+  --shadow-float: 0 1px 0 #ffffff inset, 0 0 0 1px #0e10160d, 0 10px 30px -12px #0e101626;
+  --shadow-panel: 0 0 0 1px #0e10160f, 0 1px 2px #0e10160a, 0 12px 32px -20px #0e101633;
+  --nav-h: calc(76px + env(safe-area-inset-bottom));
+  --header-h: 64px;
+
+  --background: var(--ground);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary: var(--brand);
+  --primary-foreground: #ffffff;
+  --secondary: #eceef2;
+  --secondary-foreground: var(--ink);
+  --muted: #eceef2;
+  --muted-foreground: var(--quiet);
+  --accent: color-mix(in oklab, var(--ink) 6%, var(--surface));
+  --accent-foreground: var(--ink);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.915 0.012 264);
-  --input: oklch(0.915 0.012 264);
-  --ring: oklch(0.55 0.13 264);
-  --chart-1: oklch(0.3 0.13 264);
-  --chart-2: oklch(0.55 0.13 264);
-  --chart-3: oklch(0.7 0.1 264);
-  --chart-4: oklch(0.62 0.15 160);
-  --chart-5: oklch(0.8 0.05 264);
-  --radius: 0.75rem;
-  --sidebar: oklch(0.985 0.005 264);
-  --sidebar-foreground: oklch(0.2 0.03 264);
-  --sidebar-primary: oklch(0.3 0.13 264);
-  --sidebar-primary-foreground: oklch(0.985 0.005 264);
-  --sidebar-accent: oklch(0.94 0.02 264);
-  --sidebar-accent-foreground: oklch(0.3 0.13 264);
-  --sidebar-border: oklch(0.915 0.012 264);
-  --sidebar-ring: oklch(0.55 0.13 264);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--brand);
+  --chart-1: var(--brand);
+  --chart-2: #5c2485;
+  --chart-3: #005466;
+  --chart-4: var(--open);
+  --chart-5: #bd2b5c;
+  --radius: 1rem;
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--brand);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--muted);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--brand);
+  color-scheme: light;
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+@media (min-width: 768px) {
+  :root { --nav-h: 0px; --header-h: 72px; }
 }
 
-@theme inline {
-  --font-serif: var(--font-instrument-serif);
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f3f3f8;
+    --quiet: #a3a6b6;
+    --ground: #08080f;
+    --surface: #12131c;
+    --line: #262838;
+    --glass: #171824d9;
+    --brand: #8fb3ff;
+    --brand-soft: #18203d;
+    --open: #4fd18b;
+    --open-soft: #0f2a1d;
+    --shadow-float: 0 1px 0 #ffffff12 inset, 0 0 0 1px #ffffff14, 0 10px 30px -12px #000000aa;
+    --shadow-panel: 0 0 0 1px #ffffff12, 0 12px 32px -20px #000000cc;
+    --primary-foreground: #08080f;
+    --secondary: #1b1c28;
+    --muted: #1b1c28;
+    --destructive: oklch(0.704 0.191 22.216);
+    --sidebar-primary-foreground: #08080f;
+    color-scheme: dark;
+  }
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + 72px);
+  }
   body {
     @apply bg-background text-foreground;
+    font-size: 16px;
+    line-height: 1.5;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
   }
-  html {
-    @apply font-sans scroll-smooth;
-    -webkit-tap-highlight-color: transparent;
-  }
+  ::selection { background: #bd2b5c; color: #fff; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
 }
 
-@layer utilities {
-  .font-display {
-    font-family: var(--font-instrument-serif), Georgia, serif;
+@layer components {
+  /* Frosted pill, as on the reference header. */
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(18px) saturate(1.6);
+    -webkit-backdrop-filter: blur(18px) saturate(1.6);
+    box-shadow: var(--shadow-float);
+  }
+  .glass-strong {
+    background: color-mix(in oklab, var(--surface) 92%, transparent);
+  }
+  .panel {
+    background: var(--surface);
+    border-radius: 28px;
+    box-shadow: var(--shadow-panel);
+  }
+  .display {
+    font-weight: 500;
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+  }
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: var(--quiet);
+  }
+  /* Ink pill that leans in on hover and gives on press. */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    transition: transform 0.35s var(--ease-spring), background-color 0.2s, color 0.2s, box-shadow 0.2s;
+  }
+  .pill:active { transform: scale(0.97); transition-duration: 0.1s; }
+  @media (hover: hover) { .pill:hover { transform: scale(1.03); } }
+  .pill-ink { background: var(--ink); color: var(--ground); }
+  .pill-soft { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+  .signature { background: var(--signature); }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .tap-row {
+    transition: background-color 0.15s;
+  }
+  @media (hover: hover) { .tap-row:hover { background: color-mix(in oklab, var(--ink) 4%, transparent); } }
+  .tap-row:active { background: color-mix(in oklab, var(--ink) 7%, transparent); }
+}
+
+/* Content rises in once, without JavaScript. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.6s var(--ease-out-soft) both; }
+.rise-1 { animation-delay: 0.06s; }
+.rise-2 { animation-delay: 0.12s; }
+.rise-3 { animation-delay: 0.18s; }
+
+@keyframes breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.breathe { animation: breathe 2.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

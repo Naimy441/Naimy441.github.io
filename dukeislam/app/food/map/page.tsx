@@ -29,7 +29,8 @@ export default async function CampusMapPage() {
   const enrichedVenues = enrichVenues(campusVenuesData, menu);
 
   return (
-    <div className="relative flex flex-col h-[calc(100dvh-3.5rem)] w-full overflow-hidden">
+    <div className="relative flex h-[calc(100dvh-var(--header-h))] w-full flex-col overflow-hidden">
+      <h1 className="sr-only">Duke halal dining map</h1>
       <CampusDiningMap venues={enrichedVenues} nutrition={nutrition} />
     </div>
   );

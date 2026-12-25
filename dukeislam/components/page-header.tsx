@@ -1,26 +1,26 @@
+import type { ReactNode } from "react";
+
 export function PageHeader({
+  eyebrow,
   title,
-  accent,
   description,
+  actions,
 }: {
+  eyebrow?: string;
   title: string;
-  accent?: string;
-  description: string;
+  description?: ReactNode;
+  actions?: ReactNode;
 }) {
   return (
-    <div className="mb-6 space-y-2 md:mb-8">
-      <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">
-        {title}
-        {accent ? (
-          <>
-            {" "}
-            <span className="font-display italic text-primary">{accent}</span>
-          </>
-        ) : null}
-      </h1>
-      <p className="max-w-xl text-sm leading-relaxed text-muted-foreground md:text-base">
-        {description}
-      </p>
+    <div className="rise mb-5 pt-3 md:mb-10 md:pt-10">
+      <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
+        <div className="space-y-2 md:space-y-3">
+          {eyebrow && <p className="eyebrow">{eyebrow}</p>}
+          <h1 className="display text-[40px] sm:text-[56px] md:text-[72px]">{title}</h1>
+        </div>
+        {actions && <div className="shrink-0 md:pb-2">{actions}</div>}
+      </div>
+      {description && <p className="mt-3 max-w-xl text-[16px] text-quiet md:mt-4 md:text-[19px]">{description}</p>}
     </div>
   );
 }

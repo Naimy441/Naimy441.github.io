@@ -2,55 +2,30 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ListFilter, MapPin } from "lucide-react";
+import { List, MapPin } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-interface Props {
-  className?: string;
-}
-
-export function FoodViewSwitcher({ className }: Props) {
+/** List or map: two views of the same food. */
+export function FoodViewSwitcher({ className }: { className?: string }) {
   const pathname = usePathname();
   const isMap = pathname === "/food/map";
 
-  return (
-    <div
-      role="tablist"
-      aria-label="Food view mode"
-      className={cn(
-        "inline-flex items-center gap-1 rounded-full border border-border/80 bg-muted/60 p-1 shadow-xs",
-        className
-      )}
-    >
-      <Link
-        href="/food"
-        role="tab"
-        aria-selected={!isMap}
-        className={cn(
-          "flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-all active:scale-95",
-          !isMap
-            ? "bg-background text-foreground shadow-xs"
-            : "text-muted-foreground hover:text-foreground"
-        )}
-      >
-        <ListFilter className="size-3.5" />
-        <span>List View</span>
-      </Link>
+  const item = (active: boolean) =>
+    cn(
+      "flex h-9 items-center gap-1.5 rounded-full px-3 text-[14px] md:h-10 md:gap-2 md:px-4 font-medium transition-colors duration-200",
+      active ? "bg-ink text-ground" : "text-quiet hover:text-ink"
+    );
 
-      <Link
-        href="/food/map"
-        role="tab"
-        aria-selected={isMap}
-        className={cn(
-          "flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-all active:scale-95",
-          isMap
-            ? "bg-primary text-primary-foreground shadow-xs"
-            : "text-muted-foreground hover:text-foreground"
-        )}
-      >
-        <MapPin className="size-3.5" />
-        <span>Campus Map</span>
+  return (
+    <nav aria-label="Food view" className={cn("glass inline-flex items-center gap-0.5 rounded-full p-1", className)}>
+      <Link href="/food" aria-current={!isMap ? "page" : undefined} className={item(!isMap)}>
+        <List className="size-4" aria-hidden />
+        List
       </Link>
-    </div>
+      <Link href="/food/map" aria-current={isMap ? "page" : undefined} className={item(isMap)}>
+        <MapPin className="size-4" aria-hidden />
+        Map
+      </Link>
+    </nav>
   );
 }

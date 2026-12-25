@@ -28,20 +28,21 @@ export default async function FoodPage() {
   );
   const nutrition = getNutritionMap([...new Set(keys)]);
 
+  const spots = menu.restaurants.length;
+
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-10">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-2">
-        <PageHeader
-          title="Halal food"
-          accent="today"
-          description="What's being served on campus right now. Tap a dish for nutrition facts."
-        />
-        <div className="shrink-0 mb-4 sm:mb-0">
-          <FoodViewSwitcher />
-        </div>
-      </div>
+    <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <PageHeader
+        eyebrow="Updated through the day"
+        title="Halal food"
+        description={
+          spots > 0
+            ? "Open spots come first. Tap a dish for nutrition facts."
+            : "What's being served on campus today. Tap a dish for nutrition facts."
+        }
+        actions={<FoodViewSwitcher />}
+      />
       <FoodExplorer menu={menu} nutrition={nutrition} />
     </div>
   );
 }
-
