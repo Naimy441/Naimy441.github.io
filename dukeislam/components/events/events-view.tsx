@@ -54,7 +54,7 @@ export function EventsView({ payload }: Props) {
     return (
       <div className="panel px-6 py-16 text-center">
         <CalendarX2 className="mx-auto size-7 text-quiet" aria-hidden />
-        <p className="mt-4 text-[20px] font-medium tracking-[-0.02em]">No events right now</p>
+        <p className="display mt-4 text-[26px]">No events right now</p>
         <p className="mt-2 text-[15px] text-quiet">New posts from DukeGroups will show up here.</p>
       </div>
     );
@@ -89,14 +89,14 @@ export function EventsView({ payload }: Props) {
           <TabsList className="glass h-12! w-full shrink-0 rounded-full bg-transparent p-1 sm:w-auto">
             <TabsTrigger
               value="list"
-              className="h-10! flex-1 gap-2 rounded-full px-5 text-[14px] font-medium text-quiet data-active:bg-ink! data-active:text-ground! data-active:shadow-none dark:data-active:border-transparent"
+              className="h-10! flex-1 gap-2 rounded-full px-5 text-[14px] font-medium text-quiet data-active:bg-button! data-active:text-button-ink! data-active:shadow-none dark:data-active:border-transparent"
             >
               Upcoming
               {filteredUpcoming.length > 0 && <span className="tabular-nums opacity-60">{filteredUpcoming.length}</span>}
             </TabsTrigger>
             <TabsTrigger
               value="calendar"
-              className="h-10! flex-1 rounded-full px-5 text-[14px] font-medium text-quiet data-active:bg-ink! data-active:text-ground! data-active:shadow-none dark:data-active:border-transparent"
+              className="h-10! flex-1 rounded-full px-5 text-[14px] font-medium text-quiet data-active:bg-button! data-active:text-button-ink! data-active:shadow-none dark:data-active:border-transparent"
             >
               Calendar
             </TabsTrigger>
@@ -156,7 +156,7 @@ function UpcomingList({
           <div className="flex items-center gap-4 border-b border-line px-5 py-3 sm:px-6">
             <DateLeaf iso={dayEvents[0].start} className="w-12 py-1.5" />
             <div className="min-w-0 flex-1">
-              <h2 className="text-[17px] font-medium tracking-[-0.02em]">{etDayHeading(dayEvents[0].start)}</h2>
+              <h2 className="display text-[22px]">{etDayHeading(dayEvents[0].start)}</h2>
               <p className="text-[13px] text-quiet tabular-nums">
                 {dayEvents.length} {dayEvents.length === 1 ? "event" : "events"}
                 {etYear(dayEvents[0].start) !== etYear(new Date(asOf).toISOString()) ? ` · ${etYear(dayEvents[0].start)}` : ""}
@@ -216,11 +216,11 @@ function EventCard({
 
   return (
     <article id={eventAnchor(event.id)} className="scroll-mt-40 px-5 py-5 target:bg-brand-soft sm:px-6">
-      <p className="text-[14px] font-medium text-brand tabular-nums">
+      <p className="text-[14px] font-semibold text-royal tabular-nums dark:text-brand">
         {showDate ? `${etDayHeading(event.start)} · ` : ""}
         {etTime(event.start)} – {etTime(event.end)}
       </p>
-      <h3 className="mt-1 text-[18px] font-medium leading-snug tracking-[-0.02em]">{event.title}</h3>
+      <h3 className="mt-1 text-[17px] font-semibold leading-snug text-heading">{event.title}</h3>
       {event.location && (
         <p className="mt-1.5 flex items-start gap-1.5 text-[14px] text-quiet">
           <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden />
@@ -361,7 +361,7 @@ function MonthCalendar({ events, now }: { events: MuslimEvent[]; now: number }) 
                 className={cn(
                   "relative mx-auto flex size-11 flex-col items-center justify-center rounded-full text-[15px] tabular-nums transition-colors",
                   dayEvents && "font-medium hover:bg-muted",
-                  isSelected && "bg-ink text-ground hover:bg-ink",
+                  isSelected && "bg-button text-button-ink hover:bg-button",
                   !dayEvents && "text-quiet/60",
                   isToday && !isSelected && "ring-1 ring-inset ring-ink/40"
                 )}

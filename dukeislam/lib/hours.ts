@@ -57,3 +57,32 @@ export function isClosingSoon(ranges: [number, number][] | null): boolean {
   return ranges.some(([start, end]) => now >= start && now < end && end - now <= 30);
 }
 
+
+/** 1020 -> "5 pm", 630 -> "10:30 am", 720 -> "noon", 1440 -> "midnight" */
+export function formatMinutes(mins: number): string {
+  const m = ((mins % 1440) + 1440) % 1440;
+  if (m === 0) return "midnight";
+  if (m === 720) return "noon";
+  const h = Math.floor(m / 60);
+  const min = m % 60;
+  const hour = h % 12 || 12;
+  return `${hour}${min ? `:${String(min).padStart(2, "0")}` : ""} ${h >= 12 ? "pm" : "am"}`;
+}
+
+export type OpenStatus =
+  | { state: "open"; until: string; soon: boolean }
+  | { state: "later"; opens: string }
+  | { state: "closed" };
+
+/** Open until when, or when it opens next today. Null when hours are unknown. */
+export function openStatus(ranges: [number, number][] | null): OpenStatus | null {
+  if (!ranges) return null;
+  const now = nowInEasternMinutes();
+  const current = ranges.find(([start, end]) => now >= start && now < end);
+  if (current) {
+    return { state: "open", until: formatMinutes(current[1]), soon: current[1] - now <= 30 };
+  }
+  const next = ranges.filter(([start]) => start > now).sort((a, b) => a[0] - b[0])[0];
+  if (next) return { state: "later", opens: formatMinutes(next[0]) };
+  return { state: "closed" };
+}

@@ -1,6 +1,7 @@
 import { getCampusHours } from "./campus-hours";
 import { parseHours } from "./hours";
 import { findNutritionKey, normalizeKey } from "./nutrition";
+import { SAMPLE_MENU_LABEL, sampleMenuText, sampleMode } from "./sample-data";
 import type { HalalMenu, Restaurant } from "./types";
 
 const MENU_URL =
@@ -85,8 +86,17 @@ function applyCampusHours(r: Restaurant, hoursByKey: Map<string, string>): Resta
 }
 
 export async function getHalalMenu(): Promise<HalalMenu> {
+  const mode = sampleMode();
+  if (mode === "force") return sampleMenu();
+
   const [text, campusHours] = await Promise.all([fetchText(MENU_URL), getCampusHours()]);
   const menu = text ? parseHalalMenus(text) : { restaurants: [], totalItems: 0 };
+  if (mode === "fallback" && menu.restaurants.length === 0) return sampleMenu();
   menu.restaurants = menu.restaurants.map((r) => applyCampusHours(r, campusHours));
   return menu;
+}
+
+/** Local preview only: a real past menu, with its own posted hours. */
+function sampleMenu(): HalalMenu {
+  return { ...parseHalalMenus(sampleMenuText()), sample: SAMPLE_MENU_LABEL };
 }

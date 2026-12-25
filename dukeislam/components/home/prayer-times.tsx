@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { CalendarPlus, Check, Link2, Sunrise } from "lucide-react";
+import Link from "next/link";
+import { CalendarPlus, Check, ChevronRight, Link2, Sunrise } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -31,20 +32,20 @@ interface Props {
   dateLabel: string;
   hijri: string | null;
   prayers: PrayerEntry[];
+  /** The next Jumu'ah from the events feed, if one is posted */
+  jummah?: { when: string; location: string; href: string } | null;
 }
 
-function splitTime(display: string): [string, string] {
-  const [time, meridiem = ""] = display.split(" ");
-  return [time, meridiem];
-}
-
-export function PrayerTimes({ dateLabel, hijri, prayers }: Props) {
+export function PrayerTimes({ dateLabel, hijri, prayers, jummah }: Props) {
   // Wall-clock dependent; null until hydration so server and client HTML match
   const now = useNowMinute();
   const nextIndex = nextPrayerIndex(prayers, now);
   const afterIsha = now !== null && nextIndex === -1;
   const fajr = prayers.find((p) => p.name === "Fajr") ?? prayers[0];
   const next = afterIsha ? fajr : nextIndex >= 0 ? prayers[nextIndex] : null;
+  const ramadan = hijri?.toLowerCase().startsWith("rama") ?? false;
+  const nameFor = (name: string) =>
+    ramadan && name === "Maghrib" ? "Iftar" : ramadan && name === "Fajr" ? "Suhoor ends" : name;
 
   // Progress from the previous prayer (or sunrise) to the next one.
   let progress = 0;
@@ -56,61 +57,48 @@ export function PrayerTimes({ dateLabel, hijri, prayers }: Props) {
     progress = 1;
   }
 
-  const [time, meridiem] = next ? splitTime(next.display) : ["", ""];
-  const label =
-    now === null
-      ? "Next prayer"
+  const when =
+    now === null || !next
+      ? ""
       : afterIsha
-        ? "Next · tomorrow morning"
-        : next && next.utcMs <= now
-          ? "Time to pray"
-          : next
-            ? `Next · ${countdown(next.utcMs, now)}`
-            : "";
+        ? "tomorrow"
+        : next.utcMs <= now
+          ? "now"
+          : countdown(next.utcMs, now);
 
   return (
-    <section id="prayer" aria-labelledby="prayer-heading" className="panel relative overflow-hidden">
-      <div className="p-5 sm:p-8 md:p-10">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-          <h2 id="prayer-heading" className="text-[15px] font-medium">
+    <section id="prayer" aria-labelledby="prayer-heading" className="panel scroll-mt-24 overflow-hidden">
+      <div className="px-5 pb-4 pt-5 sm:px-6">
+        <div className="flex items-baseline justify-between gap-3">
+          <h2 id="prayer-heading" className="display text-[26px]">
             Prayer times
           </h2>
-          <p className="text-[14px] text-quiet">
-            {dateLabel}
-            {hijri ? <span className="hidden sm:inline"> · {hijri}</span> : null}
-          </p>
+          <p className="text-right text-[13px] text-quiet">{dateLabel}</p>
         </div>
+        {hijri && <p className="mt-0.5 text-[13px] text-quiet">{hijri}</p>}
 
         <div
-          className={cn(
-            "mt-6 transition-opacity duration-500 md:mt-10",
-            now === null ? "opacity-0" : "opacity-100"
-          )}
+          className={cn("mt-4 flex items-end justify-between gap-3 transition-opacity duration-500", now === null && "opacity-0")}
           aria-live="polite"
         >
-          <p className="text-[15px] text-quiet tabular-nums">{label}</p>
-          <div className="mt-1 flex flex-col md:flex-row md:items-end md:gap-6">
-            <p className="display text-[60px] sm:text-[80px] md:text-[112px]">{next?.name ?? "Fajr"}</p>
-            <p className="display text-[60px] text-quiet tabular-nums sm:text-[80px] md:text-[112px]">
-              {afterIsha ? "~" : ""}
-              {time || "0:00"}
-              <span className="ml-1.5 align-baseline text-[22px] tracking-[-0.02em] sm:text-[28px] md:text-[36px]">
-                {meridiem || "AM"}
-              </span>
-            </p>
-          </div>
-          {hijri ? <p className="mt-3 text-[14px] text-quiet sm:hidden">{hijri}</p> : null}
+          <p className="text-[15px] text-quiet">
+            Next ·{" "}
+            <span className="font-semibold text-heading">{next ? nameFor(next.name) : "Fajr"}</span>{" "}
+            <span className="tabular-nums">{afterIsha ? "~" : ""}{next?.display}</span>
+          </p>
+          <p className="text-[14px] font-semibold text-royal tabular-nums dark:text-brand">{when}</p>
         </div>
 
-        <div className="mt-6 h-[3px] overflow-hidden rounded-full bg-line md:mt-8" aria-hidden>
+        {/* The gradient line: how far we are from the last prayer to the next. */}
+        <div className="mt-2.5 h-1 overflow-hidden rounded-full bg-line" aria-hidden>
           <div
             className="signature h-full origin-left rounded-full transition-transform duration-1000 ease-out-soft"
-            style={{ transform: `scaleX(${progress})` }}
+            style={{ transform: `scaleX(${Math.max(progress, now === null ? 0 : 0.02)})` }}
           />
         </div>
       </div>
 
-      <ol className="grid grid-cols-3 gap-px border-t border-line bg-line sm:grid-cols-6">
+      <ol className="grid grid-cols-3 gap-px border-t border-line bg-line">
         {prayers.map((p, i) => {
           const isNext = i === nextIndex;
           const isPast = now !== null && !isNext && p.utcMs < now && (nextIndex === -1 || i < nextIndex);
@@ -119,29 +107,28 @@ export function PrayerTimes({ dateLabel, hijri, prayers }: Props) {
             <li
               key={p.name}
               aria-current={isNext ? "time" : undefined}
-              className={cn(
-                "relative flex flex-col gap-1 px-4 py-4 transition-colors sm:px-5 sm:py-5",
-                isNext ? "bg-ink text-ground" : "bg-surface"
-              )}
+              className={cn("flex flex-col gap-0.5 px-4 py-3", isNext ? "bg-button text-button-ink" : "bg-surface")}
             >
               <span
                 className={cn(
-                  "flex items-center justify-between gap-1 text-[13px] font-medium",
-                  isNext ? "text-ground/70" : "text-quiet"
+                  "flex items-center justify-between gap-1 text-[12px] font-semibold",
+                  isNext ? "text-button-ink/80" : "text-quiet"
                 )}
               >
-                <span className="flex items-center gap-1">
-                  {isSunrise && <Sunrise className="size-3.5" aria-hidden />}
-                  {p.name}
+                <span className="flex items-center gap-1 truncate">
+                  {isSunrise && <Sunrise className="size-3.5 shrink-0" aria-hidden />}
+                  {nameFor(p.name)}
                 </span>
-                <span lang="ar" dir="rtl" className="font-arabic text-[13px] leading-none" aria-hidden>
-                  {ARABIC_NAMES[p.name]}
-                </span>
+                {!isSunrise && (
+                  <span lang="ar" dir="rtl" className="font-arabic text-[12px] leading-none" aria-hidden>
+                    {ARABIC_NAMES[p.name]}
+                  </span>
+                )}
               </span>
               <span
                 className={cn(
-                  "text-[18px] font-medium tracking-[-0.02em] tabular-nums sm:text-[20px]",
-                  (isPast || isSunrise) && !isNext && "text-quiet"
+                  "text-[17px] font-semibold tracking-[-0.01em] tabular-nums",
+                  (isPast || isSunrise) && !isNext && "font-normal text-quiet"
                 )}
               >
                 {p.display}
@@ -151,8 +138,22 @@ export function PrayerTimes({ dateLabel, hijri, prayers }: Props) {
         })}
       </ol>
 
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-5 py-3 sm:px-8 md:px-10">
-        <p className="text-[13px] text-quiet">ISNA method · Shafi Asr</p>
+      {jummah && (
+        <Link
+          href={jummah.href}
+          className="tap-row flex items-center gap-3 border-t border-line px-5 py-3 sm:px-6"
+        >
+          <span className="min-w-0 flex-1">
+            <span className="block text-[12px] font-semibold text-quiet">Next Jumu&apos;ah</span>
+            <span className="block truncate text-[15px] font-semibold text-heading">{jummah.when}</span>
+            {jummah.location && <span className="block truncate text-[13px] text-quiet">{jummah.location}</span>}
+          </span>
+          <ChevronRight className="size-4 shrink-0 text-royal dark:text-brand" aria-hidden />
+        </Link>
+      )}
+
+      <div className="flex items-center justify-between gap-3 border-t border-line px-5 py-2 sm:px-6">
+        <p className="text-[12px] text-quiet">ISNA · Shafi Asr</p>
         <AddToCalendar />
       </div>
     </section>
@@ -167,7 +168,7 @@ function AddToCalendar() {
     <button
       type="button"
       onClick={() => setOpen(true)}
-      className="pill -mr-2 min-h-11 px-3 text-[14px] text-brand"
+      className="pill -mr-3 min-h-11 px-3 text-[14px] font-semibold text-royal dark:text-brand"
     >
       <CalendarPlus className="size-4" />
       Add to calendar
@@ -185,7 +186,7 @@ function AddToCalendar() {
         <Dialog open={open} onOpenChange={setOpen}>
           <DialogContent className="max-w-md gap-5 rounded-[28px] p-7">
             <DialogHeader>
-              <DialogTitle className="text-[22px] font-medium tracking-[-0.02em]">{title}</DialogTitle>
+              <DialogTitle className="display text-[26px]">{title}</DialogTitle>
               <DialogDescription className="text-[15px]">{description}</DialogDescription>
             </DialogHeader>
             <CalendarActions />
@@ -201,7 +202,7 @@ function AddToCalendar() {
       <Drawer open={open} onOpenChange={setOpen}>
         <DrawerContent>
           <DrawerHeader className="text-left">
-            <DrawerTitle className="text-[22px] font-medium tracking-[-0.02em]">{title}</DrawerTitle>
+            <DrawerTitle className="display text-[26px]">{title}</DrawerTitle>
             <DrawerDescription className="text-[15px]">{description}</DrawerDescription>
           </DrawerHeader>
           <div className="px-4 pb-[max(2rem,env(safe-area-inset-bottom))]">

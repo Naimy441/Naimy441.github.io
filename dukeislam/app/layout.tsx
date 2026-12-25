@@ -1,16 +1,26 @@
 import type { Metadata, Viewport } from "next";
-import { Host_Grotesk, Noto_Naskh_Arabic } from "next/font/google";
+import { EB_Garamond, Noto_Naskh_Arabic, Open_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { BottomNav } from "@/components/bottom-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { getTodayPrayers } from "@/lib/prayer";
-import { buildPrayerEntries } from "@/lib/prayer-entries";
+import { buildPrayerEntries, getTodayPrayers } from "@/lib/prayer";
+
 import "./globals.css";
 
-const latin = Host_Grotesk({
+// Duke's brand typefaces (brand.duke.edu/typography): Open Sans for reading,
+// EB Garamond for headlines.
+const latin = Open_Sans({
   variable: "--font-sans",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const garamond = EB_Garamond({
+  variable: "--font-garamond",
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -131,8 +141,8 @@ const jsonLd = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f4f5f7" },
-    { media: "(prefers-color-scheme: dark)", color: "#08080f" },
+    { media: "(prefers-color-scheme: light)", color: "#f3f2f1" },
+    { media: "(prefers-color-scheme: dark)", color: "#050a18" },
   ],
   viewportFit: "cover",
   width: "device-width",
@@ -150,7 +160,7 @@ export default async function RootLayout({
   return (
     <html
       lang="en"
-      className={`${latin.variable} ${naskh.variable} h-full antialiased`}
+      className={`${latin.variable} ${garamond.variable} ${naskh.variable} h-full antialiased`}
     >
       <head>
         <script
@@ -160,7 +170,7 @@ export default async function RootLayout({
       </head>
       <body className="flex min-h-dvh flex-col">
         <TooltipProvider>
-          <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-3 focus:text-ground">
+          <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-button focus:px-4 focus:py-3 focus:text-button-ink">
             Skip to content
           </a>
           <SiteHeader prayers={prayers} />

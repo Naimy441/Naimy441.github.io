@@ -1,8 +1,8 @@
 # dukeislam.org
 
 Modern web app for DukeIslam — every halal food option on Duke's campus plus a live
-calendar of Muslim Life events. Built with Next.js, Tailwind CSS v4, shadcn/ui, and
-Motion. Mobile-first, works great on desktop.
+calendar of Muslim Life events. Built with Next.js, Tailwind CSS v4 and shadcn/ui, in
+Duke's brand type (EB Garamond, Open Sans) and blues. Mobile-first, works great on desktop.
 
 ## How data flows
 
@@ -45,6 +45,16 @@ snapshot and commit it:
 npm install
 npm run dev
 ```
+
+Menus are often empty over breaks, and some live feeds may not load from a
+laptop, so `npm run dev` falls back to real past data from this repo: the
+Dec 14, 2026 halal menu (`data/dev/sample-halal-menus.txt`) and real Muslim Life
+events moved to the coming weeks (`data/dev/sample-events.json`). A yellow
+"Local preview" note shows whenever sample data is on screen.
+
+- `SAMPLE_DATA=1 npm run dev` always uses the samples, even when live data loads.
+- `SAMPLE_DATA=0 npm run dev` never uses them.
+- Production builds never use them (unless `SAMPLE_DATA=1` is set on purpose).
 
 ## Deploying to Vercel
 

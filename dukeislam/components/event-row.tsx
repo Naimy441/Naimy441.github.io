@@ -15,7 +15,7 @@ export function DateLeaf({ iso, className }: { iso: string; className?: string }
       aria-hidden
     >
       <span className="text-[11px] font-medium uppercase tracking-[0.06em] text-quiet">{weekday}</span>
-      <span className="mt-1 text-[24px] font-medium tracking-[-0.04em] tabular-nums">{day}</span>
+      <span className="serif mt-0.5 text-[26px] font-medium leading-none text-heading tabular-nums">{day}</span>
       <span className="mt-1 text-[11px] text-quiet">{month}</span>
     </span>
   );
@@ -24,7 +24,7 @@ export function DateLeaf({ iso, className }: { iso: string; className?: string }
 export function EventSummary({ event }: { event: MuslimEvent }) {
   return (
     <span className="min-w-0 flex-1">
-      <span className="block text-[16px] font-medium leading-snug tracking-[-0.01em]">{event.title}</span>
+      <span className="block text-[15px] font-semibold leading-snug text-heading">{event.title}</span>
       <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[13px] text-quiet">
         <span className="tabular-nums">
           {etTime(event.start)} – {etTime(event.end)}

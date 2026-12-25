@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { ArrowUpRight, ChevronDown, ChevronRight, MapPin, Search, SearchX, UtensilsCrossed, X } from "lucide-react";
 import { OpenBadge } from "@/components/open-badge";
@@ -10,15 +10,22 @@ import { useMounted } from "@/hooks/use-mounted";
 import type { HalalMenu, MenuItem, NutritionInfo, Restaurant } from "@/lib/types";
 import { ItemDetail } from "./item-detail";
 
+const noopSubscribe = () => () => {};
+
 interface Props {
   menu: HalalMenu;
   nutrition: Record<string, NutritionInfo>;
 }
 
 export function FoodExplorer({ menu, nutrition }: Props) {
-  const [query, setQuery] = useState("");
+  // The home page search and "Open now" link land here as ?q= and ?open=1.
+  const search = useSyncExternalStore(noopSubscribe, () => window.location.search, () => "");
+  const params = new URLSearchParams(search);
+  const [queryState, setQuery] = useState<string | null>(null);
+  const query = queryState ?? params.get("q") ?? "";
   const [activeRestaurant, setActiveRestaurant] = useState<string | null>(null);
-  const [openOnly, setOpenOnly] = useState(false);
+  const [openState, setOpenOnly] = useState<boolean | null>(null);
+  const openOnly = openState ?? params.get("open") === "1";
   const [selected, setSelected] = useState<{ item: MenuItem; restaurant: string } | null>(null);
   const mounted = useMounted();
 
@@ -59,7 +66,7 @@ export function FoodExplorer({ menu, nutrition }: Props) {
     return (
       <div className="panel px-6 py-16 text-center">
         <UtensilsCrossed className="mx-auto size-7 text-quiet" aria-hidden />
-        <p className="mt-4 text-[20px] font-medium tracking-[-0.02em]">No halal menus posted yet</p>
+        <p className="display mt-4 text-[26px]">No halal menus posted yet</p>
         <p className="mx-auto mt-2 max-w-sm text-[15px] text-quiet">
           Today&apos;s halal dishes show up here after the next refresh. Over breaks and holidays the dining
           halls are often quiet.
@@ -117,7 +124,7 @@ export function FoodExplorer({ menu, nutrition }: Props) {
             role="group"
             aria-label="Filter spots"
           >
-            <FilterChip active={openOnly} onClick={() => setOpenOnly((v) => !v)} tone="open">
+            <FilterChip active={openOnly} onClick={() => setOpenOnly(!openOnly)} tone="open">
               <span className={cn("size-1.5 rounded-full", openOnly ? "bg-white" : "bg-open")} />
               Open now
             </FilterChip>
@@ -158,7 +165,7 @@ export function FoodExplorer({ menu, nutrition }: Props) {
       {filtered.length === 0 ? (
         <div className="panel px-6 py-14 text-center">
           <SearchX className="mx-auto size-7 text-quiet" aria-hidden />
-          <p className="mt-4 text-[20px] font-medium tracking-[-0.02em]">Nothing matched</p>
+          <p className="display mt-4 text-[26px]">Nothing matched</p>
           <p className="mt-2 text-[15px] text-quiet">Try a different search, or clear the filters.</p>
         </div>
       ) : (
@@ -207,7 +214,7 @@ function FilterChip({
         active
           ? tone === "open"
             ? "bg-open text-white dark:text-[#08080f]"
-            : "bg-ink text-ground"
+            : "bg-button text-button-ink"
           : "glass text-quiet hover:text-ink"
       )}
     >
@@ -246,7 +253,7 @@ function RestaurantCard({
         aria-controls={`${id}-menu`}
       >
         <span className="min-w-0 flex-1">
-          <h2 className="text-[21px] font-medium leading-tight tracking-[-0.025em]">{restaurant.name}</h2>
+          <h2 className="text-[19px] font-semibold leading-tight text-heading">{restaurant.name}</h2>
           <span className="mt-1 block text-[13px] text-quiet">
             {restaurant.hours ? `${restaurant.hours} · ` : ""}
             {restaurant.itemCount} {restaurant.itemCount === 1 ? "dish" : "dishes"}

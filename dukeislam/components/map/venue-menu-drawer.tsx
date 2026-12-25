@@ -254,7 +254,7 @@ export function VenueMenuDrawer({ venue, open, onOpenChange, nutrition }: Props)
               />
             )}
             <div className="min-w-0 flex-1">
-              <SheetTitle className="truncate text-[22px] font-medium tracking-[-0.025em]">
+              <SheetTitle className="display truncate text-[25px]">
                 {venue.name}
               </SheetTitle>
               <SheetDescription className="truncate text-[14px]">
@@ -285,7 +285,7 @@ export function VenueMenuDrawer({ venue, open, onOpenChange, nutrition }: Props)
               />
             )}
             <div className="min-w-0 flex-1">
-              <DrawerTitle className="truncate text-[21px] font-medium tracking-[-0.025em]">{venue.name}</DrawerTitle>
+              <DrawerTitle className="display truncate text-[25px]">{venue.name}</DrawerTitle>
               <DrawerDescription className="truncate text-[14px]">{venue.cuisine}</DrawerDescription>
             </div>
           </div>

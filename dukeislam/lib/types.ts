@@ -22,6 +22,8 @@ export interface Restaurant {
 export interface HalalMenu {
   restaurants: Restaurant[];
   totalItems: number;
+  /** Set when showing local preview data instead of today's menu */
+  sample?: string;
 }
 
 export interface NutritionInfo {

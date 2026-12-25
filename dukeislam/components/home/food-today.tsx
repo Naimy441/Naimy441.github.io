@@ -8,8 +8,22 @@ import { isOpenNow } from "@/lib/hours";
 import { slugify } from "@/lib/utils";
 import type { Restaurant } from "@/lib/types";
 
-/** The spots serving halal food today, open ones first. */
-export function FoodToday({ restaurants, limit = 5 }: { restaurants: Restaurant[]; limit?: number }) {
+function dishPreview(r: Restaurant, count = 3): { names: string[]; more: number } {
+  const seen = new Set<string>();
+  const names: string[] = [];
+  for (const c of r.categories) {
+    for (const i of c.items) {
+      const key = i.name.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      if (names.length < count) names.push(i.name);
+    }
+  }
+  return { names, more: Math.max(0, seen.size - names.length) };
+}
+
+/** Every spot serving halal food today, open ones first, with what's on. */
+export function FoodToday({ restaurants, limit = 6 }: { restaurants: Restaurant[]; limit?: number }) {
   const mounted = useMounted();
   const rows = [...restaurants].sort((a, b) => {
     if (mounted) {
@@ -22,36 +36,44 @@ export function FoodToday({ restaurants, limit = 5 }: { restaurants: Restaurant[
   const rest = rows.length - shown.length;
 
   return (
-    <ul className="divide-y divide-line">
-      {shown.map((r) => (
-        <li key={r.name}>
-          <Link
-            href={`/food#${slugify(r.name)}`}
-            className="tap-row -mx-5 flex min-h-[64px] items-center gap-3 px-5 py-3 sm:-mx-8 sm:px-8"
-          >
-            <span className="min-w-0 flex-1">
-              <span className="block truncate text-[16px] font-medium tracking-[-0.01em]">{r.name}</span>
-              <span className="block truncate text-[13px] text-quiet">
-                {r.itemCount} halal {r.itemCount === 1 ? "dish" : "dishes"}
-                {r.hours ? ` · ${r.hours}` : ""}
-              </span>
-            </span>
-            <OpenBadge ranges={r.openRanges} />
-            <ChevronRight className="size-4 shrink-0 text-quiet" aria-hidden />
-          </Link>
-        </li>
-      ))}
+    <div className="space-y-2.5">
+      <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+        {shown.map((r) => {
+          const { names, more } = dishPreview(r);
+          return (
+            <li key={r.name}>
+              <Link
+                href={`/food#${slugify(r.name)}`}
+                className="panel group flex h-full flex-col gap-2 rounded-[22px] p-4 transition-shadow duration-200 hover:shadow-[0_0_0_1px_var(--royal),0_14px_32px_-22px_#01216966] sm:p-5"
+              >
+                <span className="flex items-start justify-between gap-3">
+                  <span className="text-[17px] font-semibold leading-snug tracking-[-0.01em] text-heading">
+                    {r.name}
+                  </span>
+                  <OpenBadge ranges={r.openRanges} className="-mr-1 -mt-0.5" />
+                </span>
+                <span className="text-[14px] leading-relaxed text-quiet">
+                  {names.join(" · ")}
+                  {more > 0 && <span className="text-quiet/80"> · +{more} more</span>}
+                </span>
+                <span className="mt-auto flex items-center justify-between pt-1 text-[13px] text-quiet">
+                  <span>{r.hours || "Hours not posted"}</span>
+                  <ChevronRight className="size-4 text-royal transition-transform group-hover:translate-x-0.5 dark:text-brand" aria-hidden />
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
       {rest > 0 && (
-        <li>
-          <Link
-            href="/food"
-            className="tap-row -mx-5 flex min-h-[52px] items-center justify-between px-5 text-[15px] text-quiet sm:-mx-8 sm:px-8"
-          >
-            {rest} more {rest === 1 ? "spot" : "spots"}
-            <ChevronRight className="size-4" aria-hidden />
-          </Link>
-        </li>
+        <Link
+          href="/food"
+          className="panel flex min-h-12 items-center justify-between rounded-[22px] px-5 text-[15px] font-medium text-royal dark:text-brand"
+        >
+          {rest} more {rest === 1 ? "spot" : "spots"} serving halal today
+          <ChevronRight className="size-4" aria-hidden />
+        </Link>
       )}
-    </ul>
+    </div>
   );
 }

@@ -13,6 +13,14 @@
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-heading: var(--font-sans);
   --font-arabic: var(--font-naskh);
+  --font-serif: var(--font-garamond), Garamond, Georgia, "Times New Roman", serif;
+  --color-navy: var(--navy);
+  --color-royal: var(--royal);
+  --color-heading: var(--heading);
+  --color-button: var(--button);
+  --color-button-ink: var(--button-ink);
+  --color-open-dot: var(--open-dot);
+  --color-soon: var(--soon);
   --color-ink: var(--ink);
   --color-brand: var(--brand);
   --color-brand-soft: var(--brand-soft);
@@ -64,25 +72,34 @@
 }
 
 /*
- * One paper, two lights. Every colour below is mixed from a small set of
- * inks, the way the qardhasan site mixes day and night from one number.
+ * Duke's own palette (brand.duke.edu/colors): Duke Navy and Royal Blue lead,
+ * with Whisper Gray, Hatteras, Graphite and Cast Iron as the neutrals and
+ * Magnolia/Eno for "open". Blues are used at full strength, never faded.
  */
 :root {
-  --ink: #0e1016;
-  --quiet: #565a65;
-  --ground: #f4f5f7;
+  --navy: #012169;
+  --royal: #00539b;
+  --shale: #0577b1;
+  --ink: #262626;
+  --heading: #012169;
+  --quiet: #666666;
+  --ground: #f3f2f1;
   --surface: #ffffff;
-  --line: #dde0e6;
-  --glass: #ffffffd9;
-  --brand: #0b2d8f;
-  --brand-soft: #e6ebfa;
-  --open: #0c7a4b;
-  --open-soft: #e3f4ea;
-  --signature: linear-gradient(90deg, #005466, #0d2e85, #5c2485, #bd2b5c);
-  --shadow-float: 0 1px 0 #ffffff inset, 0 0 0 1px #0e10160d, 0 10px 30px -12px #0e101626;
-  --shadow-panel: 0 0 0 1px #0e10160f, 0 1px 2px #0e10160a, 0 12px 32px -20px #0e101633;
+  --line: #e2e6ed;
+  --glass: #ffffffe0;
+  --brand: #00539b;
+  --brand-soft: #e8eef6;
+  --button: #012169;
+  --button-ink: #ffffff;
+  --open: #1d6363;
+  --open-dot: #339898;
+  --open-soft: #e3f1f0;
+  --soon: #c84e00;
+  --signature: linear-gradient(90deg, #012169, #00539b 55%, #0577b1);
+  --shadow-float: 0 0 0 1px #0121690f, 0 8px 24px -12px #0121692e;
+  --shadow-panel: 0 0 0 1px #01216912, 0 1px 2px #0121690a, 0 14px 32px -22px #01216940;
   --nav-h: calc(76px + env(safe-area-inset-bottom));
-  --header-h: 64px;
+  --header-h: 67px;
 
   --background: var(--ground);
   --foreground: var(--ink);
@@ -90,32 +107,32 @@
   --card-foreground: var(--ink);
   --popover: var(--surface);
   --popover-foreground: var(--ink);
-  --primary: var(--brand);
+  --primary: var(--navy);
   --primary-foreground: #ffffff;
-  --secondary: #eceef2;
+  --secondary: #ebeae8;
   --secondary-foreground: var(--ink);
-  --muted: #eceef2;
+  --muted: #ebeae8;
   --muted-foreground: var(--quiet);
-  --accent: color-mix(in oklab, var(--ink) 6%, var(--surface));
+  --accent: color-mix(in oklab, var(--navy) 5%, var(--surface));
   --accent-foreground: var(--ink);
   --destructive: oklch(0.577 0.245 27.325);
   --border: var(--line);
   --input: var(--line);
-  --ring: var(--brand);
-  --chart-1: var(--brand);
-  --chart-2: #5c2485;
-  --chart-3: #005466;
-  --chart-4: var(--open);
-  --chart-5: #bd2b5c;
+  --ring: var(--royal);
+  --chart-1: var(--navy);
+  --chart-2: var(--royal);
+  --chart-3: var(--shale);
+  --chart-4: #339898;
+  --chart-5: #e89923;
   --radius: 1rem;
   --sidebar: var(--surface);
   --sidebar-foreground: var(--ink);
-  --sidebar-primary: var(--brand);
+  --sidebar-primary: var(--navy);
   --sidebar-primary-foreground: #ffffff;
   --sidebar-accent: var(--muted);
   --sidebar-accent-foreground: var(--ink);
   --sidebar-border: var(--line);
-  --sidebar-ring: var(--brand);
+  --sidebar-ring: var(--royal);
   color-scheme: light;
 }
 
@@ -125,23 +142,27 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink: #f3f3f8;
-    --quiet: #a3a6b6;
-    --ground: #08080f;
-    --surface: #12131c;
-    --line: #262838;
-    --glass: #171824d9;
-    --brand: #8fb3ff;
-    --brand-soft: #18203d;
-    --open: #4fd18b;
-    --open-soft: #0f2a1d;
-    --shadow-float: 0 1px 0 #ffffff12 inset, 0 0 0 1px #ffffff14, 0 10px 30px -12px #000000aa;
-    --shadow-panel: 0 0 0 1px #ffffff12, 0 12px 32px -20px #000000cc;
-    --primary-foreground: #08080f;
-    --secondary: #1b1c28;
-    --muted: #1b1c28;
+    --ink: #f3f2f1;
+    --heading: #f3f2f1;
+    --quiet: #b5b5b5;
+    --ground: #050a18;
+    --surface: #0c1427;
+    --line: #1d2843;
+    --glass: #0c1427e6;
+    --brand: #8cb6e6;
+    --brand-soft: #12213f;
+    --button: #00539b;
+    --button-ink: #ffffff;
+    --open: #6fcfc9;
+    --open-dot: #339898;
+    --open-soft: #0d2a2b;
+    --soon: #f0a35e;
+    --shadow-float: 0 0 0 1px #ffffff14, 0 10px 30px -12px #000000aa;
+    --shadow-panel: 0 0 0 1px #ffffff10, 0 14px 32px -22px #000000cc;
+    --primary: var(--royal);
+    --secondary: #16203a;
+    --muted: #16203a;
     --destructive: oklch(0.704 0.191 22.216);
-    --sidebar-primary-foreground: #08080f;
     color-scheme: dark;
   }
 }
@@ -164,7 +185,7 @@
     -webkit-font-smoothing: antialiased;
     overflow-x: clip;
   }
-  ::selection { background: #bd2b5c; color: #fff; }
+  ::selection { background: #00539b; color: #fff; }
   :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
   h1, h2, h3 { text-wrap: balance; }
   p { text-wrap: pretty; }
@@ -186,11 +207,15 @@
     border-radius: 28px;
     box-shadow: var(--shadow-panel);
   }
+  /* EB Garamond, Duke's serif, for headlines. */
   .display {
+    font-family: var(--font-garamond), Garamond, Georgia, "Times New Roman", serif;
     font-weight: 500;
-    letter-spacing: -0.045em;
-    line-height: 0.98;
+    letter-spacing: -0.015em;
+    line-height: 1.02;
+    color: var(--heading);
   }
+  .serif { font-family: var(--font-garamond), Garamond, Georgia, "Times New Roman", serif; }
   .eyebrow {
     font-size: 13px;
     font-weight: 500;
@@ -214,7 +239,7 @@
   }
   .pill:active { transform: scale(0.97); transition-duration: 0.1s; }
   @media (hover: hover) { .pill:hover { transform: scale(1.03); } }
-  .pill-ink { background: var(--ink); color: var(--ground); }
+  .pill-ink { background: var(--button); color: var(--button-ink); }
   .pill-soft { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
   .signature { background: var(--signature); }
   .no-scrollbar { scrollbar-width: none; }

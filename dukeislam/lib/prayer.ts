@@ -1,4 +1,6 @@
 import { etDateKey, etNaiveToUtc } from "./dates";
+import { SAMPLE_TIMINGS, sampleMode } from "./sample-data";
+import type { PrayerEntry } from "./prayer-entries";
 
 // Center for Muslim Life, per AlAdhan geocoding
 export const PRAYER_ADDRESS = "2080 Duke University Road, Durham, NC 27708";
@@ -65,12 +67,20 @@ export async function getMonthPrayers(year: number, month: number): Promise<Dail
 export async function getTodayPrayers(): Promise<DailyPrayers | null> {
   const todayKey = etDateKey(Date.now());
   const [year, month] = [parseInt(todayKey.slice(0, 4), 10), parseInt(todayKey.slice(5, 7), 10)];
-  try {
-    const days = await getMonthPrayers(year, month);
-    return days.find((d) => d.date === todayKey) ?? null;
-  } catch {
-    return null;
+  const mode = sampleMode();
+  if (mode !== "force") {
+    try {
+      const days = await getMonthPrayers(year, month);
+      const today = days.find((d) => d.date === todayKey);
+      if (today) return today;
+    } catch {
+      // fall through
+    }
+    if (mode === "off") return null;
   }
+  // Local preview only: a real December day's times.
+  const { Sunrise, ...timings } = SAMPLE_TIMINGS;
+  return { date: todayKey, hijri: null, timings, sunrise: Sunrise };
 }
 
 /** "17:11" -> "5:11 PM" */
@@ -85,4 +95,23 @@ export function prayerTimeToUtc(dateKey: string, hhmm: string): Date {
   const [y, m, d] = dateKey.split("-").map(Number);
   const [h, min] = hhmm.split(":").map(Number);
   return etNaiveToUtc(y, m, d, h, min);
+}
+
+/** Today's five prayers plus sunrise, in order. */
+export function buildPrayerEntries(today: DailyPrayers): PrayerEntry[] {
+  const entries: PrayerEntry[] = PRAYER_NAMES.map((name) => ({
+    name,
+    display: to12Hour(today.timings[name]),
+    utcMs: prayerTimeToUtc(today.date, today.timings[name]).getTime(),
+    kind: "prayer" as const,
+  }));
+  if (today.sunrise) {
+    entries.splice(1, 0, {
+      name: "Sunrise",
+      display: to12Hour(today.sunrise),
+      utcMs: prayerTimeToUtc(today.date, today.sunrise).getTime(),
+      kind: "sunrise",
+    });
+  }
+  return entries;
 }

@@ -1,5 +1,6 @@
 import { etNaiveToUtc } from "./dates";
 import type { MuslimEvent } from "./types";
+import { sampleEvents, sampleMode } from "./sample-data";
 
 // DukeGroups ICS feed for CML, MSA, Grad/Prof MSA, SJP, Black Muslim
 // Coalition, and One for All (same feed the PDF calendar is built from).
@@ -96,14 +97,22 @@ export interface EventsPayload {
   past: MuslimEvent[];
   /** Server timestamp (ms) the split was computed at */
   asOf: number;
+  /** Set when showing local preview events instead of the live feed */
+  sample?: boolean;
 }
 
 export async function getEventsPayload(): Promise<EventsPayload> {
-  const events = await getEvents();
+  const mode = sampleMode();
   const asOf = Date.now();
+  let events = mode === "force" ? [] : await getEvents();
+  let sample = false;
+  if (mode === "force" || (mode === "fallback" && !events.some((e) => new Date(e.end).getTime() >= asOf))) {
+    events = sampleEvents(asOf);
+    sample = true;
+  }
   const upcoming = events.filter((e) => new Date(e.end).getTime() >= asOf);
   const past = events
     .filter((e) => new Date(e.end).getTime() < asOf)
     .sort((a, b) => b.start.localeCompare(a.start));
-  return { events, upcoming, past, asOf };
+  return { events, upcoming, past, asOf, ...(sample ? { sample } : {}) };
 }

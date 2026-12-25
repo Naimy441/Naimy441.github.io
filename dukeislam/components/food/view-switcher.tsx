@@ -13,7 +13,7 @@ export function FoodViewSwitcher({ className }: { className?: string }) {
   const item = (active: boolean) =>
     cn(
       "flex h-9 items-center gap-1.5 rounded-full px-3 text-[14px] md:h-10 md:gap-2 md:px-4 font-medium transition-colors duration-200",
-      active ? "bg-ink text-ground" : "text-quiet hover:text-ink"
+      active ? "bg-button text-button-ink" : "text-quiet hover:text-ink"
     );
 
   return (

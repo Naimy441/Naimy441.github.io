@@ -383,7 +383,7 @@ export function MapContainer({ venues, nutrition }: Props) {
       const vIds = parseVenueIds(props.venueIds);
       const venueCount = vIds.length;
       const halalTag = props.hasHalal
-        ? '<span class="inline-flex items-center rounded-full bg-[#1f9d63] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>'
+        ? '<span class="inline-flex items-center rounded-full bg-[#1d6363] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>'
         : "";
 
       const html = `
@@ -509,11 +509,11 @@ export function MapContainer({ venues, nutrition }: Props) {
         el.className = "cursor-pointer select-none";
 
         el.innerHTML = `
-          <div class="flex items-center gap-2 rounded-full bg-[#0e1016] py-1.5 pl-3.5 pr-1.5 text-[13px] font-medium tracking-[-0.01em] text-white shadow-[0_0_0_1px_#ffffff26,0_8px_24px_-8px_#0e101699] ${
-            cluster.isFocus ? "ring-2 ring-[#5ba0fe]" : ""
+          <div class="flex items-center gap-2 rounded-full bg-[#012169] py-1.5 pl-3.5 pr-1.5 text-[13px] font-medium tracking-[-0.01em] text-white shadow-[0_0_0_1px_#ffffff26,0_8px_24px_-8px_#0e101699] ${
+            cluster.isFocus ? "ring-2 ring-[#0577b1]" : ""
           }">
             <span>${cluster.name}</span>
-            <span class="rounded-full bg-[#1f9d63] px-2 py-0.5 text-[11px] font-medium text-white">
+            <span class="rounded-full bg-[#1d6363] px-2 py-0.5 text-[11px] font-medium text-white">
               ${cluster.halalCount > 0 ? `${cluster.halalCount} Halal` : `${cluster.totalCount} Spots`}
             </span>
           </div>
@@ -551,8 +551,8 @@ export function MapContainer({ venues, nutrition }: Props) {
         : `<span class="flex size-4.5 shrink-0 items-center justify-center rounded-full bg-white/15">${getVenueIconSvg(venue)}</span>`;
 
       const badgeStyle = isHalal
-        ? "bg-[#0e1016] text-white shadow-[0_0_0_1px_#ffffff26,0_8px_20px_-8px_#0e101699]"
-        : "bg-[#3a3d4a] text-white shadow-[0_0_0_1px_#ffffff1f,0_6px_16px_-8px_#0e101680]";
+        ? "bg-[#012169] text-white shadow-[0_0_0_1px_#ffffff26,0_8px_20px_-8px_#0e101699]"
+        : "bg-[#666666] text-white shadow-[0_0_0_1px_#ffffff1f,0_6px_16px_-8px_#0e101680]";
 
       el.innerHTML = `
         <div class="flex items-center gap-1.5 rounded-full py-1 pl-1 pr-2 text-[12px] font-medium tracking-[-0.01em] ${badgeStyle}">
@@ -560,7 +560,7 @@ export function MapContainer({ venues, nutrition }: Props) {
           <span class="max-w-[130px] truncate leading-tight">${venue.name}</span>
           ${
             isHalal
-              ? `<span class="shrink-0 rounded-full bg-[#1f9d63] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>`
+              ? `<span class="shrink-0 rounded-full bg-[#1d6363] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>`
               : ""
           }
         </div>
@@ -783,7 +783,7 @@ export function MapContainer({ venues, nutrition }: Props) {
                   className={cn(
                     "h-10 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
                     selectedCampus === campus
-                      ? "bg-ink text-ground"
+                      ? "bg-button text-button-ink"
                       : "text-quiet hover:text-ink"
                   )}
                 >
@@ -824,7 +824,7 @@ export function MapContainer({ venues, nutrition }: Props) {
             className={cn(
               "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               openOnly
-                ? "bg-ink text-ground"
+                ? "bg-button text-button-ink"
                 : "glass text-quiet hover:text-ink"
             )}
           >
@@ -871,7 +871,7 @@ export function MapContainer({ venues, nutrition }: Props) {
             className={cn(
               "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               orientationMode === "aligned"
-                ? "bg-ink text-ground"
+                ? "bg-button text-button-ink"
                 : "glass text-ink"
             )}
             title="Align map to campus grid: text and buildings are horizontal to your view"
@@ -887,7 +887,7 @@ export function MapContainer({ venues, nutrition }: Props) {
             className={cn(
               "flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors active:scale-95",
               orientationMode === "chapel-north"
-                ? "bg-ink text-ground"
+                ? "bg-button text-button-ink"
                 : "glass text-ink"
             )}
             title="Orient map with Duke Chapel entrance at the top (North) looking down Abele Quad"
@@ -944,7 +944,7 @@ export function MapContainer({ venues, nutrition }: Props) {
           className={cn(
             "pointer-events-auto size-11 rounded-full border-0 active:scale-95 transition-all",
             orientationMode !== "standard"
-              ? "bg-ink text-ground hover:bg-ink/90"
+              ? "bg-button text-button-ink hover:bg-button/90"
               : "glass text-ink hover:bg-glass"
           )}
           aria-label="Toggle Campus Orientation"
@@ -1013,7 +1013,7 @@ export function MapContainer({ venues, nutrition }: Props) {
       {/* Floating Legend Pill (Bottom-Left) */}
       <div className="glass pointer-events-none absolute bottom-6 left-4 z-20 hidden md:flex items-center gap-2.5 rounded-full px-4 py-2 text-[12px] font-medium text-ink">
         <span className="flex items-center gap-1">
-          <span className="rounded-full bg-[#1f9d63] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>
+          <span className="rounded-full bg-[#1d6363] px-1.5 py-px text-[10px] font-medium text-white">Halal</span>
           <span>Verified options</span>
         </span>
         <span className="text-line">|</span>

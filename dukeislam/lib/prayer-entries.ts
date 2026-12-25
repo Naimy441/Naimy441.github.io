@@ -1,4 +1,4 @@
-import { prayerTimeToUtc, to12Hour, PRAYER_NAMES, type DailyPrayers } from "./prayer";
+// Pure helpers shared by server and client; keep server-only imports out.
 
 export interface PrayerEntry {
   name: string;
@@ -19,25 +19,6 @@ export const ARABIC_NAMES: Record<string, string> = {
   Maghrib: "المغرب",
   Isha: "العشاء",
 };
-
-/** Today's five prayers plus sunrise, in order. */
-export function buildPrayerEntries(today: DailyPrayers): PrayerEntry[] {
-  const entries: PrayerEntry[] = PRAYER_NAMES.map((name) => ({
-    name,
-    display: to12Hour(today.timings[name]),
-    utcMs: prayerTimeToUtc(today.date, today.timings[name]).getTime(),
-    kind: "prayer" as const,
-  }));
-  if (today.sunrise) {
-    entries.splice(1, 0, {
-      name: "Sunrise",
-      display: to12Hour(today.sunrise),
-      utcMs: prayerTimeToUtc(today.date, today.sunrise).getTime(),
-      kind: "sunrise",
-    });
-  }
-  return entries;
-}
 
 /**
  * Index of the prayer to highlight: the next athan, or the one that began in

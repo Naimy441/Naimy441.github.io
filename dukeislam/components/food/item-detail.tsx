@@ -46,7 +46,7 @@ export function ItemDetail({ open, onOpenChange, info, itemName, restaurant }: P
           className="max-h-[85vh] max-w-md gap-0 overflow-hidden rounded-[28px] bg-surface p-0"
         >
           <DialogHeader className="border-b border-line px-7 py-5 text-left">
-            <DialogTitle className="text-[22px] font-medium tracking-[-0.025em]">{itemName}</DialogTitle>
+            <DialogTitle className="display text-[26px]">{itemName}</DialogTitle>
             <DialogDescription className="text-[14px]">{restaurant} · Halal</DialogDescription>
           </DialogHeader>
           <ScrollArea className="max-h-[calc(85vh-5.5rem)]">
@@ -63,7 +63,7 @@ export function ItemDetail({ open, onOpenChange, info, itemName, restaurant }: P
         className="max-h-[92dvh] bg-surface"
       >
         <DrawerHeader className="border-b border-line pb-4 text-left">
-          <DrawerTitle className="text-[22px] font-medium tracking-[-0.025em]">{itemName}</DrawerTitle>
+          <DrawerTitle className="display text-[26px]">{itemName}</DrawerTitle>
           <DrawerDescription className="text-[14px]">{restaurant} · Halal</DrawerDescription>
         </DrawerHeader>
         <div className="overflow-y-auto p-4 pb-[max(2rem,env(safe-area-inset-bottom))]">{body}</div>

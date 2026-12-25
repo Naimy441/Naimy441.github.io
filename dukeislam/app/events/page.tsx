@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getEventsPayload } from "@/lib/events";
 import { EventsView } from "@/components/events/events-view";
 import { PageHeader } from "@/components/page-header";
+import { SampleNotice } from "@/components/sample-notice";
 
 export const metadata: Metadata = {
   title: "Duke Muslim Life Events & Activities",
@@ -26,6 +27,9 @@ export default async function EventsPage() {
         title="Events"
         description="Muslim Life events from CML, MSA and other campus groups."
       />
+      {payload.sample && (
+        <SampleNotice className="-mt-2 mb-4">Local preview: real past events, moved to the coming weeks</SampleNotice>
+      )}
       <EventsView payload={payload} />
     </div>
   );

@@ -4,6 +4,7 @@ import { getNutritionMap } from "@/lib/nutrition";
 import { FoodExplorer } from "@/components/food/food-explorer";
 import { PageHeader } from "@/components/page-header";
 import { FoodViewSwitcher } from "@/components/food/view-switcher";
+import { SampleNotice } from "@/components/sample-notice";
 
 export const metadata: Metadata = {
   title: "Duke Halal Dining & Campus Menus",
@@ -33,7 +34,7 @@ export default async function FoodPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-6">
       <PageHeader
-        eyebrow="Updated through the day"
+        eyebrow="Updated three times a day"
         title="Halal food"
         description={
           spots > 0
@@ -42,6 +43,7 @@ export default async function FoodPage() {
         }
         actions={<FoodViewSwitcher />}
       />
+      {menu.sample && <SampleNotice className="-mt-2 mb-4">Local preview: showing {menu.sample}</SampleNotice>}
       <FoodExplorer menu={menu} nutrition={nutrition} />
     </div>
   );
