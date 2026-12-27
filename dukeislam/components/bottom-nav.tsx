@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
+import { buzz } from "@/lib/prefs";
 import { cn } from "@/lib/utils";
-import { navLinks } from "./nav-links";
+import { isActiveLink, navLinks } from "./nav-links";
 
 export function BottomNav() {
   const pathname = usePathname();
@@ -12,35 +13,43 @@ export function BottomNav() {
   return (
     <nav
       aria-label="Primary"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-border/50 bg-background/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 px-4 pb-[max(12px,env(safe-area-inset-bottom))] md:hidden"
     >
-      <div className="mx-auto grid h-14 max-w-md grid-cols-4">
+      {/* The name sits on the glass itself: on a parent it would cut the blur off from the page */}
+      <div
+        style={{ viewTransitionName: "tab-bar" }}
+        className="glass glass-dense mx-auto grid h-16 max-w-md grid-cols-5 rounded-full p-1.5"
+      >
         {navLinks.map((link) => {
-          const active =
-            link.href === "/"
-              ? pathname === "/"
-              : link.href === "/food"
-              ? pathname === "/food"
-              : pathname.startsWith(link.href);
+          const active = isActiveLink(link.href, pathname);
           const Icon = link.icon;
           return (
             <Link
               key={link.href}
               href={link.href}
+              aria-current={active ? "page" : undefined}
+              onClick={(e) => {
+                buzz();
+                // Tapping the tab you're on goes back to the top, like a native tab bar
+                if (active) {
+                  e.preventDefault();
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+              }}
               className={cn(
-                "relative flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium transition-colors",
+                "press relative flex flex-col items-center justify-center gap-0.5 rounded-full text-[11px] font-medium",
                 active ? "text-primary" : "text-muted-foreground"
               )}
             >
               {active && (
                 <motion.span
-                  layoutId="bottom-nav-indicator"
-                  className="absolute top-0 h-0.5 w-8 rounded-full bg-primary"
-                  transition={{ type: "spring", stiffness: 400, damping: 32 }}
+                  layoutId="tab-pill"
+                  className="absolute inset-0 rounded-full bg-primary/10"
+                  transition={{ type: "spring", stiffness: 420, damping: 34 }}
                 />
               )}
-              <Icon className={cn("size-5", active && "scale-105")} />
-              {link.label}
+              <Icon className="relative size-[21px]" strokeWidth={active ? 2.3 : 1.9} aria-hidden />
+              <span className="relative">{link.label}</span>
             </Link>
           );
         })}

@@ -1,9 +1,13 @@
+import { ViewTransition } from "react";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { BottomNav } from "@/components/bottom-nav";
 import { SiteFooter } from "@/components/site-footer";
-import { TooltipProvider } from "@/components/ui/tooltip";
+import { Palette } from "@/components/shell/palette";
+import { Toaster } from "@/components/shell/toaster";
+import { ServiceWorker } from "@/components/shell/service-worker";
+import { themeScript } from "@/lib/theme-script";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -72,21 +76,12 @@ export const metadata: Metadata = {
     siteName: "Duke Islam",
     locale: "en_US",
     type: "website",
-    images: [
-      {
-        url: "/icon-512.png",
-        width: 512,
-        height: 512,
-        alt: "Duke Islam — Duke University",
-      },
-    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Duke Islam — Halal Dining & Muslim Life at Duke University",
     description:
       "Campus prayer times, daily halal food menus, and Muslim student events at Duke.",
-    images: ["/icon-512.png"],
   },
 };
 
@@ -130,9 +125,10 @@ const jsonLd = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#012169",
+  themeColor: "#f4f6fa",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
@@ -143,21 +139,34 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} h-full antialiased`}
     >
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       <body className="flex min-h-dvh flex-col">
-        <TooltipProvider>
-          <SiteHeader />
-          <main className="flex-1">{children}</main>
-          <SiteFooter />
-          <BottomNav />
-        </TooltipProvider>
+        <a
+          href="#main"
+          className="fixed top-3 left-3 z-[80] -translate-y-24 rounded-full bg-foreground px-5 py-3 text-[15px] font-medium text-background focus:translate-y-0"
+        >
+          Skip to content
+        </a>
+        <SiteHeader />
+        <ViewTransition>
+          <main id="main" className="flex-1">
+            {children}
+          </main>
+        </ViewTransition>
+        <SiteFooter />
+        <BottomNav />
+        <Palette />
+        <Toaster />
+        <ServiceWorker />
       </body>
     </html>
   );

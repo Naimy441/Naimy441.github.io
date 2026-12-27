@@ -1,4 +1,6 @@
-import { etNaiveToUtc } from "./dates";
+import { etDateKey, etNaiveToUtc } from "./dates";
+import { isJumuah } from "./series";
+import { inTerm } from "./terms";
 import type { MuslimEvent } from "./types";
 
 // DukeGroups ICS feed for CML, MSA, Grad/Prof MSA, SJP, Black Muslim
@@ -44,6 +46,11 @@ function cleanDescription(raw: string): string {
   return desc.trim();
 }
 
+/** "McClendon Tower 5th Floor, Durham, NC 27708, United States" -> the part you need. */
+function tidyLocation(raw: string): string {
+  return raw.replace(/,\s*Durham,\s*NC(\s+\d{5})?(,\s*(United States|USA))?\s*$/i, "");
+}
+
 export function parseIcsEvents(icsText: string): MuslimEvent[] {
   const unfolded = unfoldIcs(icsText);
   const blocks = unfolded.match(/BEGIN:VEVENT[\s\S]*?END:VEVENT/g) ?? [];
@@ -52,7 +59,11 @@ export function parseIcsEvents(icsText: string): MuslimEvent[] {
   for (const block of blocks) {
     const summary = findField("SUMMARY", block)?.value ?? "";
     const rawDescription = findField("DESCRIPTION", block)?.value ?? "";
-    const location = unescapeIcsText(findField("LOCATION", block)?.value ?? "");
+    const rawLocation = unescapeIcsText(findField("LOCATION", block)?.value ?? "").trim();
+    // DukeGroups hides some locations from the public feed
+    const locationHidden = /^sign in to/i.test(rawLocation);
+    const location = locationHidden ? "" : tidyLocation(rawLocation);
+    const host = block.match(/^ORGANIZER;CN="?([^":\r\n]+)"?:/m)?.[1]?.trim() ?? null;
     const url = findField("URL", block)?.value ?? "";
     const uid = findField("UID", block)?.value ?? "";
     const startRaw = findField("DTSTART", block)?.value ?? "";
@@ -69,6 +80,8 @@ export function parseIcsEvents(icsText: string): MuslimEvent[] {
       title: unescapeIcsText(summary),
       description: cleanDescription(rawDescription),
       location,
+      locationHidden,
+      host,
       rsvpUrl: rsvpMatch?.[0] ?? (url || null),
       start: start.toISOString(),
       end: (end ?? start).toISOString(),
@@ -77,6 +90,30 @@ export function parseIcsEvents(icsText: string): MuslimEvent[] {
 
   events.sort((a, b) => a.start.localeCompare(b.start));
   return events;
+}
+
+/** The Friday prayer at the Center for Muslim Life, which isn't on DukeGroups. It stops for breaks. */
+const CML_JUMUAH = { hour: 12, minute: 30, weeks: 10 };
+
+export function cmlJumuah(now: number, posted: MuslimEvent[]): MuslimEvent[] {
+  const [y, m, d] = etDateKey(now).split("-").map(Number);
+  const toFriday = (5 - new Date(Date.UTC(y, m - 1, d)).getUTCDay() + 7) % 7;
+  return Array.from({ length: CML_JUMUAH.weeks }, (_, i) => {
+    const start = etNaiveToUtc(y, m, d + toFriday + i * 7, CML_JUMUAH.hour, CML_JUMUAH.minute);
+    return {
+      id: `cml-jumuah-${etDateKey(start)}`,
+      title: "Jumu'ah at the Center for Muslim Life",
+      description: "",
+      location: "Center for Muslim Life, Few Quad",
+      locationHidden: false,
+      host: "Center for Muslim Life",
+      rsvpUrl: null,
+      start: start.toISOString(),
+      end: new Date(start.getTime() + 45 * 60_000).toISOString(),
+      openEnded: true,
+    };
+    // If the group ever posts it, theirs wins
+  }).filter((e) => inTerm(etDateKey(e.start)) && !posted.some((p) => p.start === e.start && isJumuah(p)));
 }
 
 export async function getEvents(): Promise<MuslimEvent[]> {
@@ -99,8 +136,11 @@ export interface EventsPayload {
 }
 
 export async function getEventsPayload(): Promise<EventsPayload> {
-  const events = await getEvents();
+  const posted = await getEvents();
   const asOf = Date.now();
+  const events = [...posted, ...cmlJumuah(asOf, posted)].sort((a, b) =>
+    a.start.localeCompare(b.start)
+  );
   const upcoming = events.filter((e) => new Date(e.end).getTime() >= asOf);
   const past = events
     .filter((e) => new Date(e.end).getTime() < asOf)

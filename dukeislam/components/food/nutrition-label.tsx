@@ -1,11 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { NutritionInfo } from "@/lib/types";
 
-// Nutrients that render bold + flush-left on an FDA-style label
+// Nutrients that sit bold and flush-left on an FDA-style label
 const MAJOR = new Set([
   "Total Fat",
   "Cholesterol",
@@ -16,113 +13,66 @@ const MAJOR = new Set([
 ]);
 
 export function NutritionLabel({ info }: { info: NutritionInfo }) {
-  const [showIngredients, setShowIngredients] = useState(false);
-  const facts = Object.entries(info.facts);
-  const secondary = Object.entries(info.secondary);
+  const has = ([, f]: [string, NutritionInfo["facts"][string]]) =>
+    f.amount !== null || f.daily_value_percent !== null;
+  const facts = Object.entries(info.facts).filter(has);
+  const secondary = Object.entries(info.secondary).filter(has);
+
+  const row = ([name, f]: [string, NutritionInfo["facts"][string]]) => (
+    <tr key={name} className="border-t">
+      <th
+        scope="row"
+        className={cn("py-2.5 text-left font-normal", MAJOR.has(name) ? "font-medium" : "pl-4")}
+      >
+        {name}
+      </th>
+      <td className="py-2.5 text-right text-muted-foreground">
+        {f.amount !== null && `${f.amount} ${f.unit ?? ""}`}
+      </td>
+      <td className="w-16 py-2.5 text-right">
+        {f.daily_value_percent !== null && `${f.daily_value_percent}%`}
+      </td>
+    </tr>
+  );
 
   return (
-    <div className="space-y-4">
-      <div className="rounded-xl border-2 border-foreground/80 p-4 font-sans">
-        <p className="text-xl font-extrabold leading-none tracking-tight">
-          Nutrition Facts
-        </p>
-        {info.servingSize && (
-          <p className="mt-1.5 text-sm text-muted-foreground">
-            Serving size <span className="font-medium text-foreground">{info.servingSize}</span>
-          </p>
-        )}
-
-        <div className="my-2 h-2 rounded bg-foreground/90" />
-
-        <div className="flex items-end justify-between">
-          <div>
-            <p className="text-xs font-semibold">Amount per serving</p>
-            <p className="text-2xl font-extrabold leading-tight">Calories</p>
-          </div>
-          <p className="text-4xl font-extrabold tabular-nums">{info.calories ?? "—"}</p>
-        </div>
-
-        <div className="my-2 h-1 rounded bg-foreground/90" />
-        <p className="text-right text-[11px] font-semibold">% Daily Value*</p>
-
-        <ul className="divide-y divide-border text-sm">
-          {facts.map(([name, f]) => (
-            <li
-              key={name}
-              className={cn(
-                "flex items-baseline justify-between gap-2 py-1.5",
-                !MAJOR.has(name) && "pl-4"
-              )}
-            >
-              <span className={cn(MAJOR.has(name) ? "font-bold" : "text-foreground/80")}>
-                {name}{" "}
-                {f.amount !== null && (
-                  <span className="font-normal text-muted-foreground">
-                    {f.amount}
-                    {f.unit ?? ""}
-                  </span>
-                )}
-              </span>
-              {f.daily_value_percent !== null && (
-                <span className="font-bold tabular-nums">{f.daily_value_percent}%</span>
-              )}
-            </li>
-          ))}
-        </ul>
-
-        {secondary.length > 0 && (
-          <>
-            <div className="my-2 h-1 rounded bg-foreground/90" />
-            <ul className="grid grid-cols-2 gap-x-4 text-sm">
-              {secondary.map(([name, f]) => (
-                <li key={name} className="flex items-baseline justify-between gap-2 py-1">
-                  <span className="text-foreground/80">
-                    {name}{" "}
-                    {f.amount !== null && (
-                      <span className="text-muted-foreground">
-                        {f.amount}
-                        {f.unit ?? ""}
-                      </span>
-                    )}
-                  </span>
-                  {f.daily_value_percent !== null && (
-                    <span className="font-semibold tabular-nums">
-                      {f.daily_value_percent}%
-                    </span>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
-
-        <p className="mt-3 border-t pt-2 text-[11px] leading-snug text-muted-foreground">
-          * The % Daily Value tells you how much a nutrient in a serving contributes to
-          a daily diet. 2,000 calories a day is used for general nutrition advice.
-        </p>
-      </div>
+    <div>
+      <table className="w-full border-b text-[15px] tabular-nums">
+        <caption className="pb-3 text-left">
+          <span className="text-[19px] font-medium tracking-[-0.02em]">Nutrition facts</span>
+          {info.servingSize && (
+            <span className="block text-[15px] text-muted-foreground">
+              Per serving, {info.servingSize.replace(/^(\D)/, (c) => c.toLowerCase())}
+            </span>
+          )}
+        </caption>
+        <thead className="sr-only">
+          <tr>
+            <th scope="col">Nutrient</th>
+            <th scope="col">Amount</th>
+            <th scope="col">Daily value</th>
+          </tr>
+        </thead>
+        <tbody>{facts.map(row)}</tbody>
+        {secondary.length > 0 && <tbody>{secondary.map(row)}</tbody>}
+      </table>
+      <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
+        Percentages are of a 2,000 calorie daily diet.
+      </p>
 
       {info.ingredients && (
-        <div className="rounded-xl border bg-muted/40">
-          <button
-            type="button"
-            onClick={() => setShowIngredients((v) => !v)}
-            className="flex w-full items-center justify-between px-4 py-3 text-sm font-semibold"
-          >
+        <details className="group mt-6 border-y">
+          <summary className="flex min-h-14 list-none items-center justify-between text-[17px] font-medium [&::-webkit-details-marker]:hidden">
             Ingredients
             <ChevronDown
-              className={cn(
-                "size-4 text-muted-foreground transition-transform",
-                showIngredients && "rotate-180"
-              )}
+              className="size-5 text-muted-foreground transition-transform group-open:rotate-180"
+              aria-hidden
             />
-          </button>
-          {showIngredients && (
-            <p className="px-4 pb-4 text-xs leading-relaxed text-muted-foreground">
-              {info.ingredients}
-            </p>
-          )}
-        </div>
+          </summary>
+          <p className="pb-5 text-[15px] leading-relaxed text-muted-foreground">
+            {info.ingredients}
+          </p>
+        </details>
       )}
     </div>
   );

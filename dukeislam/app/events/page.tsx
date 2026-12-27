@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { getEventsPayload } from "@/lib/events";
 import { EventsView } from "@/components/events/events-view";
-import { PageHeader } from "@/components/page-header";
 
 export const metadata: Metadata = {
   title: "Duke Muslim Life Events & Activities",
   description:
     "Upcoming Duke Islam community events, Jummah prayer schedules, and Muslim Life student gatherings at Duke University.",
+  alternates: { canonical: "https://dukeislam.org/events" },
   keywords: [
     "Duke Islam events",
     "Duke Muslim Life",
@@ -20,12 +20,11 @@ export default async function EventsPage() {
   const payload = await getEventsPayload();
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-10">
-      <PageHeader
-        title="What's"
-        accent="happening"
-        description="Muslim Life events from CML, MSA, and other campus groups."
-      />
+    <div className="wrap pt-28 md:pt-36">
+      <h1 className="title-page">Events</h1>
+      <p className="mt-4 max-w-xl text-[17px] text-muted-foreground md:text-[19px]">
+        What the Center for Muslim Life, MSA and other campus groups have planned.
+      </p>
       <EventsView payload={payload} />
     </div>
   );
