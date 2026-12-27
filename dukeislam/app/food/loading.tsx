@@ -2,18 +2,13 @@ import { Skeleton } from "@/components/ui/skeleton";
 
 export default function FoodLoading() {
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-10">
-      <Skeleton className="mb-2 h-9 w-56" />
-      <Skeleton className="mb-8 h-4 w-full max-w-md" />
-      <Skeleton className="mb-3 h-11 w-full rounded-full" />
-      <div className="mb-5 flex gap-2">
-        {Array.from({ length: 4 }).map((_, i) => (
-          <Skeleton key={i} className="h-8 w-20 rounded-full" />
-        ))}
-      </div>
-      <div className="grid gap-4 md:grid-cols-2">
-        {Array.from({ length: 4 }).map((_, i) => (
-          <Skeleton key={i} className="h-48 rounded-xl" />
+    <div className="wrap pt-28 md:pt-36" aria-busy>
+      <Skeleton className="h-14 w-72 rounded-2xl" />
+      <Skeleton className="mt-5 h-6 w-full max-w-md rounded-full" />
+      <Skeleton className="mt-12 h-12 w-full rounded-full" />
+      <div className="mt-10 space-y-5">
+        {Array.from({ length: 5 }).map((_, i) => (
+          <Skeleton key={i} className="h-16 rounded-[20px]" />
         ))}
       </div>
     </div>

@@ -7,8 +7,14 @@ export default function manifest(): MetadataRoute.Manifest {
     description: "Duke Islam: Campus prayer times, halal dining, and Muslim Life events at Duke University.",
     start_url: "/",
     display: "standalone",
-    background_color: "#012169",
-    theme_color: "#012169",
+    background_color: "#f4f6fa",
+    theme_color: "#f4f6fa",
+    shortcuts: [
+      { name: "Prayer times", url: "/prayers" },
+      { name: "Halal food", url: "/food" },
+      { name: "Dining map", url: "/food/map" },
+      { name: "Events", url: "/events" },
+    ],
     icons: [
       {
         src: "/icon-192.png",

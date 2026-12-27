@@ -14,8 +14,8 @@ export async function GET(req: NextRequest) {
   }
 
   revalidateTag("menus", "max");
-  revalidatePath("/");
-  revalidatePath("/food");
+  const paths = ["/", "/food", "/food/map", "/api/search"];
+  for (const path of paths) revalidatePath(path);
 
-  return NextResponse.json({ ok: true, revalidated: ["menus", "/", "/food"] });
+  return NextResponse.json({ ok: true, revalidated: ["menus", ...paths] });
 }

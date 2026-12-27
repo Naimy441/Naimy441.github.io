@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import { getHalalMenu } from "@/lib/menus";
+import { getEventsPayload } from "@/lib/events";
+import { isJumuah } from "@/lib/series";
 import { getNutritionMap } from "@/lib/nutrition";
 import { enrichVenues, campusVenuesData } from "@/lib/map-data";
 import { CampusDiningMap } from "@/components/map/campus-dining-map";
 
 export const metadata: Metadata = {
-  title: "Duke Halal Dining Map — Interactive Campus Discovery",
+  title: "Duke Halal Food & Prayer Map",
   description:
-    "Explore halal dining across Duke University with the interactive Duke Islam campus map. Find open spots in Brodhead Center, Bryan Center, and East Campus with live menus and nutrition facts.",
+    "Where to eat halal and pray at Duke, on one campus map. Places to eat in Brodhead Center, Bryan Center and East Campus, plus the Center for Muslim Life and McClendon Tower with walking directions.",
+  alternates: { canonical: "https://dukeislam.org/food/map" },
   keywords: [
     "Duke Islam map",
     "Duke halal map",
@@ -18,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default async function CampusMapPage() {
-  const menu = await getHalalMenu();
+  const [menu, { upcoming }] = await Promise.all([getHalalMenu(), getEventsPayload()]);
 
   const keys = menu.restaurants.flatMap((r) =>
     r.categories.flatMap((c) =>
@@ -29,8 +32,9 @@ export default async function CampusMapPage() {
   const enrichedVenues = enrichVenues(campusVenuesData, menu);
 
   return (
-    <div className="relative flex flex-col h-[calc(100dvh-3.5rem)] w-full overflow-hidden">
-      <CampusDiningMap venues={enrichedVenues} nutrition={nutrition} />
+    <div className="fixed inset-0">
+      <h1 className="sr-only">Halal food and prayer spaces on Duke’s campus</h1>
+      <CampusDiningMap venues={enrichedVenues} nutrition={nutrition} jumuah={upcoming.filter(isJumuah)} />
     </div>
   );
 }

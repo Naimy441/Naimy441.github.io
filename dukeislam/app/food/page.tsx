@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import { getHalalMenu } from "@/lib/menus";
 import { getNutritionMap } from "@/lib/nutrition";
 import { FoodExplorer } from "@/components/food/food-explorer";
-import { PageHeader } from "@/components/page-header";
-import { FoodViewSwitcher } from "@/components/food/view-switcher";
+import { getSpots } from "@/lib/spots";
 
 export const metadata: Metadata = {
   title: "Duke Halal Dining & Campus Menus",
   description:
     "Duke Islam campus guide to halal food at Duke University: daily halal menus, Brodhead Center food stalls, live hours, and nutrition facts.",
+  alternates: { canonical: "https://dukeislam.org/food" },
   keywords: [
     "Duke Islam halal",
     "Duke halal food",
@@ -28,20 +28,15 @@ export default async function FoodPage() {
   );
   const nutrition = getNutritionMap([...new Set(keys)]);
 
+  const { spots, quiet } = getSpots(menu);
+
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-10">
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between mb-2">
-        <PageHeader
-          title="Halal food"
-          accent="today"
-          description="What's being served on campus right now. Tap a dish for nutrition facts."
-        />
-        <div className="shrink-0 mb-4 sm:mb-0">
-          <FoodViewSwitcher />
-        </div>
-      </div>
-      <FoodExplorer menu={menu} nutrition={nutrition} />
+    <div className="wrap pt-28 md:pt-36">
+      <h1 className="title-page">Halal food today</h1>
+      <p className="mt-4 max-w-xl text-[17px] text-muted-foreground md:text-[19px]">
+        Every halal dish on Duke’s menus today. Places that are open now come first.
+      </p>
+      <FoodExplorer spots={spots} quiet={quiet} nutrition={nutrition} />
     </div>
   );
 }
-

@@ -3,48 +3,47 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
+import { Search } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { navLinks } from "./nav-links";
+import { LogoMark } from "./logo-mark";
+import { Brand } from "./brand";
+import { AppearanceMenu } from "./shell/appearance";
+import { openPalette } from "./shell/palette";
+import { isActiveLink, navLinks } from "./nav-links";
 
+/** Three pieces of glass that float over every page, the sky and the map included. */
 export function SiteHeader() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border/50 bg-background/80 backdrop-blur-md supports-[backdrop-filter]:bg-background/60">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4 sm:px-6">
-        <Link href="/" className="group flex items-center gap-2.5">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground transition-transform duration-300 group-hover:rotate-45">
-            <StarMark className="size-4.5" />
-          </span>
-          <span className="text-[15px] font-semibold tracking-tight">
-            Duke<span className="font-display italic text-primary">Islam</span>
-          </span>
-        </Link>
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-40 pt-[max(12px,env(safe-area-inset-top))] md:pt-4">
+      <div className="wrap flex items-center justify-between gap-3 *:pointer-events-auto md:grid md:grid-cols-[1fr_auto_1fr]">
+        <Brand />
 
-        <nav className="hidden items-center gap-0.5 md:flex">
+        <nav
+          aria-label="Main"
+          style={{ viewTransitionName: "header-nav" }}
+          className="glass hidden h-12 items-center rounded-full p-1 md:flex"
+        >
           {navLinks.map((link) => {
-            const active =
-              link.href === "/"
-                ? pathname === "/"
-                : link.href === "/food"
-                ? pathname === "/food"
-                : pathname.startsWith(link.href);
+            const active = isActiveLink(link.href, pathname);
             return (
               <Link
                 key={link.href}
                 href={link.href}
+                aria-current={active ? "page" : undefined}
                 className={cn(
-                  "relative rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
+                  "relative flex h-10 items-center rounded-full px-4 text-[15px] font-medium transition-colors lg:px-5",
                   active
                     ? "text-primary-foreground"
-                    : "text-muted-foreground hover:text-foreground"
+                    : "text-muted-foreground hover:text-foreground",
                 )}
               >
                 {active && (
                   <motion.span
                     layoutId="header-pill"
                     className="absolute inset-0 rounded-full bg-primary"
-                    transition={{ type: "spring", stiffness: 400, damping: 32 }}
+                    transition={{ type: "spring", stiffness: 420, damping: 34 }}
                   />
                 )}
                 <span className="relative">{link.label}</span>
@@ -52,15 +51,37 @@ export function SiteHeader() {
             );
           })}
         </nav>
+
+        <div
+          style={{ viewTransitionName: "header-tools" }}
+          className="glass flex h-12 items-center rounded-full p-1 md:justify-self-end"
+        >
+          <button
+            type="button"
+            onClick={openPalette}
+            aria-label="Search dishes, places and events"
+            aria-keyshortcuts="Meta+K Control+K"
+            className="press flex h-10 min-w-10 items-center justify-center gap-2 rounded-full text-muted-foreground hover:bg-accent hover:text-foreground lg:px-3.5"
+          >
+            <Search className="size-[18px]" aria-hidden />
+            <span className="hidden text-[15px] font-medium lg:inline">Search</span>
+          </button>
+          <AppearanceMenu />
+        </div>
       </div>
     </header>
   );
 }
 
-export function StarMark({ className }: { className?: string }) {
+export function Wordmark() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden>
-      <path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z" />
-    </svg>
+    <>
+      <span className="flex size-8 items-center justify-center rounded-[12px] bg-duke text-white dark:ring-1 dark:ring-white/20">
+        <LogoMark className="size-full" />
+      </span>
+      <span className="text-[15px] font-semibold tracking-tight">
+        Duke<span className="font-display text-primary italic">Islam</span>
+      </span>
+    </>
   );
 }

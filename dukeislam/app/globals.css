@@ -11,19 +11,16 @@
   --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
   --font-heading: var(--font-sans);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
+  --color-sun: var(--sun);
+  --color-sun-ink: var(--sun-ink);
+  --color-open: var(--open);
+  --color-soon: var(--soon);
+  --color-glass: var(--glass);
+  --color-sky: var(--sky);
+  --color-sky-ink: var(--sky-ink);
+  --color-sky-quiet: var(--sky-quiet);
+  --color-duke: #012169;
+  --font-serif: var(--font-instrument-serif);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -49,95 +46,385 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/*
+ * DukeIslam: Duke Blue, paper, and the sun. No gradients: color comes in flat
+ * fields, and the sky on the Today page takes its color from where the sun is.
+ */
 :root {
-  /* Duke Blue (#012169) primary with a cool, airy neutral palette */
-  --background: oklch(0.988 0.003 264);
-  --foreground: oklch(0.2 0.03 264);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2 0.03 264);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2 0.03 264);
-  --primary: oklch(0.3 0.13 264);
-  --primary-foreground: oklch(0.985 0.005 264);
-  --secondary: oklch(0.955 0.012 264);
-  --secondary-foreground: oklch(0.3 0.13 264);
-  --muted: oklch(0.955 0.008 264);
-  --muted-foreground: oklch(0.5 0.03 264);
-  --accent: oklch(0.94 0.02 264);
-  --accent-foreground: oklch(0.3 0.13 264);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.915 0.012 264);
-  --input: oklch(0.915 0.012 264);
-  --ring: oklch(0.55 0.13 264);
-  --chart-1: oklch(0.3 0.13 264);
-  --chart-2: oklch(0.55 0.13 264);
-  --chart-3: oklch(0.7 0.1 264);
-  --chart-4: oklch(0.62 0.15 160);
-  --chart-5: oklch(0.8 0.05 264);
-  --radius: 0.75rem;
-  --sidebar: oklch(0.985 0.005 264);
-  --sidebar-foreground: oklch(0.2 0.03 264);
-  --sidebar-primary: oklch(0.3 0.13 264);
-  --sidebar-primary-foreground: oklch(0.985 0.005 264);
-  --sidebar-accent: oklch(0.94 0.02 264);
-  --sidebar-accent-foreground: oklch(0.3 0.13 264);
-  --sidebar-border: oklch(0.915 0.012 264);
-  --sidebar-ring: oklch(0.55 0.13 264);
+  --background: #f4f6fa;
+  --foreground: #0b1738;
+  --card: #ffffff;
+  --card-foreground: #0b1738;
+  --popover: #ffffff;
+  --popover-foreground: #0b1738;
+  --primary: #012169;
+  --primary-foreground: #ffffff;
+  --secondary: #e6ebf5;
+  --secondary-foreground: #0b1738;
+  --muted: #e9edf5;
+  --muted-foreground: #55607c;
+  --accent: #e3e9f6;
+  --accent-foreground: #012169;
+  --destructive: #b3261e;
+  --border: #dae0ec;
+  --input: #cfd7e6;
+  --ring: #3a63c8;
+  --radius: 1rem;
+
+  --sun: #f2a51e;
+  --sun-ink: #8a4b00;
+  --open: #0b7a5b;
+  --soon: #a85400;
+  --glass: rgb(255 255 255 / 82%);
+  --glass-edge: rgb(255 255 255 / 90%);
+  --lift: 0 1px 2px rgb(11 23 56 / 5%), 0 10px 30px -8px rgb(11 23 56 / 16%);
+
+  /* Day */
+  --sky: #d3e2fb;
+  --sky-ink: #0b1738;
+  --sky-quiet: #42527a;
+  --sky-line: #7f9bd3;
+
+  --spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1.004 83.8%, 1);
+  --settle: cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+:root[data-sky="golden"] {
+  --sky: #ffdfa6;
+  --sky-ink: #2b1a02;
+  --sky-quiet: #6e4d17;
+  --sky-line: #c98f35;
+}
+:root[data-sky="night"] {
+  --sky: #0a1a4a;
+  --sky-ink: #f1f4fd;
+  --sky-quiet: #a9b7e0;
+  --sky-line: #4a62ac;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
-}
+  --background: #070b18;
+  --foreground: #edf0f8;
+  --card: #101729;
+  --card-foreground: #edf0f8;
+  --popover: #121a2e;
+  --popover-foreground: #edf0f8;
+  --primary: #b4c9ff;
+  --primary-foreground: #061033;
+  --secondary: #1a2339;
+  --secondary-foreground: #edf0f8;
+  --muted: #182035;
+  --muted-foreground: #9aa5c0;
+  --accent: #1d2844;
+  --accent-foreground: #cfdcff;
+  --destructive: #ff8f86;
+  --border: #212b43;
+  --input: #303c59;
+  --ring: #8fb0ff;
 
-@theme inline {
-  --font-serif: var(--font-instrument-serif);
+  --sun: #ffb938;
+  --sun-ink: #ffcf7a;
+  --open: #4fd1a5;
+  --soon: #ffb25c;
+  --glass: rgb(20 28 48 / 82%);
+  --glass-edge: rgb(255 255 255 / 9%);
+  --lift: 0 1px 2px rgb(0 0 0 / 30%), 0 14px 34px -10px rgb(0 0 0 / 60%);
+
+  --sky: #15295f;
+  --sky-ink: #f1f4fd;
+  --sky-quiet: #b3c1e8;
+  --sky-line: #5672bd;
+}
+.dark[data-sky="golden"] {
+  --sky: #4b2f0c;
+  --sky-ink: #fff2dc;
+  --sky-quiet: #dfbd87;
+  --sky-line: #a3773a;
+}
+.dark[data-sky="night"] {
+  --sky: #0c1531;
+  --sky-ink: #edf0f8;
+  --sky-quiet: #9fadd3;
+  --sky-line: #3b4f8c;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    color-scheme: light;
+    scroll-padding-top: 9rem;
+    scrollbar-gutter: stable;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
   body {
     @apply bg-background text-foreground;
+    overflow-x: clip;
   }
-  html {
-    @apply font-sans scroll-smooth;
-    -webkit-tap-highlight-color: transparent;
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button,
+  [role="button"],
+  summary {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  ::selection {
+    background: #012169;
+    color: #fff;
+  }
+  .dark ::selection {
+    background: #b4c9ff;
+    color: #061033;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 50px;
+    padding-inline: 22px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    transition:
+      scale 0.45s var(--spring),
+      background-color 0.2s;
+  }
+  .btn:active {
+    scale: 0.965;
+    transition-duration: 0.1s, 0.2s;
+  }
+  .btn-main {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  .btn-main:hover {
+    background: color-mix(in oklab, var(--primary), var(--background) 14%);
+  }
+  .btn-quiet {
+    background: var(--secondary);
+    color: var(--secondary-foreground);
+  }
+  .btn-quiet:hover {
+    background: color-mix(in oklab, var(--secondary), var(--foreground) 7%);
+  }
+  .btn-small {
+    min-height: 42px;
+    padding-inline: 16px;
+    font-size: 15px;
   }
 }
 
 @layer utilities {
   .font-display {
     font-family: var(--font-instrument-serif), Georgia, serif;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 1240px;
+    margin-inline: auto;
+    padding-inline: max(20px, env(safe-area-inset-left)) max(20px, env(safe-area-inset-right));
+  }
+  .title-page {
+    font-size: clamp(40px, 5.4vw, 68px);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.045em;
+  }
+  .title-section {
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+  }
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(20px) saturate(1.6);
+    box-shadow:
+      inset 0 0 0 1px var(--glass-edge),
+      var(--lift);
+  }
+  /* Over scrolling text, where the labels have to stay readable */
+  .glass-dense {
+    background: color-mix(in srgb, var(--glass) 70%, var(--background) 30%);
+  }
+  .press {
+    transition:
+      scale 0.45s var(--spring),
+      background-color 0.2s,
+      color 0.2s,
+      border-color 0.2s;
+  }
+  .press:active {
+    scale: 0.96;
+    transition-duration: 0.1s, 0.2s, 0.2s, 0.2s;
+  }
+  .no-bar {
+    scrollbar-width: none;
+  }
+  .no-bar::-webkit-scrollbar {
+    display: none;
+  }
+  .on-sky {
+    background: var(--sky);
+    color: var(--sky-ink);
+    transition: background-color 0.8s ease;
+  }
+}
+
+/* Pages hand over quickly; the header and tab bar never move. */
+::view-transition-group(root) {
+  animation-duration: 0.22s;
+}
+::view-transition-old(root) {
+  animation: vt-out 0.12s ease-out both;
+}
+::view-transition-new(root) {
+  animation: vt-in 0.26s var(--settle) both;
+}
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* MapLibre */
+.maplibregl-map {
+  font-family: inherit !important;
+}
+.map-pin {
+  display: flex;
+  width: 116px;
+  flex-direction: column;
+  align-items: center;
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--foreground);
+}
+.maplibregl-marker:has(.is-quiet) {
+  z-index: -1;
+}
+.maplibregl-marker:has(.is-active) {
+  z-index: 1;
+}
+.map-pin-badge {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 5px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 3px var(--background),
+    0 4px 14px rgb(5 10 26 / 30%);
+  transition: scale 0.3s var(--spring);
+}
+.map-pin.is-above .map-pin-badge {
+  order: 1;
+  margin: 5px 0 0;
+}
+.map-pin.is-food .map-pin-badge {
+  background: var(--sun);
+  color: #1c1300;
+}
+.map-pin.is-prayer .map-pin-badge {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.map-pin.has-logo .map-pin-badge {
+  background: #fff;
+}
+.map-pin.is-quiet .map-pin-badge {
+  scale: 0.72;
+  margin-block: -4px 0;
+  background: var(--card);
+  color: var(--muted-foreground);
+}
+.map-pin.is-quiet .map-pin-name {
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+.map-pin:hover .map-pin-badge {
+  scale: 1.08;
+}
+.map-pin.is-active .map-pin-badge {
+  scale: 1.2;
+}
+.map-pin.is-active .map-pin-name {
+  margin-top: 4px;
+}
+.map-pin-name,
+.map-pin-detail {
+  max-width: 100%;
+  paint-order: stroke;
+  -webkit-text-stroke: 4px var(--background);
+}
+.map-pin-name {
+  font-weight: 600;
+  text-wrap: balance;
+}
+.map-pin-detail {
+  color: var(--muted-foreground);
+}
+.map-you {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #2f6bff;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 10px rgb(47 107 255 / 22%);
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

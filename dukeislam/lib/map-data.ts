@@ -1,26 +1,24 @@
-import rawBuildings from "@/data/campus-buildings.json";
 import rawVenues from "@/data/campus-dining-venues.json";
-import { isClosingSoon, isOpenNow } from "./hours";
 import type {
-  CampusBuildingsCollection,
   DiningVenue,
   EnrichedDiningVenue,
   HalalMenu,
   Restaurant,
 } from "./types";
 
-export const campusBuildingsData = rawBuildings as unknown as CampusBuildingsCollection;
 export const campusVenuesData = rawVenues as unknown as DiningVenue[];
 
 export function normalizeVenueKey(name: string): string {
   return name
+    .normalize("NFKD")
     .toLowerCase()
     .replace(/[+&]/g, "and")
     .replace(/[^a-z0-9]/g, "");
 }
 
 /**
- * Pairs base venue records with live hours and today's halal menu from getHalalMenu().
+ * Pairs venues with their own menu for today. Names must match exactly: a loose
+ * match once gave every "... Cafe" the halal menu of the one called "Cafe".
  */
 export function enrichVenues(
   venues: DiningVenue[],
@@ -48,31 +46,6 @@ export function enrichVenues(
       }
     }
 
-    // Also fuzzy check if key contains or is contained by candidate
-    if (!match) {
-      for (const [key, r] of restaurantMap.entries()) {
-        if (
-          candidateKeys.some(
-            (ck) => key.includes(ck) || ck.includes(key)
-          )
-        ) {
-          match = r;
-          break;
-        }
-      }
-    }
-
-    const open = match ? isOpenNow(match.openRanges) : null;
-    const closingSoon = match ? isClosingSoon(match.openRanges) : false;
-    const hours = match?.hours || (v.isHalalCertified ? "Hours posted daily" : "See Duke Dining");
-
-    return {
-      ...v,
-      liveRestaurant: match,
-      isOpen: open,
-      isClosingSoon: closingSoon,
-      halalItemCount: match?.itemCount ?? (v.isHalalCertified ? 1 : 0),
-      hoursString: hours,
-    };
+    return { ...v, liveRestaurant: match };
   });
 }

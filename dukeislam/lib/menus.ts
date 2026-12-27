@@ -3,7 +3,9 @@ import { parseHours } from "./hours";
 import { findNutritionKey, normalizeKey } from "./nutrition";
 import type { HalalMenu, Restaurant } from "./types";
 
+// HALAL_MENU_URL lets you point local development at a saved menu.
 const MENU_URL =
+  process.env.HALAL_MENU_URL ??
   "https://raw.githubusercontent.com/Naimy441/Naimy441.github.io/main/outputs/halal_menus.txt";
 
 // The scraper pings /api/revalidate after each run, which purges the "menus"
