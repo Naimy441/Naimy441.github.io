@@ -1,10 +1,10 @@
 # Nutriuni menu match report
 
-Data version 2026-12-26T13:06:21+00:00.
+Data version 2026-12-27T13:06:06+00:00.
 
 
 ---
-Totals: 2001/2971 items with nutrition (1915 base labels, 58 composed); 3777/10647 option components matched.
+Totals: 2002/2972 items with nutrition (1916 base labels, 58 composed); 3777/10647 option components matched.
 
 
 ## Bella Union
@@ -3607,7 +3607,7 @@ Source: mobile_order; NetNutrition units: Zweli's Café at Duke Divinity (47 lab
 
 ## Marketplace
 
-Source: netnutrition; NetNutrition units: Marketplace (1145 labels). Items with nutrition: 981/981 (100%); base labels 981, composed 0; option components matched -.
+Source: netnutrition; NetNutrition units: Marketplace (1147 labels). Items with nutrition: 982/982 (100%); base labels 982, composed 0; option components matched -.
 
 
 ## Duke Marine Lab
