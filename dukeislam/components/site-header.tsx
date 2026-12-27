@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
 import { Search } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { LogoMark } from "./logo-mark";
 import { Brand } from "./brand";
 import { AppearanceMenu } from "./shell/appearance";
 import { openPalette } from "./shell/palette";
@@ -70,18 +69,5 @@ export function SiteHeader() {
         </div>
       </div>
     </header>
-  );
-}
-
-export function Wordmark() {
-  return (
-    <>
-      <span className="flex size-8 items-center justify-center rounded-[12px] bg-duke text-white dark:ring-1 dark:ring-white/20">
-        <LogoMark className="size-full" />
-      </span>
-      <span className="text-[15px] font-semibold tracking-tight">
-        Duke<span className="font-display text-primary italic">Islam</span>
-      </span>
-    </>
   );
 }

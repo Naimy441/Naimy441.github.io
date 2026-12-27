@@ -2,8 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Wordmark } from "@/components/site-header";
+import { inkTo, PEN_LENGTH } from "@/lib/pen";
 import { navLinks } from "./nav-links";
+
+/** The finished D from the header's animation */
+const LOGO = inkTo(PEN_LENGTH);
 
 const more = [
   {
@@ -26,15 +29,22 @@ export function SiteFooter() {
     <footer className="mt-24 border-t pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-10">
       <div className="wrap flex flex-col gap-8 pt-10 md:flex-row md:items-start md:justify-between">
         <div>
-          <Link href="/" className="group inline-flex items-center gap-2.5">
-            <Wordmark />
+          <Link
+            href="/"
+            className="press inline-flex items-center gap-3 text-[22px] font-semibold tracking-[-0.035em]"
+          >
+            <svg viewBox="-8 -8 48 48" className="size-10" aria-hidden>
+              <circle cx="16" cy="16" r="24" className="fill-duke" />
+              <path d={LOGO} fill="#fff" />
+            </svg>
+            DukeIslam.org
           </Link>
           <p className="mt-3 text-[15px] text-muted-foreground">
             Made for Muslims at Duke. Not an official university website.
           </p>
           {/* A page cached in December may be opened in January */}
           <p className="mt-1 text-[15px] text-muted-foreground" suppressHydrationWarning>
-            © {new Date().getFullYear()} DukeIslam. All rights reserved.
+            © {new Date().getFullYear()} DukeIslam.org. All rights reserved.
           </p>
         </div>
         <div className="flex flex-wrap gap-x-6 text-[15px] text-muted-foreground md:max-w-md md:justify-end">
