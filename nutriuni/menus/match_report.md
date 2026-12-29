@@ -1,6 +1,6 @@
 # Nutriuni menu match report
 
-Data version 2026-12-27T13:06:06+00:00.
+Data version 2026-12-29T13:06:07+00:00.
 
 
 ---
@@ -2874,7 +2874,7 @@ Source: mobile_order; NetNutrition units: Tandoor Indian Cuisine (57 labels). It
 - `Sunday Vegetarian Combo` + components: Basmati Rice Pilaf, Naan
 
 **Appetizers**
-- `Nadura Plant Based Dosai` → **Nadura Chicken Dosa** (Dosa (221g), 250 kcal) [manual]
+- `Nadura Plant Based Dosai` → **Nadura Chicken Dosa** (Batch (283g), 320 kcal) [manual]
 - ❔ `Chicken Dosai` unmatched (closest: Chicken Tikka Dosa 0.82)
 - `Masala Dosai` → **Masala Dosa** (Dosa (283g), 390 kcal) [exact 2.00]
 - `Sada Dosai` → **Sada Dosai** (Dosa (170g), 200 kcal) [exact 2.00]
